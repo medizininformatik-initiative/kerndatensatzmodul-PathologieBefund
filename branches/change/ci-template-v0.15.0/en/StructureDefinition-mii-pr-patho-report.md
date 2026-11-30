@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-27 | *Computable Name*:MII_PR_Patho_Report |
+| Active as of 2026-11-30 | *Computable Name*:MII_PR_Patho_Report |
 
  
 The **MII PR Patho Report** profile of the [DiagnosticReport](http://hl7.org/fhir/diagnosticreport.html) resource represents the complete report without possessing document properties (see **MII-PR-Patho-Composition**). 
@@ -103,7 +103,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-patho-repo
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T14:11:43+00:00",
+  "date" : "2026-11-30T08:58:21+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

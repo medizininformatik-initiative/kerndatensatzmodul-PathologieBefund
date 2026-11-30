@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-section-types-loinc | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-27 | *Computable Name*:MII_VS_Patho_Section_Types_LOINC |
+| Active as of 2026-11-30 | *Computable Name*:MII_VS_Patho_Section_Types_LOINC |
 
  
 ValueSet for IHE PaLM APSR's section types 
@@ -67,7 +67,7 @@ ValueSet for IHE PaLM APSR's section types
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T14:11:43+00:00",
+  "date" : "2026-11-30T08:58:21+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

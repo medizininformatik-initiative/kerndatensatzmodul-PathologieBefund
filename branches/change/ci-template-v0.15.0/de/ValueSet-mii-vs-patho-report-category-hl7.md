@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-category-hl7 | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_VS_Patho_Report_Category_HL7 |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_Patho_Report_Category_HL7 |
 
  
 ValueSet for the categorization of Pathology Report documents 
@@ -68,7 +68,7 @@ ValueSet for the categorization of Pathology Report documents
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:11:43+00:00",
+  "date" : "2026-11-30T08:58:21+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
