@@ -1,0 +1,3487 @@
+{
+  "date" : "Thu, 10 Dec, 2026 18:11:23 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-mii-ig-modul-patho.json",
+    "size" : 50433,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 106,
+      "length" : 10
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 108,
+      "length" : 196
+    },
+    {
+      "activity" : "validate",
+      "start" : 184,
+      "length" : 6284
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 28
+    },
+    {
+      "activity" : "generate1",
+      "start" : 232,
+      "length" : 201
+    },
+    {
+      "activity" : "generate2",
+      "start" : 244,
+      "length" : 929
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/BodyStructure-mii-exa-patho-left-breast-body-structure.json",
+    "size" : 3006,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 37
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 5
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 109,
+      "length" : 908
+    },
+    {
+      "activity" : "validate",
+      "start" : 190,
+      "length" : 2535
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 245,
+      "length" : 26
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/BodyStructure-mii-exa-patho-prostate-body-structure.json",
+    "size" : 2574,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 35
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 109,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 193,
+      "length" : 1700
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 245,
+      "length" : 23
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CapabilityStatement-mii-cps-patho-capability-statement.json",
+    "size" : 117825,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 66
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 20
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 109,
+      "length" : 169
+    },
+    {
+      "activity" : "validate",
+      "start" : 178,
+      "length" : 6082
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 16
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 137
+    },
+    {
+      "activity" : "generate2",
+      "start" : 245,
+      "length" : 264
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Composition-mii-exa-patho-composition.json",
+    "size" : 4017,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 35
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 110,
+      "length" : 176
+    },
+    {
+      "activity" : "validate",
+      "start" : 194,
+      "length" : 1849
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 245,
+      "length" : 90
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-1.json",
+    "size" : 702,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 32
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 110,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 196,
+      "length" : 409
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 245,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-2.json",
+    "size" : 697,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 32
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 110,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 197,
+      "length" : 447
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 245,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/DiagnosticReport-mii-exa-patho-report.json",
+    "size" : 3081,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 33
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 110,
+      "length" : 3258
+    },
+    {
+      "activity" : "validate",
+      "start" : 197,
+      "length" : 2005
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 245,
+      "length" : 120
+    },
+    {
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Encounter-mii-exa-patho-encounter-12345.json",
+    "size" : 314,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 32
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 113,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 199,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 20
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Encounter-mii-exa-patho-encounter-34555.json",
+    "size" : 305,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 27
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 113,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 199,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 15
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Encounter-mii-exa-patho-encounter-87687.json",
+    "size" : 314,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 19
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 113,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 199,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 15
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/List-mii-exa-patho-active-problems-list.json",
+    "size" : 658,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 19
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 113,
+      "length" : 4
+    },
+    {
+      "activity" : "loadLists",
+      "start" : 190,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 199,
+      "length" : 397
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 48
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/List-mii-exa-patho-history-of-present-illness.json",
+    "size" : 671,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 19
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 113,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 199,
+      "length" : 404
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 29
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Media-mii-exa-patho-attached-image.json",
+    "size" : 595,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 19
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 113,
+      "length" : 867
+    },
+    {
+      "activity" : "validate",
+      "start" : 200,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 19
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-patho-biopsy-site-a.json",
+    "size" : 1049,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 18
+    },
+    {
+      "activity" : "scan",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 114,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 200,
+      "length" : 2869
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-patho-diagnostic-conclusion-1.json",
+    "size" : 949,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 19
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 114,
+      "length" : 800
+    },
+    {
+      "activity" : "validate",
+      "start" : 203,
+      "length" : 2391
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-patho-diagnostic-conclusion-2.json",
+    "size" : 849,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 18
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 115,
+      "length" : 1620
+    },
+    {
+      "activity" : "validate",
+      "start" : 205,
+      "length" : 1162
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 16
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-patho-diagnostic-conclusion-3.json",
+    "size" : 913,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 19
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 116,
+      "length" : 759
+    },
+    {
+      "activity" : "validate",
+      "start" : 206,
+      "length" : 1218
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-patho-diagnostic-conclusion-grouper.json",
+    "size" : 1322,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 18
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 117,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 208,
+      "length" : 423
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 44
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-patho-gleason-pattern-a.json",
+    "size" : 934,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 18
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 117,
+      "length" : 1577
+    },
+    {
+      "activity" : "validate",
+      "start" : 208,
+      "length" : 2783
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 29
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-patho-histologic-type-a.json",
+    "size" : 941,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 119,
+      "length" : 1583
+    },
+    {
+      "activity" : "validate",
+      "start" : 211,
+      "length" : 1202
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 16
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-patho-macro-grouper-a.json",
+    "size" : 1018,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 17
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 120,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 212,
+      "length" : 389
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 23
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-patho-micro-grouper-a.json",
+    "size" : 1514,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 18
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 120,
+      "length" : 802
+    },
+    {
+      "activity" : "validate",
+      "start" : 212,
+      "length" : 408
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 31
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-patho-p63-a.json",
+    "size" : 971,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 17
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 121,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 213,
+      "length" : 1189
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 16
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-patho-tissue-length-a.json",
+    "size" : 1054,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 18
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 121,
+      "length" : 806
+    },
+    {
+      "activity" : "validate",
+      "start" : 214,
+      "length" : 807
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 23
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-mii-exa-patho-organization-12345.json",
+    "size" : 430,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 17
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 215,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-mii-exa-patho-organization-123456.json",
+    "size" : 425,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 14
+    },
+    {
+      "activity" : "validate",
+      "start" : 215,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-mii-exa-patho-patient-12345.json",
+    "size" : 218,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 14
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 215,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-mii-exa-patho-patient-34545.json",
+    "size" : 222,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-mii-exa-patho-practitioner-1234.json",
+    "size" : 174,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 11
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 215,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-mii-exa-patho-practitioner-21234.json",
+    "size" : 177,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 10
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-mii-exa-patho-practitioner-2346545.json",
+    "size" : 181,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-mii-exa-patho-practitioner-34456.json",
+    "size" : 177,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 10
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-mii-exa-patho-practitioner-765879.json",
+    "size" : 179,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 10
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 215,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ServiceRequest-mii-exa-patho-request.json",
+    "size" : 1624,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 13
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 215,
+      "length" : 586
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 59
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Specimen-mii-exa-patho-breast-resection-sample.json",
+    "size" : 4464,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 7
+    },
+    {
+      "activity" : "validate",
+      "start" : 215,
+      "length" : 3764
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 14
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 54
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-block.json",
+    "size" : 3085,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 16
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 219,
+      "length" : 3178
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 49
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.json",
+    "size" : 3311,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 13
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 222,
+      "length" : 2463
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 45
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63.json",
+    "size" : 3219,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 11
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 225,
+      "length" : 855
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 44
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Specimen-mii-exa-patho-prostate-resection-sample.json",
+    "size" : 2623,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 14
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 226,
+      "length" : 2022
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 33
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.json",
+    "size" : 3064,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 228,
+      "length" : 1676
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 27
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-lm-patho-logical-model.json",
+    "size" : 102719,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 15
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 36
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 106,
+      "length" : 63
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 122,
+      "length" : 639
+    },
+    {
+      "activity" : "validate",
+      "start" : 150,
+      "length" : 2932
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 394
+    },
+    {
+      "activity" : "generate2",
+      "start" : 246,
+      "length" : 2060
+    },
+    {
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 645
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 321,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 14
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 446,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-active-problems-list.json",
+    "size" : 4343,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 106,
+      "length" : 31
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 7
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 27
+    },
+    {
+      "activity" : "validate",
+      "start" : 153,
+      "length" : 1855
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 233,
+      "length" : 144
+    },
+    {
+      "activity" : "generate2",
+      "start" : 248,
+      "length" : 725
+    },
+    {
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 186
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-additional-specified-grouper.json",
+    "size" : 9894,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 106,
+      "length" : 189
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 33
+    },
+    {
+      "activity" : "validate",
+      "start" : 155,
+      "length" : 2021
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 234,
+      "length" : 179
+    },
+    {
+      "activity" : "generate2",
+      "start" : 249,
+      "length" : 2528
+    },
+    {
+      "activity" : "generate2",
+      "start" : 282,
+      "length" : 200
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 7
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-attached-image.json",
+    "size" : 17521,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 106,
+      "length" : 21
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 37
+    },
+    {
+      "activity" : "validate",
+      "start" : 157,
+      "length" : 942
+    },
+    {
+      "activity" : "generate1",
+      "start" : 234,
+      "length" : 117
+    },
+    {
+      "activity" : "generate2",
+      "start" : 252,
+      "length" : 612
+    },
+    {
+      "activity" : "generate2",
+      "start" : 282,
+      "length" : 158
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 286,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 5
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-base-observation.json",
+    "size" : 11253,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 106,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 98
+    },
+    {
+      "activity" : "validate",
+      "start" : 158,
+      "length" : 772
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 234,
+      "length" : 268
+    },
+    {
+      "activity" : "generate2",
+      "start" : 252,
+      "length" : 1046
+    },
+    {
+      "activity" : "generate2",
+      "start" : 282,
+      "length" : 250
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-bundle.json",
+    "size" : 31346,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 9
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 106,
+      "length" : 231
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 68
+    },
+    {
+      "activity" : "validate",
+      "start" : 158,
+      "length" : 1316
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 3
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 234,
+      "length" : 365
+    },
+    {
+      "activity" : "generate2",
+      "start" : 253,
+      "length" : 1060
+    },
+    {
+      "activity" : "generate2",
+      "start" : 282,
+      "length" : 488
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 15
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-composition.json",
+    "size" : 64061,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 13
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 12
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 127
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 151
+    },
+    {
+      "activity" : "validate",
+      "start" : 160,
+      "length" : 3051
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 4
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 235,
+      "length" : 606
+    },
+    {
+      "activity" : "generate2",
+      "start" : 254,
+      "length" : 2639
+    },
+    {
+      "activity" : "generate2",
+      "start" : 283,
+      "length" : 499
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 23
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 446,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.json",
+    "size" : 16860,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 24
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 9
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 36
+    },
+    {
+      "activity" : "validate",
+      "start" : 163,
+      "length" : 1290
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 235,
+      "length" : 195
+    },
+    {
+      "activity" : "generate2",
+      "start" : 257,
+      "length" : 807
+    },
+    {
+      "activity" : "generate2",
+      "start" : 283,
+      "length" : 171
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 8
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-finding.json",
+    "size" : 38031,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 105,
+      "length" : 8
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 25
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 42
+    },
+    {
+      "activity" : "validate",
+      "start" : 164,
+      "length" : 1295
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 235,
+      "length" : 219
+    },
+    {
+      "activity" : "generate2",
+      "start" : 258,
+      "length" : 4787
+    },
+    {
+      "activity" : "generate2",
+      "start" : 283,
+      "length" : 227
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 10
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-history-of-present-illness.json",
+    "size" : 4192,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 18
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 22
+    },
+    {
+      "activity" : "validate",
+      "start" : 165,
+      "length" : 1014
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 236,
+      "length" : 102
+    },
+    {
+      "activity" : "generate2",
+      "start" : 263,
+      "length" : 387
+    },
+    {
+      "activity" : "generate2",
+      "start" : 284,
+      "length" : 55
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 4
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-intraoperative-grouper.json",
+    "size" : 9611,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 28
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 9
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 29
+    },
+    {
+      "activity" : "validate",
+      "start" : 166,
+      "length" : 1137
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 236,
+      "length" : 217
+    },
+    {
+      "activity" : "generate2",
+      "start" : 263,
+      "length" : 1138
+    },
+    {
+      "activity" : "generate2",
+      "start" : 284,
+      "length" : 128
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 8
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-macroscopic-grouper.json",
+    "size" : 9655,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 28
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 29
+    },
+    {
+      "activity" : "validate",
+      "start" : 168,
+      "length" : 1219
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 236,
+      "length" : 181
+    },
+    {
+      "activity" : "generate2",
+      "start" : 264,
+      "length" : 840
+    },
+    {
+      "activity" : "generate2",
+      "start" : 284,
+      "length" : 125
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-microscopic-grouper.json",
+    "size" : 9655,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 23
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 28
+    },
+    {
+      "activity" : "validate",
+      "start" : 169,
+      "length" : 1155
+    },
+    {
+      "activity" : "generate1",
+      "start" : 236,
+      "length" : 175
+    },
+    {
+      "activity" : "generate2",
+      "start" : 265,
+      "length" : 703
+    },
+    {
+      "activity" : "generate2",
+      "start" : 284,
+      "length" : 126
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 8
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-problem-list-item.json",
+    "size" : 4459,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 21
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 30
+    },
+    {
+      "activity" : "validate",
+      "start" : 170,
+      "length" : 590
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 236,
+      "length" : 154
+    },
+    {
+      "activity" : "generate2",
+      "start" : 266,
+      "length" : 3866
+    },
+    {
+      "activity" : "generate2",
+      "start" : 284,
+      "length" : 109
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-report.json",
+    "size" : 74251,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 14
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 20
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 28
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 155
+    },
+    {
+      "activity" : "validate",
+      "start" : 171,
+      "length" : 1943
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 236,
+      "length" : 388
+    },
+    {
+      "activity" : "generate2",
+      "start" : 269,
+      "length" : 896
+    },
+    {
+      "activity" : "generate2",
+      "start" : 284,
+      "length" : 136
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 15
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 446,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-section-grouper.json",
+    "size" : 12047,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 1
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 33
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 41
+    },
+    {
+      "activity" : "validate",
+      "start" : 173,
+      "length" : 762
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 237,
+      "length" : 172
+    },
+    {
+      "activity" : "generate2",
+      "start" : 270,
+      "length" : 828
+    },
+    {
+      "activity" : "generate2",
+      "start" : 284,
+      "length" : 187
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 7
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-service-request.json",
+    "size" : 53551,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 11
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 15
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 32
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 54
+    },
+    {
+      "activity" : "validate",
+      "start" : 173,
+      "length" : 1845
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 237,
+      "length" : 303
+    },
+    {
+      "activity" : "generate2",
+      "start" : 271,
+      "length" : 724
+    },
+    {
+      "activity" : "generate2",
+      "start" : 284,
+      "length" : 108
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 12
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-patho-specimen.json",
+    "size" : 26244,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 9
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 107,
+      "length" : 46
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 123,
+      "length" : 77
+    },
+    {
+      "activity" : "validate",
+      "start" : 175,
+      "length" : 2595
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 190,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 190,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 237,
+      "length" : 398
+    },
+    {
+      "activity" : "generate2",
+      "start" : 272,
+      "length" : 1587
+    },
+    {
+      "activity" : "generate2",
+      "start" : 285,
+      "length" : 227
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 15
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Substance-mii-exa-patho-canadabalsam.json",
+    "size" : 380,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 17
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 124,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 229,
+      "length" : 390
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 274,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Substance-mii-exa-patho-eosin-y.json",
+    "size" : 369,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 16
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 124,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 230,
+      "length" : 426
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 274,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Substance-mii-exa-patho-hematoxylin-stain.json",
+    "size" : 388,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 17
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 230,
+      "length" : 425
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 274,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Substance-mii-exa-patho-microscope-slide-mounting-medium.json",
+    "size" : 419,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 17
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 124,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 231,
+      "length" : 422
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 274,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Substance-mii-exa-patho-neutral-buffered-formalin.json",
+    "size" : 405,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 15
+    },
+    {
+      "activity" : "validate",
+      "start" : 231,
+      "length" : 404
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 274,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Substance-mii-exa-patho-p63-immunostain.json",
+    "size" : 1029,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 124,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 231,
+      "length" : 418
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 274,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Substance-mii-exa-patho-paraffin.json",
+    "size" : 375,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 232,
+      "length" : 413
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 274,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-all-loinc.json",
+    "size" : 1590,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 12
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 8
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 124,
+      "length" : 522
+    },
+    {
+      "activity" : "validate",
+      "start" : 133,
+      "length" : 1480
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 10
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 274,
+      "length" : 436
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-collection-method-snomed-ct.json",
+    "size" : 2207,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 10
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 124,
+      "length" : 431
+    },
+    {
+      "activity" : "validate",
+      "start" : 134,
+      "length" : 1012
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 9
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 274,
+      "length" : 793
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-composition-type-kdl.json",
+    "size" : 2349,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 16
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 41
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 124,
+      "length" : 14
+    },
+    {
+      "activity" : "validate",
+      "start" : 135,
+      "length" : 1274
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 275,
+      "length" : 200
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-composition-type-snomed-ct.json",
+    "size" : 2225,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 16
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 125,
+      "length" : 385
+    },
+    {
+      "activity" : "validate",
+      "start" : 136,
+      "length" : 1016
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 275,
+      "length" : 468
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-container-type-snomed-ct.json",
+    "size" : 2741,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 16
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 125,
+      "length" : 477
+    },
+    {
+      "activity" : "validate",
+      "start" : 137,
+      "length" : 1401
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 275,
+      "length" : 522
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-media-modality-snomed-ct.json",
+    "size" : 2236,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 16
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 125,
+      "length" : 405
+    },
+    {
+      "activity" : "validate",
+      "start" : 139,
+      "length" : 1351
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 276,
+      "length" : 499
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 446,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-problem-list-snomed-ct.json",
+    "size" : 5675,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 15
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 5
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 126,
+      "length" : 2792
+    },
+    {
+      "activity" : "validate",
+      "start" : 140,
+      "length" : 3357
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 14
+    },
+    {
+      "activity" : "generate2",
+      "start" : 276,
+      "length" : 261
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-processing-procedure-snomed-ct.json",
+    "size" : 2197,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 12
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 129,
+      "length" : 412
+    },
+    {
+      "activity" : "validate",
+      "start" : 143,
+      "length" : 942
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 277,
+      "length" : 751
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-report-category-hl7.json",
+    "size" : 2150,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 11
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 30
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 129,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 144,
+      "length" : 554
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 277,
+      "length" : 84
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-report-code-loinc.json",
+    "size" : 3618,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 11
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 129,
+      "length" : 419
+    },
+    {
+      "activity" : "validate",
+      "start" : 145,
+      "length" : 1407
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 278,
+      "length" : 484
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-section-types-loinc.json",
+    "size" : 2980,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 10
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 129,
+      "length" : 410
+    },
+    {
+      "activity" : "validate",
+      "start" : 146,
+      "length" : 1377
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 278,
+      "length" : 61
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-patho-service-request-code.json",
+    "size" : 9930,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 106,
+      "length" : 11
+    },
+    {
+      "activity" : "load",
+      "start" : 106,
+      "length" : 4
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 108,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 130,
+      "length" : 2784
+    },
+    {
+      "activity" : "validate",
+      "start" : 148,
+      "length" : 2208
+    },
+    {
+      "activity" : "translate",
+      "start" : 232,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 238,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 278,
+      "length" : 2591
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 364,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 6658,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 2736
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-patho-specimen-intro.md",
+    "size" : 426
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-patho-macroscopic-grouper-intro.md",
+    "size" : 191
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-patho-finding-intro.md",
+    "size" : 191
+  },
+  {
+    "name" : "/input/intro-notes/CapabilityStatement-mii-cps-patho-capability-statement-intro.md",
+    "size" : 997
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper-intro.md",
+    "size" : 191,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-patho-microscopic-grouper-intro.md",
+    "size" : 191
+  },
+  {
+    "name" : "/input/pagecontent/terminologien.md",
+    "size" : 8952,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 27
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/hierarchie.md",
+    "size" : 11940,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/version-history.md",
+    "size" : 922
+  },
+  {
+    "name" : "/input/pagecontent/changes.md",
+    "size" : 3743,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/beschreibung.md",
+    "size" : 9619,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/translationinfo.md",
+    "size" : 1766
+  },
+  {
+    "name" : "/input/pagecontent/datensaetze.md",
+    "size" : 9490
+  },
+  {
+    "name" : "/input/pagecontent/profile.md",
+    "size" : 5223,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/referenzen.md",
+    "size" : 977
+  },
+  {
+    "name" : "/input/pagecontent/szenarien.md",
+    "size" : 7808,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 3292
+  },
+  {
+    "name" : "/input/pagecontent/uml.md",
+    "size" : 1200
+  },
+  {
+    "name" : "/input/pagecontent/kontext.md",
+    "size" : 3102,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 2297
+  },
+  {
+    "name" : "/input/pagecontent/anwendungsfaelle.md",
+    "size" : 660
+  },
+  {
+    "name" : "/input/intro-notes",
+    "size" : 0
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-patho-specimen-intro.md",
+    "size" : 426,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-patho-macroscopic-grouper-intro.md",
+    "size" : 191
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-patho-finding-intro.md",
+    "size" : 191
+  },
+  {
+    "name" : "/input/intro-notes/CapabilityStatement-mii-cps-patho-capability-statement-intro.md",
+    "size" : 997
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper-intro.md",
+    "size" : 191
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-patho-microscopic-grouper-intro.md",
+    "size" : 191
+  },
+  {
+    "name" : "/template/config",
+    "size" : 0
+  },
+  {
+    "name" : "/template/config/_config.yml",
+    "size" : 140
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images/Specimen.png",
+    "size" : 177651
+  },
+  {
+    "name" : "/input/images/GrouperNachher.png",
+    "size" : 136595
+  },
+  {
+    "name" : "/input/images/patho_observation_dependencies_v1.0.0.png",
+    "size" : 38867,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/patho_profile_relationships_v1.0.0.png",
+    "size" : 108080
+  },
+  {
+    "name" : "/input/images/ArtDecor_ganz.PNG",
+    "size" : 8348
+  },
+  {
+    "name" : "/input/images/ArtDecor_Probe.PNG",
+    "size" : 10700,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/ArtDecor_Beobachtungsberichtabschnitt.PNG",
+    "size" : 20362
+  },
+  {
+    "name" : "/input/images/GrouperVorher.png",
+    "size" : 130679
+  },
+  {
+    "name" : "/input/images/patho_uml_v2026.png",
+    "size" : 158097
+  },
+  {
+    "name" : "/input/images/ArtDecor_Untersuchungsauftrag.PNG",
+    "size" : 13135,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 93451,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 281,
+      "length" : 3
+    }]
+  }]
+}
