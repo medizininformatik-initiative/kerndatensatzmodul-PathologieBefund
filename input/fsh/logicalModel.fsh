@@ -1,5 +1,6 @@
  // LogicalModel definition
 Logical: MII_LM_Patho_Logical_Model
+Parent: Element
 Id: mii-lm-patho-logical-model
 Title: "MII LM Patho Logical Model"
 Description: "Logical Model for the graphical reprensentation of the respective Art-Decor Model"
