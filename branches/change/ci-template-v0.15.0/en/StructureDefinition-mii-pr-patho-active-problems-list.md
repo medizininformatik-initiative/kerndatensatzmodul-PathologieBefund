@@ -1,4 +1,4 @@
-# MII PR Patho Active Problems List - MII IG Modul Patho v2027.0.0-ballot
+# MII PR Patho Active Problems List - MII IG Modul Patho v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-active-problems-list | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-30 | *Computable Name*:MII_PR_Patho_Active_Problems_List |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-active-problems-list | *Version*:2027.0.0 |
+| Active as of 2026-12-10 | *Computable Name*:MII_PR_Patho_Active_Problems_List |
 
  
 The **MII PR Patho Active Problems** profile of the [List](http://hl7.org/fhir/R4/list.html) resource represents a list of the diseases and/or problems of the patient present at the time of examination, which represent the submitter's clinical question within the Supporting Information of the [MII PR Patho Service Request](StructureDefinition-mii-pr-patho-service-request.md) profile. 
@@ -39,7 +39,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-patho-acti
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-patho-active-problems-list",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-active-problems-list",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Patho_Active_Problems_List",
   "_name" : {
     "extension" : [{
@@ -69,7 +69,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-patho-acti
     }]
   },
   "status" : "active",
-  "date" : "2026-11-30T08:58:21+00:00",
+  "date" : "2026-12-10T10:49:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

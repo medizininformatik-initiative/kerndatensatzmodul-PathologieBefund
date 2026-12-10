@@ -1,4 +1,4 @@
-# MII VS Patho Report Category HL7 - MII IG Modul Patho v2027.0.0-ballot
+# MII VS Patho Report Category HL7 - MII IG Modul Patho v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-category-hl7 | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-30 | *Computable Name*:MII_VS_Patho_Report_Category_HL7 |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-category-hl7 | *Version*:2027.0.0 |
+| Active as of 2026-12-10 | *Computable Name*:MII_VS_Patho_Report_Category_HL7 |
 
  
 ValueSet for the categorization of Pathology Report documents 
@@ -37,7 +37,7 @@ ValueSet for the categorization of Pathology Report documents
   "resourceType" : "ValueSet",
   "id" : "mii-vs-patho-report-category-hl7",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-category-hl7",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Patho_Report_Category_HL7",
   "_name" : {
     "extension" : [{
@@ -68,7 +68,7 @@ ValueSet for the categorization of Pathology Report documents
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T08:58:21+00:00",
+  "date" : "2026-12-10T10:49:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
