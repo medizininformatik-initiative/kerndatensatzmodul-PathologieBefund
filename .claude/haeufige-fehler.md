@@ -78,7 +78,7 @@ Codes zu entfernen wäre falsch. Dokumentiert in `input/ignoreWarnings.txt`.
 
 ## 4. Lokaler Build ≠ CI
 
-Lokal (`./_build.sh build`) läuft der Publisher gegen **`tx.fhir.org`**, in CI
+Lokal (`java -jar input-cache/publisher.jar -ig .`) läuft der Publisher gegen **`tx.fhir.org`**, in CI
 gegen **SU-TermServ**. Die beiden Server widersprechen sich bei Displays
 (`Hematoxylin` vs. `Haematoxylin`), bei Editionen (`20260701` vs. `20250201`)
 und bei der Strenge der Prüfung.

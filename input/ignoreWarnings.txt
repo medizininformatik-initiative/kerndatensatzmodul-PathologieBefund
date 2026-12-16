@@ -41,3 +41,6 @@ Der Code 60568-3 ist im System http://loinc.org nicht gültig
 Der Code 701627004 ist im System http://snomed.info/sct nicht gültig
 Der Code 706053007 ist im System http://snomed.info/sct nicht gültig
 Der Code 706582001 ist im System http://snomed.info/sct nicht gültig
+
+# ICD-O-3 8140/3 wird ueber das Basismodul aus dem BfArM-Paket bfarm.terminologien.icdo3 aufgeloest, dessen CodeSystem keine Bezeichnungen liefert ("Default display is 'null'"); jede Display-Angabe wird daher abgelehnt, "Adenokarzinom o.n.A." ist die korrekte deutsche Bezeichnung.
+Wrong Display Name 'Adenokarzinom o.n.A.' for http://terminology.hl7.org/CodeSystem/icd-o-3#8140/3. There are no valid display names found for language(s) 'de'. Default display is 'null'
