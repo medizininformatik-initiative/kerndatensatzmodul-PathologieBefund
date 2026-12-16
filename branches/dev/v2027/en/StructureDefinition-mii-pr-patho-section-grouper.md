@@ -56,7 +56,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-patho-sect
     }]
   },
   "status" : "active",
-  "date" : "2026-12-16T15:55:12+00:00",
+  "date" : "2026-12-16T16:11:05+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
