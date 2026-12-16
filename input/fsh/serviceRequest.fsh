@@ -343,6 +343,7 @@ Description: "Pathology Service Request Example"
 Instance: mii-exa-patho-request
 InstanceOf: mii-pr-patho-service-request
 Usage: #example
+Description: "Untersuchungsauftrag an die Pathologie für eine Prostatastanzbiopsie, mit Anamnese und Problemliste"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request|2027.0.0"
 //* category = $sct#108252007 "Laboratory procedure (procedure" - Ist fixed auf einen anderen Code
 * identifier.type = $v2-0203#PLAC
@@ -364,7 +365,7 @@ Instance: mii-exa-patho-problem-list-item-1
 InstanceOf: mii-pr-patho-problem-list-item
 Usage: #example
 Title: "MII EXA Patho Problem List Item 1"
-Description: "Pathology Problem List Item Example"
+Description: "Problemlisteneintrag: maligne Neoplasie (aktuelles Problem)"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item|2027.0.0"
 * category[problem-list-item] = $cs-hl7-condition-category#problem-list-item
 * code = $SCT#363346000 "Malignant neoplastic disease"
@@ -374,7 +375,7 @@ Instance: mii-exa-patho-problem-list-item-2
 InstanceOf: mii-pr-patho-problem-list-item
 Usage: #example
 Title: "MII EXA Patho Problem List Item 2"
-Description: "Pathology Problem List Item Example"
+Description: "Problemlisteneintrag: maligne Neoplasie in der Vorgeschichte"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item|2027.0.0"
 * category[problem-list-item] = $cs-hl7-condition-category#problem-list-item
 * code = $SCT#266987004 "H/O: malignant neoplasm"
@@ -384,7 +385,7 @@ Instance: mii-exa-patho-history-of-present-illness
 InstanceOf: mii-pr-patho-history-of-present-illness
 Usage: #example
 Title: "MII EXA Patho History Of Present Illness"
-Description: "Pathology History of Present Illness List Example"
+Description: "Anamnese zum Untersuchungsauftrag mit maligner Neoplasie in der Vorgeschichte"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-history-of-present-illness|2027.0.0"
 * status = #current 
 * mode = #snapshot
@@ -396,7 +397,7 @@ Instance: mii-exa-patho-active-problems-list
 InstanceOf: mii-pr-patho-active-problems-list
 Usage: #example
 Title: "MII EXA Patho Active Problems List"
-Description: "Pathology Active Problems List List Example"
+Description: "Liste aktiver Probleme zum Untersuchungsauftrag mit maligner Neoplasie"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-active-problems-list|2027.0.0"
 * status = #current 
 * mode = #snapshot

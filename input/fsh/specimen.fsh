@@ -227,6 +227,7 @@ Description: "HE-stained slide from Prostate tru-cut biopsy sample (specimen)"
 Instance: mii-exa-patho-prostate-tru-cut-biopsy-sample
 InstanceOf: mii-pr-patho-specimen
 Usage: #example
+Description: "Einsendeprobe (Part) A: Prostatastanze aus der rechten lateralen peripheren Zone, in Formalin"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * status = #available
 * text.status = #additional
@@ -257,6 +258,7 @@ Usage: #example
 Instance: mii-exa-patho-prostate-biopsy-block
 InstanceOf: mii-pr-patho-specimen
 Usage: #example
+Description: "Paraffinblock A1 aus der Prostatastanze A (Kind des Parts)"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * status = #available
 * text.status = #additional
@@ -285,6 +287,7 @@ Usage: #example
 Instance: mii-exa-patho-prostate-biopsy-schnitt-HE
 InstanceOf: mii-pr-patho-specimen
 Usage: #example
+Description: "HE-gefärbter Schnitt aus Block A1"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * status = #available
 * text.status = #additional
@@ -315,6 +318,7 @@ Usage: #example
 Instance: mii-exa-patho-prostate-biopsy-schnitt-p63
 InstanceOf: mii-pr-patho-specimen
 Usage: #example
+Description: "p63-immunhistochemisch gefärbter Schnitt aus Block A1"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * status = #available
 * text.status = #additional
@@ -386,6 +390,7 @@ Description: "Canada balsam (substance)"
 Instance: mii-exa-patho-p63-immunostain
 InstanceOf: $mii-bio-additive
 Usage: #example
+Description: "p63-Immunfärbung (Substanz) für den Immunschnitt"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance"
 * identifier.type = $v2-0203#LI "Labor and industries number"
 * identifier.value = "p63"

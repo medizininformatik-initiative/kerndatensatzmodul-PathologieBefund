@@ -126,6 +126,7 @@ Description: "Grouper for all Macroscopic Observations of Specimen B (2nd punch)
 Instance: mii-exa-patho-macro-grouper-a
 InstanceOf: mii-pr-patho-macroscopic-grouper
 Usage: #example
+Description: "Makroskopie-Grouper der Prostatastanze A mit Entnahmeort und Zylinderlänge"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-macroscopic-grouper|2027.0.0"
 * text.status = #additional
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h1>Makroskopische Beurteilung</h1><p><b>Probe A: 1,2 cm langer weißlicher Gewebszylinder aus dem rechten lateralen Prostataseitenlappen peripher </b></p></div>"
@@ -204,6 +205,7 @@ Description: "Grouper for all Microscopic Observations of Specimen A"
 Instance: mii-exa-patho-micro-grouper-a
 InstanceOf: mii-pr-patho-microscopic-grouper
 Usage: #example
+Description: "Mikroskopie-Grouper der Prostatastanze A mit histologischem Typ, Gleason-Muster und p63"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-microscopic-grouper|2027.0.0"
 * text.status = #additional
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h1>Mikroskopische Beurteilung</h1><p><b>Probe A: Prostatastanze mit herdförmiger kontinuierlicher Infiltration durch unscharf begrenzte Verbände eines kleintubulär wachse (Gleason-Muster 3), die sich zwischen ortständige Drüsen schieben und ca. 30% der Schnittfläche des Zylinders einnehmen</b></p></div>"
@@ -362,6 +364,7 @@ Description: "Example for a diagnostic conclusion"
 Instance: mii-exa-patho-diagnostic-conclusion-grouper
 InstanceOf: mii-pr-patho-diagnostic-conclusion-grouper
 Usage: #example
+Description: "Grouper der diagnostischen Schlussfolgerung: azinäres Adenokarzinom, Gleason 3+3=6, ISUP-Gradgruppe 1"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-diagnostic-conclusion-grouper|2027.0.0"
 * text.status = #additional
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h1>Zusammenfassende Beurteilung</h1><p><b>Azinäres Adenokarzinom der Prostata im untersuchten Stanzzylinder, Gleason-Score 3+3=6, ISUP Gradgruppe 1</b></p></div>"

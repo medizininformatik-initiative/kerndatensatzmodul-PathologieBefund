@@ -126,22 +126,10 @@
           "target": "MII EXA Patho Active Problems List"
         },
         {
-          "id": "ImplementationGuide.definition.resource.description",
-          "context": "ImplementationGuide.definition.resource.description",
-          "source": "Pathology Active Problems List List Example",
-          "target": "Pathology Active Problems List List Example"
-        },
-        {
           "id": "ImplementationGuide.definition.resource.name",
           "context": "ImplementationGuide.definition.resource.name",
           "source": "MII EXA Patho Attached Image",
           "target": "MII EXA Patho Attached Image"
-        },
-        {
-          "id": "ImplementationGuide.definition.resource.description",
-          "context": "ImplementationGuide.definition.resource.description",
-          "source": "Example for Attached Image",
-          "target": "Example for Attached Image"
         },
         {
           "id": "ImplementationGuide.definition.resource.name",
@@ -162,12 +150,6 @@
           "target": "MII EXA Patho History Of Present Illness"
         },
         {
-          "id": "ImplementationGuide.definition.resource.description",
-          "context": "ImplementationGuide.definition.resource.description",
-          "source": "Pathology History of Present Illness List Example",
-          "target": "Pathology History of Present Illness List Example"
-        },
-        {
           "id": "ImplementationGuide.definition.resource.name",
           "context": "ImplementationGuide.definition.resource.name",
           "source": "MII EXA Patho Left Breast Body Structure",
@@ -184,12 +166,6 @@
           "context": "ImplementationGuide.definition.resource.name",
           "source": "MII EXA Patho Problem List Item 1",
           "target": "MII EXA Patho Problem List Item 1"
-        },
-        {
-          "id": "ImplementationGuide.definition.resource.description",
-          "context": "ImplementationGuide.definition.resource.description",
-          "source": "Pathology Problem List Item Example",
-          "target": "Pathology Problem List Item Example"
         },
         {
           "id": "ImplementationGuide.definition.resource.name",
@@ -856,6 +832,222 @@
           "context": "A short title used to represent this page in navigational structures such as table of contents, bread crumbs, etc.",
           "source": "Profile",
           "target": "Profiles"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Fiktiver Patient (Max Mustermann, geb. 1959), Subjekt der Prostata-Beispiele",
+          "target": "Fictitious patient (Max Mustermann, born 1959), subject of the prostate examples"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Fiktive Patientin (Erika Musterfrau, geb. 1962), Subjekt des Mamma-Beispiels und der Beispiel-Composition",
+          "target": "Fictitious patient (Erika Musterfrau, born 1962), subject of the breast example and the example composition"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Befundende Pathologin: Performer des Befundberichts, Autorin der Composition",
+          "target": "Reporting pathologist: performer of the pathology report, author of the composition"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Pathologe als rechtlich verantwortlicher Attester der Composition",
+          "target": "Pathologist as legally responsible attester of the composition"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Einsendender Urologe, Auftraggeber (requester) des Untersuchungsauftrags",
+          "target": "Submitting urologist, requester of the pathology service request"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Pathologe beim Zuschnitt, erstellt den Gewebeblock",
+          "target": "Pathologist performing grossing, creates the tissue block"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "MTL im Labor, fertigt den p63-Immunschnitt an",
+          "target": "Laboratory technologist, prepares the p63 immunostained slide"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Stationärer Fall, in dem der Prostata-Befundbericht erstellt wurde",
+          "target": "Inpatient encounter in which the prostate pathology report was created"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Ambulanter Fall der Beispiel-Composition",
+          "target": "Outpatient encounter of the example composition"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Stationärer Fall, aus dem der Untersuchungsauftrag gestellt wurde",
+          "target": "Inpatient encounter from which the service request was placed"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Institut für Pathologie als befundende Einrichtung",
+          "target": "Institute of Pathology as the reporting organization"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Klinikum Musterstadt, verwahrende Einrichtung (custodian) der Composition",
+          "target": "Klinikum Musterstadt, custodian of the composition"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Makroskopie: Länge des Stanzzylinders A (1,2 cm)",
+          "target": "Macroscopy: length of tissue core A (1.2 cm)"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Makroskopie: Entnahmeort der Stanze A (rechte laterale mittlere periphere Zone der Prostata)",
+          "target": "Macroscopy: biopsy site of core A (right lateral middle peripheral zone of prostate)"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Mikroskopie: p63-Immunhistochemie an Stanze A, Tumorzellen negativ",
+          "target": "Microscopy: p63 immunohistochemistry on core A, tumor cells negative"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Mikroskopie: primäres Gleason-Muster 3 in Stanze A",
+          "target": "Microscopy: primary Gleason pattern 3 in core A"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Mikroskopie: histologischer Typ azinäres Adenokarzinom in Stanze A",
+          "target": "Microscopy: histologic type acinar adenocarcinoma in core A"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Diagnostische Schlussfolgerung: Morphologie nach ICD-O-3 (8140/3 Adenokarzinom o.n.A.)",
+          "target": "Diagnostic conclusion: ICD-O-3 morphology (8140/3 adenocarcinoma NOS)"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Diagnostische Schlussfolgerung: Gleason-Score 6 (3+3)",
+          "target": "Diagnostic conclusion: Gleason score 6 (3+3)"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Diagnostische Schlussfolgerung: ISUP-Gradgruppe 1",
+          "target": "Diagnostic conclusion: ISUP grade group 1"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Makroskopie-Grouper der Prostatastanze A mit Entnahmeort und Zylinderlänge",
+          "target": "Macroscopy grouper of prostate core A with biopsy site and core length"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Mikroskopie-Grouper der Prostatastanze A mit histologischem Typ, Gleason-Muster und p63",
+          "target": "Microscopy grouper of prostate core A with histologic type, Gleason pattern and p63"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Grouper der diagnostischen Schlussfolgerung: azinäres Adenokarzinom, Gleason 3+3=6, ISUP-Gradgruppe 1",
+          "target": "Diagnostic conclusion grouper: acinar adenocarcinoma, Gleason 3+3=6, ISUP grade group 1"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Fotodokumentation (HE-Schnitt) zur Prostatastanze, als Bild an den Befundbericht angehängt",
+          "target": "Photo documentation (H&E slide) of the prostate core, attached to the pathology report"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Pathologie-Befundbericht einer Prostatastanzbiopsie: azinäres Adenokarzinom, ISUP-Gradgruppe 1",
+          "target": "Pathology report of a prostate core biopsy: acinar adenocarcinoma, ISUP grade group 1"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Dokument (Composition) zum Prostata-Befundbericht mit Befundtext als Section",
+          "target": "Document (composition) for the prostate pathology report with the report text as section"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Untersuchungsauftrag an die Pathologie für eine Prostatastanzbiopsie, mit Anamnese und Problemliste",
+          "target": "Pathology service request for a prostate core biopsy, with history and problem list"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Problemlisteneintrag: maligne Neoplasie (aktuelles Problem)",
+          "target": "Problem list item: malignant neoplastic disease (active problem)"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Problemlisteneintrag: maligne Neoplasie in der Vorgeschichte",
+          "target": "Problem list item: history of malignant neoplasm"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Anamnese zum Untersuchungsauftrag mit maligner Neoplasie in der Vorgeschichte",
+          "target": "History of present illness for the service request, with history of malignant neoplasm"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Liste aktiver Probleme zum Untersuchungsauftrag mit maligner Neoplasie",
+          "target": "Active problems list for the service request, with malignant neoplastic disease"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Einsendeprobe (Part) A: Prostatastanze aus der rechten lateralen peripheren Zone, in Formalin",
+          "target": "Submitted specimen (part) A: prostate tru-cut core from the right lateral peripheral zone, in formalin"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "Paraffinblock A1 aus der Prostatastanze A (Kind des Parts)",
+          "target": "Paraffin block A1 from prostate core A (child of the part)"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "HE-gefärbter Schnitt aus Block A1",
+          "target": "H&E-stained slide from block A1"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "p63-immunhistochemisch gefärbter Schnitt aus Block A1",
+          "target": "p63 immunostained slide from block A1"
+        },
+        {
+          "id": "ImplementationGuide.definition.resource.description",
+          "context": "ImplementationGuide.definition.resource.description",
+          "source": "p63-Immunfärbung (Substanz) für den Immunschnitt",
+          "target": "p63 immunostain (substance) for the immunostained slide"
         }
       ]
     }

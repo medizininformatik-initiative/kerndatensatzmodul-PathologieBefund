@@ -75,7 +75,7 @@ Instance: mii-exa-patho-attached-image
 InstanceOf: mii-pr-patho-attached-image
 Usage: #example
 Title: "MII EXA Patho Attached Image"
-Description: "Example for Attached Image"
+Description: "Fotodokumentation (HE-Schnitt) zur Prostatastanze, als Bild an den Befundbericht angehängt"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-attached-image|2027.0.0"
 * status = #completed
 * subject = Reference(mii-exa-patho-prostate-tru-cut-biopsy-sample)

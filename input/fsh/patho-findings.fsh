@@ -182,6 +182,7 @@ Description: "Tissue length of Specimen B (2nd punch)"
 Instance: mii-exa-patho-tissue-length-a
 InstanceOf: mii-pr-patho-finding
 Usage: #example
+Description: "Makroskopie: Länge des Stanzzylinders A (1,2 cm)"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding|2027.0.0"
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22634-0 
@@ -201,6 +202,7 @@ Usage: #example
 Instance: mii-exa-patho-biopsy-site-a
 InstanceOf: mii-pr-patho-finding
 Usage: #example
+Description: "Makroskopie: Entnahmeort der Stanze A (rechte laterale mittlere periphere Zone der Prostata)"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding|2027.0.0"
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22634-0 
@@ -246,6 +248,7 @@ Description: "[Microscopic Finding] Gleason pattern.primary in prostate tumor fo
 Instance: mii-exa-patho-p63-a
 InstanceOf: mii-pr-patho-finding
 Usage: #example
+Description: "Mikroskopie: p63-Immunhistochemie an Stanze A, Tumorzellen negativ"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding|2027.0.0"
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22635-7
@@ -260,6 +263,7 @@ Usage: #example
 Instance: mii-exa-patho-gleason-pattern-a
 InstanceOf: mii-pr-patho-finding
 Usage: #example
+Description: "Mikroskopie: primäres Gleason-Muster 3 in Stanze A"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding|2027.0.0"
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22635-7
@@ -276,6 +280,7 @@ Usage: #example
 Instance: mii-exa-patho-histologic-type-a
 InstanceOf: mii-pr-patho-finding
 Usage: #example
+Description: "Mikroskopie: histologischer Typ azinäres Adenokarzinom in Stanze A"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding|2027.0.0"
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22635-7
@@ -327,6 +332,7 @@ Description: "Example for diagnostic conclusion"
 Instance: mii-exa-patho-diagnostic-conclusion-1
 InstanceOf: mii-pr-patho-finding
 Usage: #example
+Description: "Diagnostische Schlussfolgerung: Morphologie nach ICD-O-3 (8140/3 Adenokarzinom o.n.A.)"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding|2027.0.0"
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22637-3
@@ -341,6 +347,7 @@ Usage: #example
 Instance: mii-exa-patho-diagnostic-conclusion-2
 InstanceOf: mii-pr-patho-finding
 Usage: #example
+Description: "Diagnostische Schlussfolgerung: Gleason-Score 6 (3+3)"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding|2027.0.0"
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22637-3
@@ -353,6 +360,7 @@ Usage: #example
 Instance: mii-exa-patho-diagnostic-conclusion-3
 InstanceOf: mii-pr-patho-finding
 Usage: #example
+Description: "Diagnostische Schlussfolgerung: ISUP-Gradgruppe 1"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding|2027.0.0"
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22637-3

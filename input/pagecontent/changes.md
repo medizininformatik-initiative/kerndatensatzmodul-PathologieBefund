@@ -6,6 +6,7 @@
 - `changed` Abhängigkeit ISiK 5.1.2 → 6.0.0 (Eltern von Composition, Bundle und Composition.author)
 - `documentation` Finding: Link auf den HL7 IG Structured Data Capture versionsunabhängig
 - `fix` Logical Model `mii-lm-patho-logical-model` leitet von `Element` ab statt von `Base`. `Base` gibt es erst ab FHIR R5; abhängige Module konnten für das Modell keinen Snapshot erzeugen.
+- `documentation` Terminologien: Abschnitt Färbeergebnisse ergänzt (Finding mit Specimen-Referenz, IHC/ISH nach Modul Molekulares Tumorboard, Signalzählung bei ISH) (#273)
 
 ### 2027.0.0-ballot.rc1
 - `documentation` Verweise auf den [Prostate Cancer Spec IG](https://bih-cei.github.io/ProstateCancerSpec/index.html) als Referenzbeispiel ergänzt
