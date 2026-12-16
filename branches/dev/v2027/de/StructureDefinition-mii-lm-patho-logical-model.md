@@ -17,21 +17,21 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
 
-Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base) 
+Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base) 
+Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base) 
+Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
  **Snapshot-AnsichtView** 
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base) 
+Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
  
 
@@ -76,7 +76,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-12-16T08:58:11+00:00",
+  "date" : "2026-12-16T09:12:41+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -111,10 +111,15 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-patho
     }]
   }],
   "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "rim",
+    "uri" : "http://hl7.org/v3",
+    "name" : "RIM Mapping"
+  }],
   "kind" : "logical",
   "abstract" : false,
   "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-lm-patho-logical-model",
-  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Base",
+  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Element",
   "derivation" : "specialization",
   "differential" : {
     "element" : [{
