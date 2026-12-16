@@ -18,7 +18,7 @@ Profil: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) vers
 
 **value**: Gleason Pattern 3
 
-**specimen**: [Specimen: identifier = Filler Identifier: E12345_21-A1-HE; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Tissue section](Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.md)
+**specimen**: [Specimen: identifier = Filler Identifier: E12345_21-A1-HE; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Gewebeschnitt](Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.md)
 
 
 

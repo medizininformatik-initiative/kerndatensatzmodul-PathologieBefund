@@ -16,7 +16,7 @@ Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) ve
 
 **status**: Available
 
-**type**: Tissue block specimen
+**type**: Gewebeblock-Probe
 
 **subject**: [Max Mustermann Male, DoB: 1959-08-24](Patient-mii-exa-patho-patient-12345.md)
 
@@ -43,7 +43,7 @@ Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) ve
 | | | |
 | :--- | :--- | :--- |
 | - | **Type** | **Additive[x]** |
-| * | Tissue cassette | [Substance Paraffin wax](Substance-mii-exa-patho-paraffin.md) |
+| * | Tissue cassette | [Substance Paraffinwachs](Substance-mii-exa-patho-paraffin.md) |
 
 
 
@@ -75,7 +75,7 @@ Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) ve
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "1201985008",
-      "display" : "Tissue block specimen"
+      "display" : "Gewebeblock-Probe"
     }]
   },
   "subject" : {

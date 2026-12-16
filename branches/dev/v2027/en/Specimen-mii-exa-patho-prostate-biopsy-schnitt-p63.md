@@ -16,11 +16,11 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
 
 **status**: Available
 
-**type**: Tissue section
+**type**: Gewebeschnitt
 
 **subject**: [Max Mustermann Male, DoB: 1959-08-24](Patient-mii-exa-patho-patient-12345.md)
 
-**parent**: [Specimen: identifier = Filler Identifier: E12345_21-A1; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Tissue block specimen](Specimen-mii-exa-patho-prostate-biopsy-block.md)
+**parent**: [Specimen: identifier = Filler Identifier: E12345_21-A1; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Gewebeblock-Probe](Specimen-mii-exa-patho-prostate-biopsy-block.md)
 
 **request**: [ServiceRequest Pathology consultation, comprehensive, records and specimen with report](ServiceRequest-mii-exa-patho-request.md)
 
@@ -36,7 +36,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **Extension** | **Procedure** | **Additive** |
-| * |  | Immunocytochemical stain | [Substance p63 immunostain](Substance-mii-exa-patho-p63-immunostain.md) |
+| * |  | Immunhistologische Färbung | [Substance p63 immunostain](Substance-mii-exa-patho-p63-immunostain.md) |
 
 ### Containers
 
@@ -75,7 +75,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "code" : "430856003",
-      "display" : "Tissue section"
+      "display" : "Gewebeschnitt"
     }]
   },
   "subject" : {
@@ -129,7 +129,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
       "coding" : [{
         "system" : "http://snomed.info/sct",
         "code" : "13269000",
-        "display" : "Immunocytochemical stain"
+        "display" : "Immunhistologische Färbung"
       }]
     },
     "additive" : [{

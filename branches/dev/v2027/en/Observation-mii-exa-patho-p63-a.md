@@ -18,7 +18,7 @@ Profile: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) ver
 
 **value**: Die Tumorzellen sind negativ für p63
 
-**specimen**: [Specimen: identifier = Filler Identifier: E12345_21-A1-p63; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Tissue section](Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63.md)
+**specimen**: [Specimen: identifier = Filler Identifier: E12345_21-A1-p63; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Gewebeschnitt](Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63.md)
 
 
 

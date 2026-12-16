@@ -32,7 +32,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
 | | | |
 | :--- | :--- | :--- |
 | - | **Type** | **Additive[x]** |
-| * | Specimen vial | [Substance Neutral buffered formalin](Substance-mii-exa-patho-neutral-buffered-formalin.md) |
+| * | Specimen vial | [Substance Neutral gepuffertes Formalin](Substance-mii-exa-patho-neutral-buffered-formalin.md) |
 
 **note**: 
 

@@ -1,10 +1,10 @@
 MII_IG_Modul_Patho : Validation Results
 =========================================
 
-err = 9, warn = 377, info = 555, broken links = 0
+err = 6, warn = 377, info = 550, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Wed Dec 16 15:25:53 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-patho)
- Build Errors : 1 / 6 / 0
+Generated Wed Dec 16 16:00:12 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-patho)
+ Build Errors : 0 / 6 / 0
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/BodyStructure-mii-exa-patho-left-breast-body-structure : 0 / 0 / 18
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/BodyStructure-mii-exa-patho-prostate-body-structure : 0 / 0 / 13
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/CapabilityStatement-mii-cps-patho-capability-statement : 0 / 18 / 5
@@ -41,9 +41,9 @@ Generated Wed Dec 16 15:25:53 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Practitioner-mii-exa-patho-practitioner-765879 : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/ServiceRequest-mii-exa-patho-request : 0 / 1 / 5
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-breast-resection-sample : 0 / 5 / 17
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-block : 1 / 4 / 16
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE : 1 / 4 / 16
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63 : 2 / 3 / 17
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-block : 1 / 4 / 15
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE : 1 / 4 / 15
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63 : 2 / 3 / 14
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-resection-sample : 0 / 5 / 11
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample : 0 / 5 / 12
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/StructureDefinition-mii-lm-patho-logical-model : 0 / 198 / 4
@@ -68,9 +68,9 @@ Generated Wed Dec 16 15:25:53 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Substance-mii-exa-patho-eosin-y : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Substance-mii-exa-patho-hematoxylin-stain : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Substance-mii-exa-patho-microscope-slide-mounting-medium : 0 / 0 / 3
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Substance-mii-exa-patho-neutral-buffered-formalin : 1 / 0 / 2
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Substance-mii-exa-patho-neutral-buffered-formalin : 0 / 0 / 2
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Substance-mii-exa-patho-p63-immunostain : 0 / 2 / 4
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Substance-mii-exa-patho-paraffin : 1 / 0 / 2
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Substance-mii-exa-patho-paraffin : 0 / 0 / 2
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/ValueSet-mii-vs-patho-all-loinc : 0 / 3 / 7
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/ValueSet-mii-vs-patho-collection-method-snomed-ct : 0 / 3 / 7
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/ValueSet-mii-vs-patho-composition-type-kdl : 0 / 3 / 16
@@ -87,7 +87,6 @@ Generated Wed Dec 16 15:25:53 UTC 2026. FHIR version 4.0.1 for de.medizininforma
 
 == n/a ==
 WARNING: ImplementationGuide: The IG's repository has 18 scripts or programs in sub-folders: scripts/check-updates.mjs, scripts/convention-check.mjs, scripts/copy-localized-table-backgrounds.sh, scripts/fix-cloud-redirects.mjs, scripts/fix-ig-registry-entry.mjs, scripts/fix-publication-history-links.mjs, scripts/gen-pages-index.mjs, scripts/gen-rendering-demo.py, scripts/install-history-template.mjs, scripts/language-model-check.sh, .... The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
-ERROR: ImplementationGuide: The IG's repository has 2 scripts or programs in its root folder (/home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund): _build.bat, _build.sh. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /home/runner/work/_temp/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
 WARNING: ImplementationGuide.id: The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.patho
 WARNING: 1: An HTML fragment from the set [ip-statements.xhtml, ip-statements.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml, cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
@@ -447,8 +446,7 @@ INFORMATION: Annotation.text: Unused 'en' translation 'BET-Exzisionspraeparat Ma
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.processing[0]: Dieses Element stimmt mit keinem bekannten Slicedefined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0 überein.
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.identifier[0].system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.accessionIdentifier.system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
-INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#1201985008 for language(s) 'de'. The display is 'Tissue block specimen' which is a valid display for the default language
-ERROR: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.type.coding[0].display: Wrong Display Name 'Tissue block specimen' for http://snomed.info/sct#1201985008. Valid display is 'Gewebeblock-Probe' (de-x-sctlang-31000274-107) (for the language(s) 'de')
+ERROR: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.type.coding[0].display: Wrong Display Name 'Gewebeblock-Probe' for http://snomed.info/sct#1201985008. There are no valid display names found for language(s) 'de'. Default display is 'Tissue block specimen'
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.collection.method.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#168126000 for language(s) 'de'. The display is 'Sample macroscopy' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.collection.bodySite.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.collection.bodySite.coding[0]: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
@@ -457,7 +455,7 @@ INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.processing[0
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.processing[0].procedure.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#787376009 for language(s) 'de'. The display is 'Preparation of formalin fixed paraffin embedded tissue specimen' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.processing[0].procedure.coding[0]: There are no valid display names found for the code http://snomed.info/sct#787376009 for language(s) 'de'. The display is 'Preparation of formalin fixed paraffin embedded tissue specimen' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.container[0].type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#434464009 for language(s) 'de'. The display is 'Tissue cassette' which is a valid display for the default language
-INFORMATION: Coding.display: Unused 'en' translation 'Tissue block specimen (specimen)' -> 'Tissue block specimen (specimen)'
+INFORMATION: Coding.display: Unused 'en' translation 'Gewebeblock-Probe' -> 'Tissue block specimen'
 INFORMATION: Coding.display: Unused 'en' translation 'Sample macroscopy (procedure)' -> 'Sample macroscopy (procedure)'
 INFORMATION: Coding.display: Unused 'en' translation 'Structure of lateral middle regional part of peripheral zone of right half prostate (body structure)' -> 'Structure of lateral middle regional part of peripheral zone of right half prostate (body structure)'
 INFORMATION: Quantity.unit: Unused 'en' translation '°C' -> '°C'
@@ -469,8 +467,7 @@ INFORMATION: Coding.display: Unused 'en' translation 'Tissue cassette (physical 
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.processing[0]: Dieses Element stimmt mit keinem bekannten Slicedefined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0 überein.
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.identifier[0].system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.accessionIdentifier.system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
-INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#430856003 for language(s) 'de'. The display is 'Tissue section' which is a valid display for the default language
-ERROR: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.type.coding[0].display: Wrong Display Name 'Tissue section' for http://snomed.info/sct#430856003. Valid display is 'Gewebeschnitt' (de-x-sctlang-31000274-107) (for the language(s) 'de')
+ERROR: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.type.coding[0].display: Wrong Display Name 'Gewebeschnitt' for http://snomed.info/sct#430856003. There are no valid display names found for language(s) 'de'. Default display is 'Tissue section'
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.collection.method.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#40923002 for language(s) 'de'. The display is 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.collection.bodySite.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.collection.bodySite.coding[0]: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
@@ -479,7 +476,7 @@ INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.process
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.processing[0].procedure.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#104210008 for language(s) 'de'. The display is 'Hematoxylin and eosin stain method' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.processing[0].procedure.coding[0]: There are no valid display names found for the code http://snomed.info/sct#104210008 for language(s) 'de'. The display is 'Hematoxylin and eosin stain method' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.container[0].type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#433466003 for language(s) 'de'. The display is 'Microscope slide' which is a valid display for the default language
-INFORMATION: Coding.display: Unused 'en' translation 'Tissue section (specimen)' -> 'Tissue section (specimen)'
+INFORMATION: Coding.display: Unused 'en' translation 'Gewebeschnitt' -> 'Tissue section'
 INFORMATION: Coding.display: Unused 'en' translation 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen (procedure)' -> 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen (procedure)'
 INFORMATION: Coding.display: Unused 'en' translation 'Structure of lateral middle regional part of peripheral zone of right half prostate (body structure)' -> 'Structure of lateral middle regional part of peripheral zone of right half prostate (body structure)'
 INFORMATION: Quantity.unit: Unused 'en' translation '°C' -> '°C'
@@ -491,22 +488,19 @@ INFORMATION: Coding.display: Unused 'en' translation 'Microscope slide (physical
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0]: Dieses Element stimmt mit keinem bekannten Slicedefined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0 überein.
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.identifier[0].system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.accessionIdentifier.system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
-INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#430856003 for language(s) 'de'. The display is 'Tissue section' which is a valid display for the default language
-ERROR: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.type.coding[0].display: Wrong Display Name 'Tissue section' for http://snomed.info/sct#430856003. Valid display is 'Gewebeschnitt' (de-x-sctlang-31000274-107) (for the language(s) 'de')
+ERROR: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.type.coding[0].display: Wrong Display Name 'Gewebeschnitt' for http://snomed.info/sct#430856003. There are no valid display names found for language(s) 'de'. Default display is 'Tissue section'
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.collection.method.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#40923002 for language(s) 'de'. The display is 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.collection.bodySite.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.collection.bodySite.coding[0]: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].extension[0].value.ofType(Range).low: Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].extension[0].value.ofType(Range).high: Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].procedure.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#13269000 for language(s) 'de'. The display is 'Immunocytochemical stain' which is a valid display for the default language
-ERROR: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].procedure.coding[0].display: Wrong Display Name 'Immunocytochemical stain' for http://snomed.info/sct#13269000. Valid display is 'Immunhistologische Färbung' (de-x-sctlang-31000274-107) (for the language(s) 'de')
-INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].procedure.coding[0]: Konnte nicht bestätigen, dass die angegebenen Codes im ValueSet 'MII VS Biobank Laboratory Procedure SCT' (https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-laboratory-procedure-sct|2027.0.0) enthalten sind, und es wird empfohlen, einen Code aus diesem ValueSet zu verwenden.
+ERROR: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].procedure.coding[0].display: Wrong Display Name 'Immunhistologische Färbung' for http://snomed.info/sct#13269000. There are no valid display names found for language(s) 'de'. Default display is 'Immunocytochemical stain'
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.container[0].type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#433466003 for language(s) 'de'. The display is 'Microscope slide' which is a valid display for the default language
-INFORMATION: Coding.display: Unused 'en' translation 'Tissue section (specimen)' -> 'Tissue section (specimen)'
+INFORMATION: Coding.display: Unused 'en' translation 'Gewebeschnitt' -> 'Tissue section'
 INFORMATION: Coding.display: Unused 'en' translation 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen (procedure)' -> 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen (procedure)'
 INFORMATION: Coding.display: Unused 'en' translation 'Structure of lateral middle regional part of peripheral zone of right half prostate (body structure)' -> 'Structure of lateral middle regional part of peripheral zone of right half prostate (body structure)'
 INFORMATION: Quantity.unit: Unused 'en' translation '°C' -> '°C'
-INFORMATION: Coding.display: Unused 'en' translation 'Immunocytochemical stain (procedure)' -> 'Immunocytochemical stain (procedure)'
+INFORMATION: Coding.display: Unused 'en' translation 'Immunhistologische Färbung' -> 'Immunocytochemical stain'
 INFORMATION: Coding.display: Unused 'en' translation 'Microscope slide (physical object)' -> 'Microscope slide (physical object)'
 
 
@@ -1034,8 +1028,7 @@ INFORMATION: Coding.display: Unused 'en' translation 'Microscope slide mounting 
 
 
 == fsh-generated/resources/Substance-mii-exa-patho-neutral-buffered-formalin.json ==
-ERROR: Substance/mii-exa-patho-neutral-buffered-formalin: Substance.code.coding[0].display: Wrong Display Name 'Neutral buffered formalin' for http://snomed.info/sct#434162003. Valid display is 'Neutral gepuffertes Formalin' (de-x-sctlang-31000274-107) (for the language(s) 'de')
-INFORMATION: Coding.display: Unused 'en' translation 'Neutral buffered formalin (substance)' -> 'Neutral buffered formalin (substance)'
+INFORMATION: Coding.display: Unused 'en' translation 'Neutral gepuffertes Formalin' -> 'Neutral buffered formalin'
 
 
 == fsh-generated/resources/Substance-mii-exa-patho-p63-immunostain.json ==
@@ -1047,8 +1040,7 @@ INFORMATION: Coding.display: Unused 'en' translation 'p63 immunostain' -> 'p63 i
 
 
 == fsh-generated/resources/Substance-mii-exa-patho-paraffin.json ==
-ERROR: Substance/mii-exa-patho-paraffin: Substance.code.coding[0].display: Wrong Display Name 'Paraffin wax' for http://snomed.info/sct#311731000. Valid display is 'Paraffinwachs' (de-x-sctlang-31000274-107) (for the language(s) 'de')
-INFORMATION: Coding.display: Unused 'en' translation 'Paraffin wax (substance)' -> 'Paraffin wax (substance)'
+INFORMATION: Coding.display: Unused 'en' translation 'Paraffinwachs' -> 'Paraffin wax'
 
 
 == fsh-generated/resources/ValueSet-mii-vs-patho-all-loinc.json ==
