@@ -1,9 +1,5 @@
 # mii-exa-patho-diagnostic-conclusion-grouper - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-diagnostic-conclusion-grouper**
-
 ## Beispiel Observation: mii-exa-patho-diagnostic-conclusion-grouper
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Diagnostic Conclusion Grouper](StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.md) version: 2027.0.0
+Profil: [MII PR Patho Diagnostic Conclusion Grouper](StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.md) version: 2027.0.0
 
 **status**: Final
 

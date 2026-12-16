@@ -1,9 +1,5 @@
 # mii-exa-patho-organization-12345 - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-patho-organization-12345**
-
 ## Example Organization: mii-exa-patho-organization-12345
 
 -------
@@ -12,7 +8,9 @@
 
 -------
 
-**name**: Institute of Pathology
+Institute of Pathology
+
+-------
 
 
 

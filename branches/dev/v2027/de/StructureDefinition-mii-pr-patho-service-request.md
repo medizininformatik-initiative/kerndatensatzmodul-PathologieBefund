@@ -1,26 +1,13 @@
 # MII PR Patho Service Request - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Patho Service Request**
-
 ## Ressourcenprofil: MII PR Patho Service Request 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Patho_Service_Request |
-
- 
-Das Profil **MII PR Patho Service Request** der Ressource [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) stellt die Beschreibung des Auftrags des Klinikers an die Pathologieeinrichtung dar. Dieser ist in der Regel unspezifisch gehalten (“Histologie erbeten”, dies entspricht enem Auftrag zur konsiliarischen Begutachtung), kann aber durch spezielle Fragen untersetzt sein (z.B. “FISH für Her2”, entspricht einem Zielauftrag). Falls mehrere konkrete Untersuchungen beauftragt werden sollen, so muss pro Untersuchung ein **MII PR Patho Service Request** ausgelöst werden, die alle zusammen in der `ServiceRequest.requisition` (entspricht einer Placer Order Group) zusammengefasst werden. 
-Ein Untersuchungsauftrag ist immer an eine (oder mehrere) Probe(n) gebunden, zu denen detaillierte Beschreibungen des Einsenders vorliegen können. Ein Untersuchungsauftrag begründet in der Regel einen Fall (Einsendung, "Accession") der Pathologieeinrichtung. Wenn eine `ServiceRequest.requisition` vorliegt, bildet diese in der Regel den Fall (Einsendung, Accession). Durch die den Untersuchungsauftrag abarbeitende Pathologieeinrichtung kann eine Zusammenfassung oder Aufteilung von Untersuchungsanträgen entsprechend den laborinternen Erfordernissen zu einem Fall oder mehreren Fällen erfolgen. 
 
 **Usages:**
 
-* Use this Profile: [MII PR Patho Bundle](StructureDefinition-mii-pr-patho-bundle.md)
-* Refer to this Profile: [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md) and [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md)
-* Examples for this Profile: [ServiceRequest/mii-exa-patho-request](ServiceRequest-mii-exa-patho-request.md)
-* CapabilityStatements using this Profile: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
+* Use this Profil: [MII PR Patho Bundle](StructureDefinition-mii-pr-patho-bundle.md)
+* Refer to this Profil: [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md) and [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md)
+* Examples for this Profil: [ServiceRequest/mii-exa-patho-request](ServiceRequest-mii-exa-patho-request.md)
+* CapabilityStatements using this Profil: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.patho|current/StructureDefinition/StructureDefinition-mii-pr-patho-service-request.json)
 
@@ -48,25 +35,6 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 
 Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
 
-** Summary **
-
-Mandatory: 4 elements(13 nested mandatory elements)
- Must-Support: 37 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho History Of Present Illness (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-history-of-present-illness)](StructureDefinition-mii-pr-patho-history-of-present-illness.md)
-* [MII PR Patho Active Problems List (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-active-problems-list)](StructureDefinition-mii-pr-patho-active-problems-list.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.identifier
-* The element 2 is sliced based on the values of ServiceRequest.supportingInfo
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -86,25 +54,6 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 #### Constraints
 
 Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
-
-** Summary **
-
-Mandatory: 4 elements(13 nested mandatory elements)
- Must-Support: 37 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho History Of Present Illness (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-history-of-present-illness)](StructureDefinition-mii-pr-patho-history-of-present-illness.md)
-* [MII PR Patho Active Problems List (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-active-problems-list)](StructureDefinition-mii-pr-patho-active-problems-list.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.identifier
-* The element 2 is sliced based on the values of ServiceRequest.supportingInfo
 
  
 
@@ -171,7 +120,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

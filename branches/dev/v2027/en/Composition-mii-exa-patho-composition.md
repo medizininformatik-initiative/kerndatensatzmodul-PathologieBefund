@@ -1,9 +1,5 @@
 # Pathology Report - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Pathology Report**
-
 ## Example Composition: Pathology Report
 
 -------
@@ -35,9 +31,9 @@ Profile: [MII PR Patho Composition](StructureDefinition-mii-pr-patho-composition
 | | | |
 | :--- | :--- | :--- |
 | - | **Mode** | **Party** |
-| * | Legal | [Practitioner Frank Färber ](Practitioner-mii-exa-patho-practitioner-765879.md) |
+| * | Legal | [Frank Färber](Practitioner-mii-exa-patho-practitioner-765879.md) |
 
-**custodian**: [Organization Klinikum Musterstadt](Organization-mii-exa-patho-organization-123456.md)
+**custodian**: [Klinikum Musterstadt](Organization-mii-exa-patho-organization-123456.md)
 
 ### Events
 

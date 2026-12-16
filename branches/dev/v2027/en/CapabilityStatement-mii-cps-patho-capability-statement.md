@@ -1,18 +1,6 @@
 # MII CPS Patho Capability Statement - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CPS Patho Capability Statement**
-
 ## CapabilityStatement: MII CPS Patho Capability Statement 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/CapabilityStatement/mii-cps-patho-capability-statement | *Version*:2027.0.0 |
-| Active as of 2024-11-08 | *Computable Name*:MII_CPS_Patho_Capability_Statement |
-
- 
-The CapabilityStatement describes all mandatory interactions for a system to be conformant to the Pathology Module of the Medical Informatics Initiative 
 
 In order to enable decentralized data analysis by means of the German Research Data Portal for Health of the Medical Informatics Initiative, the [capabilities interaction](https://www.hl7.org/fhir/http.html#capabilities) MUST be supported, so that the FHIR server exposes a CapabilityStatement at `[BASE_URL]/metadata`. Within this CapabilityStatement it MUST be stated which profiles including version, and which search parameters, are supported.
 

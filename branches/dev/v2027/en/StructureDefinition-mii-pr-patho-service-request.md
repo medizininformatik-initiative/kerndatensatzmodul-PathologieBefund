@@ -1,19 +1,6 @@
 # MII PR Patho Service Request - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Patho Service Request**
-
 ## Resource Profile: MII PR Patho Service Request 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request | *Version*:2027.0.0 |
-| Active as of 2026-11-27 | *Computable Name*:MII_PR_Patho_Service_Request |
-
- 
-The **MII PR Patho Service Request** profile of the [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) resource represents the description of the clinician's order to the pathology facility. This is usually kept unspecific (“Histology requested”, which corresponds to an order for a consultative assessment), but may be underpinned by specific questions (e.g. “FISH for Her2”, corresponding to a targeted order). If several concrete examinations are to be ordered, one **MII PR Patho Service Request** must be triggered per examination, all of which are grouped together in the `ServiceRequest.requisition` (corresponding to a Placer Order Group). 
-An examination request is always bound to one (or more) specimen(s), for which detailed descriptions from the submitter may be available. An examination request usually establishes a case (submission, "Accession") of the pathology facility. If a `ServiceRequest.requisition` is present, it usually forms the case (submission, Accession). The pathology facility processing the examination request may combine or split examination requests into one or more cases according to the laboratory's internal requirements. 
 
 **Usages:**
 
@@ -26,7 +13,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -93,7 +80,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-patho-serv
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

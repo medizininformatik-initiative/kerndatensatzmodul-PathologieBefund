@@ -1,23 +1,11 @@
 # MII PR Patho Problem List Item - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Patho Problem List Item**
-
 ## Ressourcenprofil: MII PR Patho Problem List Item 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Patho_Problem_List_Item |
-
- 
-Das Profil **MII PR Patho Problem List Item** der Resource Condition stellt die einzelnen Listeneinträge der Profile **MII PR Patho Active Problems** und **MII PR Patho History of Present Illness** dar. 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Patho Active Problems List](StructureDefinition-mii-pr-patho-active-problems-list.md) and [MII PR Patho History Of Present Illness](StructureDefinition-mii-pr-patho-history-of-present-illness.md)
-* Examples for this Profile: [Condition/mii-exa-patho-problem-list-item-1](Condition-mii-exa-patho-problem-list-item-1.md) and [Condition/mii-exa-patho-problem-list-item-2](Condition-mii-exa-patho-problem-list-item-2.md)
+* Refer to this Profil: [MII PR Patho Active Problems List](StructureDefinition-mii-pr-patho-active-problems-list.md) and [MII PR Patho History Of Present Illness](StructureDefinition-mii-pr-patho-history-of-present-illness.md)
+* Examples for this Profil: [Condition/mii-exa-patho-problem-list-item-1](Condition-mii-exa-patho-problem-list-item-1.md) and [Condition/mii-exa-patho-problem-list-item-2](Condition-mii-exa-patho-problem-list-item-2.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.patho|current/StructureDefinition/StructureDefinition-mii-pr-patho-problem-list-item.json)
 
@@ -45,17 +33,6 @@ Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.h
 
 Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.html) 
 
-** Summary **
-
-Mandatory: 5 elements(2 nested mandatory elements)
- Must-Support: 11 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Condition.category
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -75,17 +52,6 @@ Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.h
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.html) 
-
-** Summary **
-
-Mandatory: 5 elements(2 nested mandatory elements)
- Must-Support: 11 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Condition.category
 
  
 
@@ -130,7 +96,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

@@ -1,10 +1,8 @@
 # Data sets - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Use cases and information model**](anwendungsfaelle.md)
-* **Data sets**
-
 ## Data sets
+
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
 
 The official version of the information model for the module Pathology Report can be found on [Art-Decor](https://art-decor.org/art-decor/decor-datasets--mide-?id=2.16.840.1.113883.3.1937.777.24.1.1&effectiveDate=2018-06-05T12%3A44%3A12&conceptId=2.16.840.1.113883.3.1937.777.24.2.1113&conceptEffectiveDate=2020-01-06T11%3A50%3A48&language=de-DE). In order to standardize the representation, the information model was additionally mapped as a FHIR logical model:
 

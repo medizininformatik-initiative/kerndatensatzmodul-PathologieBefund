@@ -1,21 +1,6 @@
 # MII PR Patho Diagnostic Conclusion Grouper - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Patho Diagnostic Conclusion Grouper**
-
 ## Ressourcenprofil: MII PR Patho Diagnostic Conclusion Grouper 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-diagnostic-conclusion-grouper | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Patho_Diagnostic_Conclusion_Grouper |
-
- 
-Das Profil **MII PR Patho Diagnostic Conclusion Grouper** der Ressource Observation stellt als `DiagnosticReport.result:diagnostic-conclusion-grouper` für einen [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md) den jeweiligen Beobachtungsberichtsabschnitt "Diagnostische Schlussfolgerung" (entspr. dieser CDA-Section) dar und fungiert als Organizer für die entsprechenden Gruppierungen von [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md). 
-Dieses spezielle Grouper-Observation-Element ist allen anderen Observation-Elementen voranzustellen, welche dann als `hasMember`-Referenzen zu [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) eingebunden werden. [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) Observations wiederum referenzieren ihre "Eltern-Beobachtungen" via `derivedFrom`-Referenzen zu SDC QuestionnaireResponses und/oder zu den jeweiligen Grouper Observations. 
-Falls der Beobachtungsberichtsabschnitt mehrere Eingangspräparate (Proben) beinhaltet, erfolgt die Zuordnung der MII PR Patho Befunde zu diesen verschiedenen Proben über die Probenreferenzen dieser MII PR Patho Befunde, und zwar hinsichtlich der Referenzen die „Parts“ betreffend. 
-Auflistung und Erklärung der FHIR-Elemente siehe **(abstract) MII PR Patho Section Grouper**. 
 
 ### Weiterführende Beispiele
 
@@ -23,9 +8,9 @@ Weitere umfangreiche Beispiele mit vollständigen Narrativen finden sich im [Pro
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Patho Composition](StructureDefinition-mii-pr-patho-composition.md) and [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md)
-* Examples for this Profile: [Observation/mii-exa-patho-diagnostic-conclusion-grouper](Observation-mii-exa-patho-diagnostic-conclusion-grouper.md)
-* CapabilityStatements using this Profile: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
+* Refer to this Profil: [MII PR Patho Composition](StructureDefinition-mii-pr-patho-composition.md) and [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md)
+* Examples for this Profil: [Observation/mii-exa-patho-diagnostic-conclusion-grouper](Observation-mii-exa-patho-diagnostic-conclusion-grouper.md)
+* CapabilityStatements using this Profil: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.patho|current/StructureDefinition/StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.json)
 
@@ -51,16 +36,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Patho_Section_Grouper](StructureDefini
 
 Diese Struktur ist abgeleitet von [MII_PR_Patho_Section_Grouper](StructureDefinition-mii-pr-patho-section-grouper.md) 
 
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Section Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-section-grouper)](StructureDefinition-mii-pr-patho-section-grouper.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -78,16 +53,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Patho_Section_Grouper](StructureDefini
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Patho_Section_Grouper](StructureDefinition-mii-pr-patho-section-grouper.md) 
-
-** Summary **
-
-Must-Support: 3 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Section Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-section-grouper)](StructureDefinition-mii-pr-patho-section-grouper.md)
 
  
 
@@ -154,7 +119,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

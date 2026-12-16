@@ -1,9 +1,5 @@
 # MII EXA Patho Active Problems List - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Patho Active Problems List**
-
 ## Example List: MII EXA Patho Active Problems List
 
 -------

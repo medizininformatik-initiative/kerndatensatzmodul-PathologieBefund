@@ -1,9 +1,5 @@
 # mii-exa-patho-prostate-biopsy-block - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-patho-prostate-biopsy-block**
-
 ## Example Specimen: mii-exa-patho-prostate-biopsy-block
 
 -------
@@ -24,7 +20,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
 
 **subject**: [Max Mustermann Male, DoB: 1959-08-24](Patient-mii-exa-patho-patient-12345.md)
 
-**parent**: [Specimen: extension = ; identifier = Placer Identifier,Filler Identifier; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Prostate tru-cut biopsy specimen](Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.md)
+**parent**: [Specimen: extension = ; identifier = Placer Identifier: KHXX_ENDO_18.123451_A,Filler Identifier: E12345_21-A; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Prostate tru-cut biopsy specimen](Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.md)
 
 **request**: [ServiceRequest Pathology consultation, comprehensive, records and specimen with report](ServiceRequest-mii-exa-patho-request.md)
 
@@ -33,7 +29,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | - | **Collector** | **Collected[x]** | **Method** | **BodySite** |
-| * | [Practitioner Martin Makro ](Practitioner-mii-exa-patho-practitioner-21234.md) | 2021-01-29 06:15:00+0000 | Sample macroscopy | Right lateral middle peripheral zone of prostate |
+| * | [Martin Makro](Practitioner-mii-exa-patho-practitioner-21234.md) | 2021-01-29 06:15:00+0000 | Sample macroscopy | Right lateral middle peripheral zone of prostate |
 
 ### Processings
 

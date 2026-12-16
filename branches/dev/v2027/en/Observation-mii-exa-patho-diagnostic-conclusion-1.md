@@ -1,9 +1,5 @@
 # mii-exa-patho-diagnostic-conclusion-1 - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-patho-diagnostic-conclusion-1**
-
 ## Example Observation: mii-exa-patho-diagnostic-conclusion-1
 
 -------

@@ -1,8 +1,5 @@
 # Beschreibung des Moduls - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Beschreibung des Moduls**
-
 ## Beschreibung des Moduls
 
 Histologische und zytologische Untersuchungen spielen bei einem Großteil von schwerwiegenden medizinischen Diagnosen eine entscheidende Rolle. Autoptische Untersuchungen sind sowohl wertvolle Quelle für neue medizinische Erkenntnisse (siehe COVID-19), als auch zentrale Elemente einer klinischen Qualitätskontrolle.

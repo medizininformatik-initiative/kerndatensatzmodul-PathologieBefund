@@ -1,36 +1,13 @@
 # MII PR Patho Report - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Patho Report**
-
 ## Ressourcenprofil: MII PR Patho Report 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Patho_Report |
-
- 
-Das Profil **MII PR Patho Report** der Ressource [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) bildet den kompletten Befundbericht ab, ohne Dokumenteigenschaften zu besitzen (siehe **MII-PR-Patho-Composition**). 
-Es stellt hochstrukturierte Untersuchungsergebnisse einschließlich menschenlesbarer Texte (Narrative) dar, die zu „Panels“ von Einzeluntersuchungen gehören. Es sammelt und organisiert PathologyFindings für auch komplexe Einzelergebnisse und kann weitere Informationen zum Untersuchungspanel, z.B. auch klinische Informationen und Probeninformationen referenzieren. Ein vollständiger formatierter Befundtext sollte Teil des **MII PR Patho Report** sein. Ein vollständiges Beispiel eines Pathologiebefundberichts mit Narrativen findet sich im [Prostate Cancer Spec IG](https://bih-cei.github.io/ProstateCancerSpec/index.html). 
-Die wichtigsten Besonderheiten des **MII PR Patho Report** sind: 
-* die Möglichkeit, zusätzlichen klinischen Kontext, z.B. eine Mischung von Ergebnissen aus Einzelbeobachtungen, Bildern, Texten und formatisierten Darstellungen einzubinden,
-* die Möglichkeit, Informationen zu mehreren Proben (hier die klinischerseits eingesandten Proben) zu einzubinden,
-* und die Möglichkeit, eine zusammenfassende Bewertung, die Conclusion, sowie einen oder mehrere Conclusion.codes abzubilden, die nicht identisch mit PathologyFindings sind.
- 
-Für `conclusionCode` sind Slices je Kodiersystem vorgesehen: ICD-10-GM, ICD-O-3 (Morphologie bzw. Topographie) und SNOMED CT. Jeder `conclusionCode` trägt Codings genau eines Systems; unterschiedliche Kodierungen derselben Schlussfolgerung stehen in getrennten Wiederholungen, da sie nicht zwingend dasselbe Konzept bezeichnen. 
-Das **MII PR Patho Report** bildet als Entry in der Section "patho-diagnostic-report" des Profils [MII PR Patho Composition](StructureDefinition-mii-pr-patho-composition.md) den Kern eines persistenten Dokuments "Pathologiebefundbericht". 
--------
- 
-In untenstehender Tabelle sind Elemente mit * markiert, die im Profil MII PR Patho Composition dupliziert werden. 
 
 **Usages:**
 
-* Use this Profile: [MII PR Patho Bundle](StructureDefinition-mii-pr-patho-bundle.md)
-* Refer to this Profile: [MII PR Patho Composition](StructureDefinition-mii-pr-patho-composition.md)
-* Examples for this Profile: [DiagnosticReport/mii-exa-patho-report](DiagnosticReport-mii-exa-patho-report.md)
-* CapabilityStatements using this Profile: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
+* Use this Profil: [MII PR Patho Bundle](StructureDefinition-mii-pr-patho-bundle.md)
+* Refer to this Profil: [MII PR Patho Composition](StructureDefinition-mii-pr-patho-composition.md)
+* Examples for this Profil: [DiagnosticReport/mii-exa-patho-report](DiagnosticReport-mii-exa-patho-report.md)
+* CapabilityStatements using this Profil: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.patho|current/StructureDefinition/StructureDefinition-mii-pr-patho-report.json)
 
@@ -58,40 +35,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
 
-** Summary **
-
-Mandatory: 16 elements(14 nested mandatory elements)
- Must-Support: 53 elements
- Fixed: 4 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Service Request (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request)](StructureDefinition-mii-pr-patho-service-request.md)
-* [MII PR Patho Intraoperative Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-intraoperative-grouper)](StructureDefinition-mii-pr-patho-intraoperative-grouper.md)
-* [MII PR Patho Macroscopic Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-macroscopic-grouper)](StructureDefinition-mii-pr-patho-macroscopic-grouper.md)
-* [MII PR Patho Microscopic Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-microscopic-grouper)](StructureDefinition-mii-pr-patho-microscopic-grouper.md)
-* [MII PR Patho Additional Specified Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-additional-specified-grouper)](StructureDefinition-mii-pr-patho-additional-specified-grouper.md)
-* [MII PR Patho Diagnostic Conclusion Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-diagnostic-conclusion-grouper)](StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.md)
-* [MII PR Patho Attached Image (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-attached-image)](StructureDefinition-mii-pr-patho-attached-image.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact](http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-relatedArtifact.html)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.composition](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-DiagnosticReport.composition.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.identifier
-* The element 1 is sliced based on the value of DiagnosticReport.code.coding
-* The element 1 is sliced based on the value of DiagnosticReport.result (ordered, Closed)
-* The element 1 is sliced based on the value of DiagnosticReport.conclusionCode
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -111,40 +54,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 #### Constraints
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
-
-** Summary **
-
-Mandatory: 16 elements(14 nested mandatory elements)
- Must-Support: 53 elements
- Fixed: 4 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Service Request (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request)](StructureDefinition-mii-pr-patho-service-request.md)
-* [MII PR Patho Intraoperative Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-intraoperative-grouper)](StructureDefinition-mii-pr-patho-intraoperative-grouper.md)
-* [MII PR Patho Macroscopic Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-macroscopic-grouper)](StructureDefinition-mii-pr-patho-macroscopic-grouper.md)
-* [MII PR Patho Microscopic Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-microscopic-grouper)](StructureDefinition-mii-pr-patho-microscopic-grouper.md)
-* [MII PR Patho Additional Specified Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-additional-specified-grouper)](StructureDefinition-mii-pr-patho-additional-specified-grouper.md)
-* [MII PR Patho Diagnostic Conclusion Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-diagnostic-conclusion-grouper)](StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.md)
-* [MII PR Patho Attached Image (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-attached-image)](StructureDefinition-mii-pr-patho-attached-image.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact](http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-relatedArtifact.html)
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.composition](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-DiagnosticReport.composition.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.identifier
-* The element 1 is sliced based on the value of DiagnosticReport.code.coding
-* The element 1 is sliced based on the value of DiagnosticReport.result (ordered, Closed)
-* The element 1 is sliced based on the value of DiagnosticReport.conclusionCode
 
  
 
@@ -211,7 +120,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

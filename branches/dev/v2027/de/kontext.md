@@ -1,8 +1,5 @@
 # Kontext und Bezüge - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Kontext und Bezüge**
-
 ## Kontext und Bezüge
 
 Das Modul **Pathologie-Befund** bildet Pathologiebefunde ab, die typischerweise in einer Pathologieeinrichtung eines Klinikums erhoben werden. Diese Befunde spielen in einigen Use Cases der MII eine zentrale Rolle:

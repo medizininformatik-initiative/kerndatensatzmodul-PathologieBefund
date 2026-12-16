@@ -1,8 +1,5 @@
 # Terminologien - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Terminologien**
-
 ## Terminologien
 
 Für die Kodierung des **gesamten Pathologiebefundberichts als auch für die Grouper-Observations** kommen [LOINC](https://www.loinc.org/)-Terme aus der DOC.*-Klasse oder der Doc-Skala zum Einsatz.

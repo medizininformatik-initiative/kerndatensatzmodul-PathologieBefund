@@ -1,9 +1,5 @@
 # mii-exa-patho-encounter-87687 - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-encounter-87687**
-
 ## Beispiel Encounter: mii-exa-patho-encounter-87687
 
 -------

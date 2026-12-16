@@ -1,9 +1,8 @@
 # Module description - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Module description**
-
 ## Module description
+
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
 
 Histological and cytological examinations play a crucial role in the majority of serious medical diagnoses. Autopsy examinations are both a valuable source of new medical knowledge (see COVID-19) and a central element of clinical quality control.
 

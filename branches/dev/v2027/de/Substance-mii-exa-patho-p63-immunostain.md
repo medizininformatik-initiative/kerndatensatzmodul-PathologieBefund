@@ -1,9 +1,5 @@
 # mii-exa-patho-p63-immunostain - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-p63-immunostain**
-
 ## Beispiel Substance: mii-exa-patho-p63-immunostain
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Biobank Substance Additiv](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-substance-additiv.html)
+Profil: [MII PR Biobank Substance Additiv](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-substance-additiv.html)
 
 **identifier**: Labor and industries number/p63
 

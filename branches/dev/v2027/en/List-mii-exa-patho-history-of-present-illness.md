@@ -1,9 +1,5 @@
 # MII EXA Patho History Of Present Illness - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Patho History Of Present Illness**
-
 ## Example List: MII EXA Patho History Of Present Illness
 
 -------

@@ -1,9 +1,5 @@
 # mii-exa-patho-report - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-report**
-
 ## Beispiel DiagnosticReport: mii-exa-patho-report
 
 -------
@@ -12,27 +8,27 @@
 
 -------
 
-Profile: [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md) version: 2027.0.0
+Profil: [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md) version: 2027.0.0
 
-## Pathology synoptic report 
+### Pathology synoptic report 
 
 | | |
 | :--- | :--- |
 | Subject | Max Mustermann Male, DoB: 1959-08-24 |
 | Relevant Time | 2021-06-01 |
-| Performer | [Practitioner Sabine Schnitt ](Practitioner-mii-exa-patho-practitioner-2346545.md) |
+| Performer | [Sabine Schnitt](Practitioner-mii-exa-patho-practitioner-2346545.md) |
 | Identifier | Accession ID/E21.12345 |
 
 **Report Details**
 
 * **Code**: [Pathology report gross observation Narrative](Observation-mii-exa-patho-macro-grouper-a.md)
-  * **Value**: 
+  * **Wert**: 
   * **Flags**: Final
 * **Code**: [Pathology report microscopic observation Narrative Other stain](Observation-mii-exa-patho-micro-grouper-a.md)
-  * **Value**: Specimen A: Prostatastanze mit herdförmiger kontinuierlicher Infiltration durch unscharf begrenzte Verbände eines kleintubulär wachse (Gleason-Muster 3), die sich zwischen ortständige Drüsen schieben und ca. 30% der Schnittfläche des Zylinders...
+  * **Wert**: Specimen A: Prostatastanze mit herdförmiger kontinuierlicher Infiltration durch unscharf begrenzte Verbände eines kleintubulär wachse (Gleason-Muster 3), die sich zwischen ortständige Drüsen schieben und ca. 30% der Schnittfläche des Zylinders...
   * **Flags**: Final
 * **Code**: [Pathology report final diagnosis Narrative](Observation-mii-exa-patho-diagnostic-conclusion-grouper.md)
-  * **Value**: 
+  * **Wert**: 
   * **Flags**: Final
 
 Gut differenziertes azinäres Adenokarzinom der Prostata, ISUP-Gradgruppe 1

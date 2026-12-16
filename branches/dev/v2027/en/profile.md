@@ -1,9 +1,8 @@
 # Profiles - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Profiles**
-
 ## Profiles
+
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
 
 All elements of the core data set, adapted to the details and requirements of the use cases of the Medical Informatics Initiative, are described as FHIR StructureDefinitions. The necessity of each adaptation is explained in textual form below the respective profile.
 

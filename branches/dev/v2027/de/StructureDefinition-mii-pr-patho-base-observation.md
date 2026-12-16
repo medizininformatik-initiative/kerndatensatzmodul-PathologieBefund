@@ -1,23 +1,11 @@
 # MII PR Patho Base Observation - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Patho Base Observation**
-
 ## Ressourcenprofil: MII PR Patho Base Observation ( Abstrakt ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-base-observation | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Patho_Base_Observation |
-
- 
-Dieses abstrakte Profil sammelt alle gemeinsamen Profilierungsanforderungen der Pathologie Observations und dient als Basis für alle anderen Observation-Profile in diesem Modul. Als abstraktes Profil ist dieses nicht instanziierbar. 
 
 **Usages:**
 
-* Derived from this Profile: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) and [MII PR Patho Section Grouper](StructureDefinition-mii-pr-patho-section-grouper.md)
-* Use this Profile: [MII PR Patho Bundle](StructureDefinition-mii-pr-patho-bundle.md)
+* Derived from this Profil: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) and [MII PR Patho Section Grouper](StructureDefinition-mii-pr-patho-section-grouper.md)
+* Use this Profil: [MII PR Patho Bundle](StructureDefinition-mii-pr-patho-bundle.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.patho|current/StructureDefinition/StructureDefinition-mii-pr-patho-base-observation.json)
 
@@ -45,32 +33,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 8 elements(1 nested mandatory element)
- Must-Support: 29 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Attached Image (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-attached-image)](StructureDefinition-mii-pr-patho-attached-image.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-Observation.bodyStructure.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.bodySite.coding
-* The element 1 is sliced based on the value of Observation.derivedFrom
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -90,32 +52,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 8 elements(1 nested mandatory element)
- Must-Support: 29 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Attached Image (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-attached-image)](StructureDefinition-mii-pr-patho-attached-image.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-Observation.bodyStructure.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.bodySite.coding
-* The element 1 is sliced based on the value of Observation.derivedFrom
 
  
 
@@ -160,7 +96,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

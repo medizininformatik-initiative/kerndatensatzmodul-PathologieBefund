@@ -1,18 +1,6 @@
 # MII VS Patho Media Modality [SNOMED CT] - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Patho Media Modality [SNOMED CT]**
-
 ## ValueSet: MII VS Patho Media Modality [SNOMED CT] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-media-modality-snomed-ct | *Version*:2027.0.0 |
-| Active as of 2026-11-27 | *Computable Name*:MII_VS_Patho_Media_Modality_SNOMED_CT |
-
- 
-ValueSet with some of the main Media.modalities needed in the pathological scope 
 
  **References** 
 
@@ -67,7 +55,7 @@ ValueSet with some of the main Media.modalities needed in the pathological scope
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

@@ -1,23 +1,10 @@
 # MII PR Patho Bundle - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Patho Bundle**
-
 ## Ressourcenprofil: MII PR Patho Bundle 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-bundle | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Patho_Bundle |
-
- 
-Dieses Profil **MII PR Patho Bundle** erbt von [Profile - ISiK - BerichtBundle](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKBerichtBundle.html) aus der Spezifikation [ISiK - Stufe 6 (Basismodul 6.0.0)](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/index.html). Es dient der Aggregation aller Ressourcen, die Bestandteil des Dokumentes sind. Dabei sollte die erste Ressource im Bundle (Bundle.entry.resource) stets eine Composition sein. 
-Das Profil verwendet `Bundle.type` = “document” und einen persistenten, eindeutigen `Bundle.identifier`. Dieser sollte dem `Composition.identifier` entsprechen, beispielsweise einer Eingangsnummer inklusive Versionsnummer. Weitere Slices von Bundle.entry sind ServiceRequest, Specimen, DiagnosticReport, Observation und Patient. Wobei die Slices ServiceRequest und Patient optional sind. Das Bundle enthält eine Signatur. 
 
 **Usages:**
 
-* This Profile is not used by any profiles in this Specification
+* This Profil is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.patho|current/StructureDefinition/StructureDefinition-mii-pr-patho-bundle.json)
 
@@ -35,27 +22,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ISiKBerichtBundle](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtBundle) 
+Diese Struktur ist abgeleitet von [ISiKBerichtBundle](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtBundle) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ISiKBerichtBundle](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtBundle) 
-
-** Summary **
-
-Mandatory: 4 elements
- Must-Support: 7 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Service Request (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request)](StructureDefinition-mii-pr-patho-service-request.md)
-* [MII PR Patho Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)](StructureDefinition-mii-pr-patho-specimen.md)
-* [MII PR Patho Report (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report)](StructureDefinition-mii-pr-patho-report.md)
-* [MII PR Patho Base Observation (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-base-observation)](StructureDefinition-mii-pr-patho-base-observation.md)
+Diese Struktur ist abgeleitet von [ISiKBerichtBundle](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtBundle) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -65,7 +38,7 @@ This structure refers to these other structures:
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [ISiKBerichtBundle](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtBundle) 
+Diese Struktur ist abgeleitet von [ISiKBerichtBundle](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtBundle) 
 
  **Snapshot-AnsichtView** 
 
@@ -73,21 +46,7 @@ Diese Struktur ist abgeleitet von [ISiKBerichtBundle](https://simplifier.net/res
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ISiKBerichtBundle](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtBundle) 
-
-** Summary **
-
-Mandatory: 4 elements
- Must-Support: 7 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Service Request (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request)](StructureDefinition-mii-pr-patho-service-request.md)
-* [MII PR Patho Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)](StructureDefinition-mii-pr-patho-specimen.md)
-* [MII PR Patho Report (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report)](StructureDefinition-mii-pr-patho-report.md)
-* [MII PR Patho Base Observation (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-base-observation)](StructureDefinition-mii-pr-patho-base-observation.md)
+Diese Struktur ist abgeleitet von [ISiKBerichtBundle](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtBundle) 
 
  
 
@@ -154,7 +113,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

@@ -1,11 +1,8 @@
 # Versioning - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Versioning**
-
 ## Versioning
 
- This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.html). 
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
 
 The module Pathology Report follows the versioning of the MII core data set: a version is bound to the year of its publication (e.g. `2027.0.0`). The dependencies on the other MII modules are set to the annual version matching the respective release.
 

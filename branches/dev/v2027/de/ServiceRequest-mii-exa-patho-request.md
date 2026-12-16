@@ -1,9 +1,5 @@
 # mii-exa-patho-request - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-request**
-
 ## Beispiel ServiceRequest: mii-exa-patho-request
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Service Request](StructureDefinition-mii-pr-patho-service-request.md) version: 2027.0.0
+Profil: [MII PR Patho Service Request](StructureDefinition-mii-pr-patho-service-request.md) version: 2027.0.0
 
 **identifier**: Placer Identifier/KHXX_ENDO_18.123451
 
@@ -28,14 +24,14 @@ Profile: [MII PR Patho Service Request](StructureDefinition-mii-pr-patho-service
 
 **encounter**: [Encounter: status = finished; class = inpatient encounter (ActCode#IMP)](Encounter-mii-exa-patho-encounter-87687.md)
 
-**requester**: [Practitioner Ulrich Urban ](Practitioner-mii-exa-patho-practitioner-34456.md)
+**requester**: [Ulrich Urban](Practitioner-mii-exa-patho-practitioner-34456.md)
 
 **supportingInfo**: 
 
 * [List for 'History of Present illness' for '->Max Mustermann Male, DoB: 1959-08-24'](List-mii-exa-patho-history-of-present-illness.md)
 * [List for 'Problemliste - Berichtet' for '->Max Mustermann Male, DoB: 1959-08-24'](List-mii-exa-patho-active-problems-list.md)
 
-**specimen**: [Specimen: extension = ; identifier = Placer Identifier,Filler Identifier; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Prostate tru-cut biopsy specimen](Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.md)
+**specimen**: [Specimen: extension = ; identifier = Placer Identifier: KHXX_ENDO_18.123451_A,Filler Identifier: E12345_21-A; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Prostate tru-cut biopsy specimen](Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.md)
 
 
 

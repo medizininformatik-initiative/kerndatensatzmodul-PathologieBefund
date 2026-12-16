@@ -1,8 +1,5 @@
 # Downloads - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Downloads**
-
 ## Downloads
 
 Diese Seite verlinkt die herunterladbaren Artefakte dieses Implementation Guide.

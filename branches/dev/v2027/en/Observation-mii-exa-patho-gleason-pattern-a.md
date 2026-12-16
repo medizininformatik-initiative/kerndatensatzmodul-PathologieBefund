@@ -1,9 +1,5 @@
 # mii-exa-patho-gleason-pattern-a - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-patho-gleason-pattern-a**
-
 ## Example Observation: mii-exa-patho-gleason-pattern-a
 
 -------
@@ -22,7 +18,7 @@ Profile: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) ver
 
 **value**: Gleason Pattern 3
 
-**specimen**: [Specimen: identifier = Filler Identifier; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Tissue section](Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.md)
+**specimen**: [Specimen: identifier = Filler Identifier: E12345_21-A1-HE; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Tissue section](Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.md)
 
 
 

@@ -1,40 +1,6 @@
 # MII PR Patho Section Grouper - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Patho Section Grouper**
-
 ## Resource Profile: MII PR Patho Section Grouper ( Abstract ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-section-grouper | *Version*:2027.0.0 |
-| Active as of 2026-11-27 | *Computable Name*:MII_PR_Patho_Section_Grouper |
-
- 
-The **MII PR Patho Section Grouper** profile is an abstract profile that defines the basis for the pathological grouper profiles but is not intended to be instantiated. As `DiagnosticReport.result:[grouper-name]` for a [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md), the grouper profiles represent the respective observation report section (corresponding to a CDA section) and act as an organizer for these groupings of [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md). 
-These are examination results that, according to content-related and/or formal requirements, must be combined into logical groups ("panels"), e.g. the respective observations on specifically defined specimens, e.g. the various submitted preparations. This special grouper observation element is to be placed before all other observation elements, which are then included as `hasMember` references to [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md). [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) observations in turn reference their "parent observations" via `derivedFrom` references to SDC QuestionnaireResponses and/or to the respective grouper observations. 
-The following observation report sections are defined as “panels” of individual examinations: 
-* [MII PR Patho Intraoperative Grouper](StructureDefinition-mii-pr-patho-intraoperative-grouper.md)
-* [MII PR Patho Macroscopic Grouper](StructureDefinition-mii-pr-patho-macroscopic-grouper.md)
-* [MII PR Patho Microscopic Grouper](StructureDefinition-mii-pr-patho-microscopic-grouper.md)
-* [MII PR Patho Additional Specified Grouper](StructureDefinition-mii-pr-patho-additional-specified-grouper.md)
-* [MII PR Patho Diagnostic Conclusion Grouper](StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.md)
- 
-They are organized in the form of `DiagnosticReport.result:[grouper-name]` with grouper function in the [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md) and are thus equivalent to the "sections" in CDA. They are characterized by the fact that they only have an `Observation.code`, but no `Observation.value`. They group the “panel” observations using the `hasMember` and/or `derivedFrom` references or as `Observation.component`. 
-The text (narrative) of these "sections" is represented in the `Observation.text` element. A complete example of the use of narratives in grouper observations can be found in the [Prostate Cancer Spec IG](https://bih-cei.github.io/ProstateCancerSpec/index.html). 
-These groupers have the Observation.codes 
-* [83321-0](https://loinc.org/83321-0/) (Pathology report intraoperative observation in Specimen Document)
-* [22634-0](https://loinc.org/22634-0/) (Pathology report gross observation)
-* [22635-7](https://loinc.org/22635-7/) (Pathology report microscopic observation)
-* [100969-5](https://loinc.org/100969-5/) (Pathology report additional specified observation)
-* [22637-3](https://loinc.org/22637-3/) (Pathology report diagnosis)
- 
-If an observation report section contains several submitted preparations (specimens), the MII PR Patho findings are assigned to these various specimens via the specimen references of these MII PR Patho findings, specifically with regard to the references concerning the “parts”. 
-A grouper for "Clinical Information", [22636-5](https://loinc.org/22636-5/) (Pathology report relevant history), is not necessary, since the information belonging to it is available in the [MII PR Patho Service Request](StructureDefinition-mii-pr-patho-service-request.md) under `.supportingInfo`. 
-**Special case:** 
-* A [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) as a `hasMember` construct within one of the above-mentioned groupers for grouping medical content-related problems (corresponding to a CDA problem organizer), e.g. when two different tumor entities are present in one specimen, should be formed with the LOINC code [75326-9, Problem](https://loinc.org/75326-9/); an `Observation.value` is not required, the grouping problem is represented in the code as `Observation.component` (e.g. an ICD code ([76540-4, Pathology diagnosis ICD code](https://loinc.org/76540-4/)) for a specific entity, a specimen code for a specific specimen ([85298-8, Body structure included in specimen](https://loinc.org/85298-8/)), etc.), and the concrete value in the value. The actual examination results for this content-related problem are then represented by means of the `hasMember` construct as **MII PR Patho Findings**.
- 
 
 **Usages:**
 
@@ -45,7 +11,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -90,7 +56,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-patho-sect
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

@@ -1,18 +1,6 @@
 # MII VS Patho All [LOINC] - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Patho All [LOINC]**
-
 ## ValueSet: MII VS Patho All [LOINC] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-all-loinc | *Version*:2027.0.0 |
-| Active as of 2026-11-27 | *Computable Name*:MII_VS_Patho_All_LOINC |
-
- 
-ValueSet for general LOINC VS binding 
 
  **References** 
 
@@ -68,7 +56,7 @@ ValueSet for general LOINC VS binding
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

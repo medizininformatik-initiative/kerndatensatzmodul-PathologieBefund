@@ -1,9 +1,5 @@
 # Changelog - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Versionierung**](version-history.md)
-* **Changelog**
-
 ## Changelog
 
 ### 2027.0.0

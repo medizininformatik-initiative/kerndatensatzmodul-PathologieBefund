@@ -1,9 +1,5 @@
 # mii-exa-patho-histologic-type-a - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-histologic-type-a**
-
 ## Beispiel Observation: mii-exa-patho-histologic-type-a
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) version: 2027.0.0
+Profil: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) version: 2027.0.0
 
 **status**: Final
 
@@ -22,7 +18,7 @@ Profile: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) ver
 
 **value**: Acinar cell carcinoma
 
-**specimen**: [Specimen: identifier = Filler Identifier; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Tissue section](Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.md)
+**specimen**: [Specimen: identifier = Filler Identifier: E12345_21-A1-HE; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Tissue section](Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.md)
 
 
 

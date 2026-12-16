@@ -1,8 +1,5 @@
 # Versionierung - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Versionierung**
-
 ## Versionierung
 
 Das Modul Pathologie-Befund folgt der Versionierung des MII-Kerndatensatzes: Eine Version ist an das Jahr ihrer Veröffentlichung gebunden (z. B. `2027.0.0`). Die Abhängigkeiten zu den anderen MII-Modulen werden jeweils auf die zum Release passende Jahresversion gesetzt.

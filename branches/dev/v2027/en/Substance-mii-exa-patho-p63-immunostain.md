@@ -1,9 +1,5 @@
 # mii-exa-patho-p63-immunostain - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-patho-p63-immunostain**
-
 ## Example Substance: mii-exa-patho-p63-immunostain
 
 -------

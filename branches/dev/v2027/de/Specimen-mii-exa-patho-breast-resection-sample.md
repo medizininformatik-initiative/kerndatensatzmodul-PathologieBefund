@@ -1,9 +1,5 @@
 # MII EXA Patho Breast Resection Sample - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Patho Breast Resection Sample**
-
 ## Beispiel Specimen: MII EXA Patho Breast Resection Sample
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) version: 2027.0.0
+Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) version: 2027.0.0
 
 > **MII EX Biobank Feature R5**
 * type: Part of left breast
@@ -43,7 +39,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | - | **Collector** | **Collected[x]** | **Method** | **BodySite** |
-| * | [Practitioner Sabine Schnitt ](Practitioner-mii-exa-patho-practitioner-2346545.md) | 2025-02-05 10:00:00+0100 | Wide local excision of breast lesion | Structure of lower outer quadrant of breast |
+| * | [Sabine Schnitt](Practitioner-mii-exa-patho-practitioner-2346545.md) | 2025-02-05 10:00:00+0100 | Wide local excision of breast lesion | Structure of lower outer quadrant of breast |
 
 ### Containers
 

@@ -1,18 +1,6 @@
 # MII VS Patho Service Request Code - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Patho Service Request Code**
-
 ## ValueSet: MII VS Patho Service Request Code 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-service-request-code | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_VS_Patho_Service_Request_Code |
-
- 
-ValueSet for a preferred set of ServiceRequest codes 
 
  **References** 
 
@@ -67,7 +55,7 @@ ValueSet for a preferred set of ServiceRequest codes
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

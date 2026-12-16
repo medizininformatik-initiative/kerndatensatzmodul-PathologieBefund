@@ -1,9 +1,5 @@
 # mii-exa-patho-biopsy-site-a - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-patho-biopsy-site-a**
-
 ## Example Observation: mii-exa-patho-biopsy-site-a
 
 -------
@@ -22,7 +18,7 @@ Profile: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) ver
 
 **value**: Right lateral middle peripheral zone of prostate
 
-**specimen**: [Specimen: extension = ; identifier = Placer Identifier,Filler Identifier; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Prostate tru-cut biopsy specimen](Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.md)
+**specimen**: [Specimen: extension = ; identifier = Placer Identifier: KHXX_ENDO_18.123451_A,Filler Identifier: E12345_21-A; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Prostate tru-cut biopsy specimen](Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.md)
 
 
 

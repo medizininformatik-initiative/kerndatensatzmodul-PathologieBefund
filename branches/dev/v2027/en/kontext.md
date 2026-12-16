@@ -1,9 +1,8 @@
 # Context and references - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Context and references**
-
 ## Context and references
+
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
 
 The module **Pathology Report** maps pathology findings that are typically produced in the pathology facility of a hospital. These reports play a central role in several use cases of the MII:
 

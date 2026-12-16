@@ -1,9 +1,5 @@
 # EXA MII Patho Hematoxylin-stain - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **EXA MII Patho Hematoxylin-stain**
-
 ## Beispiel Substance: EXA MII Patho Hematoxylin-stain
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Biobank Substance Additiv](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-substance-additiv.html)
+Profil: [MII PR Biobank Substance Additiv](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-substance-additiv.html)
 
 **code**: Hematoxylin stain
 

@@ -1,9 +1,5 @@
 # mii-exa-patho-tissue-length-a - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-tissue-length-a**
-
 ## Beispiel Observation: mii-exa-patho-tissue-length-a
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) version: 2027.0.0
+Profil: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) version: 2027.0.0
 
 **status**: Final
 
@@ -22,7 +18,7 @@ Profile: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) ver
 
 **value**: 1.2 cm (Details: UCUM codecm = 'cm')
 
-**specimen**: [Specimen: extension = ; identifier = Placer Identifier,Filler Identifier; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Prostate tru-cut biopsy specimen](Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.md)
+**specimen**: [Specimen: extension = ; identifier = Placer Identifier: KHXX_ENDO_18.123451_A,Filler Identifier: E12345_21-A; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Prostate tru-cut biopsy specimen](Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.md)
 
 **derivedFrom**: [Media: status = completed; type = Image](Media-mii-exa-patho-attached-image.md)
 

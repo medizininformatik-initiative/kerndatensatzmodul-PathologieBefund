@@ -1,9 +1,5 @@
 # mii-exa-patho-micro-grouper-a - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-micro-grouper-a**
-
 ## Beispiel Observation: mii-exa-patho-micro-grouper-a
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Microscopic Grouper](StructureDefinition-mii-pr-patho-microscopic-grouper.md) version: 2027.0.0
+Profil: [MII PR Patho Microscopic Grouper](StructureDefinition-mii-pr-patho-microscopic-grouper.md) version: 2027.0.0
 
 **status**: Final
 

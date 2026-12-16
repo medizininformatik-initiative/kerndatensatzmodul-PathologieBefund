@@ -1,9 +1,5 @@
 # MII EXA Patho History Of Present Illness - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Patho History Of Present Illness**
-
 ## Beispiel List: MII EXA Patho History Of Present Illness
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho History Of Present Illness](StructureDefinition-mii-pr-patho-history-of-present-illness.md) version: 2027.0.0
+Profil: [MII PR Patho History Of Present Illness](StructureDefinition-mii-pr-patho-history-of-present-illness.md) version: 2027.0.0
 
 | | | |
 | :--- | :--- | :--- |

@@ -1,22 +1,6 @@
 # MII PR Patho Finding - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Patho Finding**
-
 ## Resource Profile: MII PR Patho Finding 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding | *Version*:2027.0.0 |
-| Active as of 2026-11-27 | *Computable Name*:MII_PR_Patho_Finding |
-
- 
-The **MII PR Patho Finding** profile of the Observation resource represents atomic coded examination results as a `hasMember` or `derivedFrom` reference for a profile of type [MII PR Patho Section Grouper](StructureDefinition-mii-pr-patho-section-grouper.md). This profile can form nested constructs to capture "child observations" that further specify a single observation. PathoFindings may be provided by the pathology information system via Questionnaire / QuestionnaireResponse resources (see [HL7 Implementation Guide Structured Data Capture](http://hl7.org/fhir/uv/sdc/)), or QuestionnaireResponse resources are referenced. Each **MII PR Patho Finding** should reference the specimen on which the observation was made. 
-**Special case:** 
-* In the case of a **report update**, a **MII PR Patho Finding** with the LOINC code [90004-3 - Clinical significance of updated information](https://loinc.org/90004-3/) serves as an organizer for the update information represented in the [MII PR Patho Diagnostic Conclusion Grouper](StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.md). The focus reference is used to point to the affected **MII PR Patho Grouper** (observation section). The `Observation.value` is represented by a "ClinicalSignificance" value set (e.g. LOINC LL4770-5).
- 
-For specific observation constructs, especially from the oncology basic data set (oBDS) (TNM, histological tumor type, etc.), observation profiles of the [MII Oncology extension module](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/) may also be used. For observations on immunohistochemical stains, in-situ hybridizations, PCR tests, methylation tests and NGS examinations, observation profiles of the [MII Molecular Tumor Board extension module](https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/) or the [MII Molecular Genetic Report extension module](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/) should be used. 
 
 ### Further examples
 
@@ -32,7 +16,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -99,7 +83,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-patho-find
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

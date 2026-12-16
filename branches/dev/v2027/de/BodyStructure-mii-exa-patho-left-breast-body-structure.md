@@ -1,9 +1,5 @@
 # MII EXA Patho Left Breast Body Structure - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Patho Left Breast Body Structure**
-
 ## Beispiel BodyStructure: MII EXA Patho Left Breast Body Structure
 
 -------

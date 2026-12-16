@@ -1,9 +1,5 @@
 # MII EXA Patho Problem List Item 2 - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Patho Problem List Item 2**
-
 ## Beispiel Condition: MII EXA Patho Problem List Item 2
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Problem List Item](StructureDefinition-mii-pr-patho-problem-list-item.md) version: 2027.0.0
+Profil: [MII PR Patho Problem List Item](StructureDefinition-mii-pr-patho-problem-list-item.md) version: 2027.0.0
 
 **category**: Problem List Item
 

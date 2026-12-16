@@ -1,18 +1,6 @@
 # MII VS Patho Composition Type KDL - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Patho Composition Type KDL**
-
 ## ValueSet: MII VS Patho Composition Type KDL 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-composition-type-kdl | *Version*:2027.0.0 |
-| Active as of 2026-11-27 | *Computable Name*:MII_VS_Patho_Composition_Type_KDL |
-
- 
-ValueSet for the categorization of Pathology Report documents 
 
  **References** 
 
@@ -67,7 +55,7 @@ ValueSet for the categorization of Pathology Report documents
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

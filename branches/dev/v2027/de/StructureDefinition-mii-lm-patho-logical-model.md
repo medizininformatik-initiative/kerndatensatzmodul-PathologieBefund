@@ -1,18 +1,6 @@
 # MII LM Patho Logical Model - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII LM Patho Logical Model**
-
 ## Logisches Modell: MII LM Patho Logical Model 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-lm-patho-logical-model | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_LM_Patho_Logical_Model |
-
- 
-Logical Model for the graphical reprensentation of the respective Art-Decor Model 
 
 **Usages:**
 
@@ -24,27 +12,16 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
  [Beschreibung von Profilen, Differentials, Snapshots und deren Repräsentationen](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
-*  [Schlüsselelemente-Tabelle](#tabs-key) 
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
 
-#### Constraints
-
 Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base) 
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base) 
-
-** Summary **
-
-Mandatory: 0 element(23 nested mandatory elements)
-
- **Schlüsselelemente-Ansicht** 
-
-#### Constraints
 
  **Differential-Ansicht** 
 
@@ -55,10 +32,6 @@ Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base)
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base) 
-
-** Summary **
-
-Mandatory: 0 element(23 nested mandatory elements)
 
  
 
@@ -103,7 +76,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

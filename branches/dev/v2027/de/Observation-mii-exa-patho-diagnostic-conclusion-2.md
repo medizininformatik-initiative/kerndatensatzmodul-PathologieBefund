@@ -1,9 +1,5 @@
 # mii-exa-patho-diagnostic-conclusion-2 - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-diagnostic-conclusion-2**
-
 ## Beispiel Observation: mii-exa-patho-diagnostic-conclusion-2
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) version: 2027.0.0
+Profil: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) version: 2027.0.0
 
 **status**: Final
 

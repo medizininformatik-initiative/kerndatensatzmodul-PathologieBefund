@@ -1,22 +1,6 @@
 # MII PR Patho Finding - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Patho Finding**
-
 ## Ressourcenprofil: MII PR Patho Finding 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Patho_Finding |
-
- 
-Das Profil **MII PR Patho Finding** der Ressource Observation bildet als `hasMember`- oder `derivedFrom`-Referenz für ein Profil vom Typ [MII PR Patho Section Grouper](StructureDefinition-mii-pr-patho-section-grouper.md) atomare kodierte Untersuchungsergebnisse ab. Dieses Profil kann verschachtelte Konstrukte bilden, um „Child Observations“ zu erfassen, die eine einzelne Observation weiter spezifizieren. PathoFindings können vom Pathologie-Informationssystem über Questionnaire- / QuestionnaireResponse-Resourcen (siehe [HL7-Implementation Guide Structured Data Capture](http://hl7.org/fhir/uv/sdc/)) bereitgestellt werden, bzw. werden QuestionnaireResponse Ressourcen referenziert. Jedes **MII PR Patho Finding** sollte die Probe referenzieren, an der die Beobachtung vorgenommen wurde. 
-**Sonderfall:** 
-* Im Falle eines **Befundupdates** dient ein **MII PR Patho Finding** mit dem LOINC-Code [90004-3 - Clinical significance of updated information](https://loinc.org/90004-3/) als Organizer für die Update-Informationen, die im [MII PR Patho Diagnostic Conclusion Grouper](StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.md) abgebildet werden. Hierzu wird die focus-Referenz genutzt, um auf den betroffenen **MII PR Patho Grouper** (Beobachtungsabschnitt) hinzuweisen. Der `Observation.value` wird durch einen ValueSet "ClinicalSignificance" (z.B. LOINC LL4770-5) dargestellt.
- 
-Für spezifische Observation-Konstrukte, speziell aus dem Bereich des onkologischen Basisdatensatzes oBDS (TNM, Histologischer Tumortyp, etc.), kann auch auf Observation-Profile des [MII Erweiterungsmoduls Onkologie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/) zurückgegriffen werden. Für Beobachtungen an immunhistochemischen Färbungen, in-situ-Hybridisierungen, PCR-Tests, Methylierungs-Tests und NGS-Untersuchungen sollten Observation-Profile des [MII Erweiterungsmoduls Molekulares Tumorboard](https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/) bzw. des [MII Erweiterungsmoduls Molekulargenetischer Befundbericht](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/) genutzt werden. 
 
 ### Weiterführende Beispiele
 
@@ -24,9 +8,9 @@ Weitere umfangreiche Beispiele mit vollständigen Narrativen finden sich im [Pro
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Patho Section Grouper](StructureDefinition-mii-pr-patho-section-grouper.md)
-* Examples for this Profile: [Observation/mii-exa-patho-biopsy-site-a](Observation-mii-exa-patho-biopsy-site-a.md), [Observation/mii-exa-patho-diagnostic-conclusion-1](Observation-mii-exa-patho-diagnostic-conclusion-1.md), [Observation/mii-exa-patho-diagnostic-conclusion-2](Observation-mii-exa-patho-diagnostic-conclusion-2.md), [Observation/mii-exa-patho-diagnostic-conclusion-3](Observation-mii-exa-patho-diagnostic-conclusion-3.md)... Show 4 more, [Observation/mii-exa-patho-gleason-pattern-a](Observation-mii-exa-patho-gleason-pattern-a.md), [Observation/mii-exa-patho-histologic-type-a](Observation-mii-exa-patho-histologic-type-a.md), [Observation/mii-exa-patho-p63-a](Observation-mii-exa-patho-p63-a.md) and [Observation/mii-exa-patho-tissue-length-a](Observation-mii-exa-patho-tissue-length-a.md)
-* CapabilityStatements using this Profile: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
+* Refer to this Profil: [MII PR Patho Section Grouper](StructureDefinition-mii-pr-patho-section-grouper.md)
+* Examples for this Profil: [Observation/mii-exa-patho-biopsy-site-a](Observation-mii-exa-patho-biopsy-site-a.md), [Observation/mii-exa-patho-diagnostic-conclusion-1](Observation-mii-exa-patho-diagnostic-conclusion-1.md), [Observation/mii-exa-patho-diagnostic-conclusion-2](Observation-mii-exa-patho-diagnostic-conclusion-2.md), [Observation/mii-exa-patho-diagnostic-conclusion-3](Observation-mii-exa-patho-diagnostic-conclusion-3.md)... Show 4 more, [Observation/mii-exa-patho-gleason-pattern-a](Observation-mii-exa-patho-gleason-pattern-a.md), [Observation/mii-exa-patho-histologic-type-a](Observation-mii-exa-patho-histologic-type-a.md), [Observation/mii-exa-patho-p63-a](Observation-mii-exa-patho-p63-a.md) and [Observation/mii-exa-patho-tissue-length-a](Observation-mii-exa-patho-tissue-length-a.md)
+* CapabilityStatements using this Profil: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.patho|current/StructureDefinition/StructureDefinition-mii-pr-patho-finding.json)
 
@@ -54,11 +38,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Patho_Base_Observation](StructureDefin
 
 Diese Struktur ist abgeleitet von [MII_PR_Patho_Base_Observation](StructureDefinition-mii-pr-patho-base-observation.md) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 2 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -78,11 +57,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Patho_Base_Observation](StructureDefin
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Patho_Base_Observation](StructureDefinition-mii-pr-patho-base-observation.md) 
-
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 2 elements
 
  
 
@@ -149,7 +123,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

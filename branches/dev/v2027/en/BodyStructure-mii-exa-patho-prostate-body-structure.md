@@ -1,9 +1,5 @@
 # MII EXA Patho Prostate Body Structure - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Patho Prostate Body Structure**
-
 ## Example BodyStructure: MII EXA Patho Prostate Body Structure
 
 -------

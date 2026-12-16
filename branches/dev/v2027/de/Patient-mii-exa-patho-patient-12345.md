@@ -1,9 +1,5 @@
 # mii-exa-patho-patient-12345 - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-patient-12345**
-
 ## Beispiel Patient: mii-exa-patho-patient-12345
 
 -------

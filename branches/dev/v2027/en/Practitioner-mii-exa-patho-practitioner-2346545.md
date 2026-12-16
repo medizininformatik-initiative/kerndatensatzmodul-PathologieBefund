@@ -1,9 +1,5 @@
 # mii-exa-patho-practitioner-2346545 - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-patho-practitioner-2346545**
-
 ## Example Practitioner: mii-exa-patho-practitioner-2346545
 
 -------
@@ -12,7 +8,9 @@
 
 -------
 
-**name**: Sabine Schnitt 
+Sabine Schnitt
+
+-------
 
 
 

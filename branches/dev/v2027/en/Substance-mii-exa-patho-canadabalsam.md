@@ -1,9 +1,5 @@
 # EXA MII Patho Canada Balsam - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **EXA MII Patho Canada Balsam**
-
 ## Example Substance: EXA MII Patho Canada Balsam
 
 -------

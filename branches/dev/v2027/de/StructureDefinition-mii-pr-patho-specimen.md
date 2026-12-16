@@ -1,19 +1,6 @@
 # MII PR Patho Specimen - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Patho Specimen**
-
 ## Ressourcenprofil: MII PR Patho Specimen 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Patho_Specimen |
-
- 
-Dieses Profil erbt von [Profile - Specimen - Bioprobe - Core](https://medizininformatik-initiative.github.io/kerndatensatzmodul-biobank/2027.0.0-ballot/StructureDefinition-mii-pr-biobank-specimen-core.html) Ihm liegt das Domänen-Analyse-Modell von HL7 (HL7_DAM_SPECIMEN_R2_INFORM_2019APR) zugrunde. Dieses berücksichtigt insbesondere für die Pathologie das Rollenmodell von Specimen, welche sowohl Gegenstand als auch Produkt von Laborprozessen sind. Das Rootelement(Sample) ist ein klinisch gewonnenes Probenmaterial von einem Patienten, entspricht im Pathologie-Workflow einem Part. Tochterelemente sind Blöcke und Schnitte bzw. ein zytologisches Präparat. Die Kinderproben (Blöcke und Schnitte) sollten stets und mindestens ihre direkte Elternprobe über das Element Specimen.parent referenzieren. 
-Proben werden in verschiedenen Profilen referenziert. Im "PathologieBefund" und in den "Einzelbeobachtungen" der Grouper für Makroskopie und Diagnostische Schlussfolgerungen sollten die Proben des Eingangs (Parts), in den "Einzelbeobachtungen" des Mikroskopie-Groupers die Proben der gefärbten Gewebsschnitt-Ebene referenziert werden. 
 
 ### Beispiele
 
@@ -25,10 +12,10 @@ Slide (Schneiden und Färben): [mii-exa-patho-prostate-biopsy-schnitt-HE](Specim
 
 **Usages:**
 
-* Use this Profile: [MII PR Patho Bundle](StructureDefinition-mii-pr-patho-bundle.md)
-* Refer to this Profile: [MII PR Patho Attached Image](StructureDefinition-mii-pr-patho-attached-image.md)
-* Examples for this Profile: [Specimen/mii-exa-patho-breast-resection-sample](Specimen-mii-exa-patho-breast-resection-sample.md), [Specimen/mii-exa-patho-prostate-biopsy-block](Specimen-mii-exa-patho-prostate-biopsy-block.md), [Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE](Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.md), [Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63](Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63.md)... Show 2 more, [Specimen/mii-exa-patho-prostate-resection-sample](Specimen-mii-exa-patho-prostate-resection-sample.md) and [Specimen/mii-exa-patho-prostate-tru-cut-biopsy-sample](Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.md)
-* CapabilityStatements using this Profile: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
+* Use this Profil: [MII PR Patho Bundle](StructureDefinition-mii-pr-patho-bundle.md)
+* Refer to this Profil: [MII PR Patho Attached Image](StructureDefinition-mii-pr-patho-attached-image.md)
+* Examples for this Profil: [Specimen/mii-exa-patho-breast-resection-sample](Specimen-mii-exa-patho-breast-resection-sample.md), [Specimen/mii-exa-patho-prostate-biopsy-block](Specimen-mii-exa-patho-prostate-biopsy-block.md), [Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE](Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.md), [Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63](Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63.md)... Show 2 more, [Specimen/mii-exa-patho-prostate-resection-sample](Specimen-mii-exa-patho-prostate-resection-sample.md) and [Specimen/mii-exa-patho-prostate-tru-cut-biopsy-sample](Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.md)
+* CapabilityStatements using this Profil: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.patho|current/StructureDefinition/StructureDefinition-mii-pr-patho-specimen.json)
 
@@ -56,31 +43,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe_Core](file:/
 
 Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe_Core](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html) 
 
-** Summary **
-
-Mandatory: 2 elements(10 nested mandatory elements)
- Must-Support: 19 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Service Request (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request)](StructureDefinition-mii-pr-patho-service-request.md)
-* [MII PR Biobank Substance Additiv (https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance)](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-substance-additiv.html)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.collection.bodySite](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-Specimen.col.bodySite.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Specimen.identifier
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -100,31 +62,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe_Core](file:/
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Biobank_Specimen_Bioprobe_Core](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-specimen-core.html) 
-
-** Summary **
-
-Mandatory: 2 elements(10 nested mandatory elements)
- Must-Support: 19 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Service Request (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request)](StructureDefinition-mii-pr-patho-service-request.md)
-* [MII PR Biobank Substance Additiv (https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance)](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-substance-additiv.html)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.collection.bodySite](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-Specimen.col.bodySite.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Specimen.identifier
 
  
 
@@ -209,7 +146,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

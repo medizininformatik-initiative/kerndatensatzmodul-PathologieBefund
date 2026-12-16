@@ -1,9 +1,5 @@
 # Szenarien - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Anwendungsfälle und Informationsmodell**](anwendungsfaelle.md)
-* **Szenarien**
-
 ## Szenarien
 
 Für einen generischen Pathologiebefundbericht sind verschiedene Szenarien möglich, betreffend:

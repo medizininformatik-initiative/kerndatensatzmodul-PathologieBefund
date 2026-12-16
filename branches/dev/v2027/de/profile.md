@@ -1,8 +1,5 @@
 # Profile - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Profile**
-
 ## Profile
 
 Alle Elemente des Kerndatensatzes, angepasst an die Details und Anforderungen für die Use Cases der Medizininformatik-Initiative, werden als FHIR StructureDefinitions beschrieben. Die Notwendigkeit der Anpassung wird in textueller Form unterhalb der jeweiligen Profile erläutert.

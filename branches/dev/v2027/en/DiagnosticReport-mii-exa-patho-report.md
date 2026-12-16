@@ -1,9 +1,5 @@
 # mii-exa-patho-report - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-patho-report**
-
 ## Example DiagnosticReport: mii-exa-patho-report
 
 -------
@@ -14,13 +10,13 @@
 
 Profile: [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md) version: 2027.0.0
 
-## Pathology synoptic report 
+### Pathology synoptic report 
 
 | | |
 | :--- | :--- |
 | Subject | Max Mustermann Male, DoB: 1959-08-24 |
 | Relevant Time | 2021-06-01 |
-| Performer | [Practitioner Sabine Schnitt ](Practitioner-mii-exa-patho-practitioner-2346545.md) |
+| Performer | [Sabine Schnitt](Practitioner-mii-exa-patho-practitioner-2346545.md) |
 | Identifier | Accession ID/E21.12345 |
 
 **Report Details**

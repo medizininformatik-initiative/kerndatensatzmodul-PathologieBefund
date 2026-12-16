@@ -1,9 +1,5 @@
 # mii-exa-patho-prostate-tru-cut-biopsy-sample - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-prostate-tru-cut-biopsy-sample**
-
 ## Beispiel Specimen: mii-exa-patho-prostate-tru-cut-biopsy-sample
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) version: 2027.0.0
+Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) version: 2027.0.0
 
 > **MII EX Biobank Feature R5**
 * type: Structure of right lateral lobe of prostate
@@ -35,7 +31,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | - | **Collector** | **Collected[x]** | **Method** | **BodySite** |
-| * | [Practitioner Sabine Schnitt ](Practitioner-mii-exa-patho-practitioner-2346545.md) | 2021-01-29 06:15:00+0000 | Tru-cut biopsy of prostate | Right lateral middle peripheral zone of prostate |
+| * | [Sabine Schnitt](Practitioner-mii-exa-patho-practitioner-2346545.md) | 2021-01-29 06:15:00+0000 | Tru-cut biopsy of prostate | Right lateral middle peripheral zone of prostate |
 
 ### Containers
 

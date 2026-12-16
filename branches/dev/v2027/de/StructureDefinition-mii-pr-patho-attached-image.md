@@ -1,24 +1,12 @@
 # MII PR Patho Attached Image - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Patho Attached Image**
-
 ## Ressourcenprofil: MII PR Patho Attached Image 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-attached-image | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Patho_Attached_Image |
-
- 
-Mit dem Profil **MII PR Patho Attached Image** der Ressource Media wird die Beschreibung von in den Befund, d.h. den [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md), eingebetteten Bildern vorgenommen. Um Bilder in [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) einzubinden, muss auf eine Referenz zu einer ImagingStudy zurückgegriffen werden. Das vorliegende Profil sollte vorzugsweise nur zur "Illustration" eines Pathologiebefundberichts verwendet werden. 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Patho Base Observation](StructureDefinition-mii-pr-patho-base-observation.md) and [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md)
-* Examples for this Profile: [Media/mii-exa-patho-attached-image](Media-mii-exa-patho-attached-image.md)
-* CapabilityStatements using this Profile: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
+* Refer to this Profil: [MII PR Patho Base Observation](StructureDefinition-mii-pr-patho-base-observation.md) and [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md)
+* Examples for this Profil: [Media/mii-exa-patho-attached-image](Media-mii-exa-patho-attached-image.md)
+* CapabilityStatements using this Profil: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.patho|current/StructureDefinition/StructureDefinition-mii-pr-patho-attached-image.json)
 
@@ -46,23 +34,6 @@ Diese Struktur ist abgeleitet von [Media](http://hl7.org/fhir/R4/media.html)
 
 Diese Struktur ist abgeleitet von [Media](http://hl7.org/fhir/R4/media.html) 
 
-** Summary **
-
-Mandatory: 3 elements
- Must-Support: 10 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)](StructureDefinition-mii-pr-patho-specimen.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Media.type.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -82,23 +53,6 @@ Diese Struktur ist abgeleitet von [Media](http://hl7.org/fhir/R4/media.html)
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Media](http://hl7.org/fhir/R4/media.html) 
-
-** Summary **
-
-Mandatory: 3 elements
- Must-Support: 10 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Specimen (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen)](StructureDefinition-mii-pr-patho-specimen.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Media.type.coding
 
  
 
@@ -165,7 +119,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

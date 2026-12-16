@@ -1,9 +1,5 @@
 # mii-exa-patho-p63-a - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-patho-p63-a**
-
 ## Example Observation: mii-exa-patho-p63-a
 
 -------
@@ -22,7 +18,7 @@ Profile: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) ver
 
 **value**: Die Tumorzellen sind negativ für p63
 
-**specimen**: [Specimen: identifier = Filler Identifier; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Tissue section](Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63.md)
+**specimen**: [Specimen: identifier = Filler Identifier: E12345_21-A1-p63; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Tissue section](Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63.md)
 
 
 

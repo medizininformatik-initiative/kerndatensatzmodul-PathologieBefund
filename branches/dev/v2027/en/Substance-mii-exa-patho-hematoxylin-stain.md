@@ -1,9 +1,5 @@
 # EXA MII Patho Hematoxylin-stain - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **EXA MII Patho Hematoxylin-stain**
-
 ## Example Substance: EXA MII Patho Hematoxylin-stain
 
 -------

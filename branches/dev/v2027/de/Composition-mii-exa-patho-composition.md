@@ -1,9 +1,5 @@
 # Pathologie Befundbericht - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Pathologie Befundbericht**
-
 ## Beispiel Composition: Pathologie Befundbericht
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Composition](StructureDefinition-mii-pr-patho-composition.md) version: 2027.0.0
+Profil: [MII PR Patho Composition](StructureDefinition-mii-pr-patho-composition.md) version: 2027.0.0
 
 **Composition Version Number**: 1
 
@@ -35,9 +31,9 @@ Profile: [MII PR Patho Composition](StructureDefinition-mii-pr-patho-composition
 | | | |
 | :--- | :--- | :--- |
 | - | **Mode** | **Party** |
-| * | Legal | [Practitioner Frank Färber ](Practitioner-mii-exa-patho-practitioner-765879.md) |
+| * | Legal | [Frank Färber](Practitioner-mii-exa-patho-practitioner-765879.md) |
 
-**custodian**: [Organization Klinikum Musterstadt](Organization-mii-exa-patho-organization-123456.md)
+**custodian**: [Klinikum Musterstadt](Organization-mii-exa-patho-organization-123456.md)
 
 ### Events
 

@@ -1,29 +1,6 @@
 # MII PR Patho Report - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Patho Report**
-
 ## Resource Profile: MII PR Patho Report 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report | *Version*:2027.0.0 |
-| Active as of 2026-11-27 | *Computable Name*:MII_PR_Patho_Report |
-
- 
-The **MII PR Patho Report** profile of the [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) resource represents the complete report without possessing document properties (see **MII-PR-Patho-Composition**). 
-It represents highly structured examination results including human-readable texts (narratives) that belong to "panels" of individual examinations. It collects and organizes PathologyFindings for even complex individual results and can reference further information on the examination panel, e.g. also clinical information and specimen information. A complete formatted report text should be part of the **MII PR Patho Report**. A complete example of a pathology report with narratives can be found in the [Prostate Cancer Spec IG](https://bih-cei.github.io/ProstateCancerSpec/index.html). 
-The most important features of the **MII PR Patho Report** are: 
-* the ability to incorporate additional clinical context, e.g. a mixture of results from individual observations, images, texts and formatted representations,
-* the ability to incorporate information on multiple specimens (here the specimens submitted by the clinical side),
-* and the ability to represent a summarizing assessment, the conclusion, as well as one or more conclusion.codes that are not identical to PathologyFindings.
- 
-Slices per code system are defined for `conclusionCode`: ICD-10-GM, ICD-O-3 (morphology or topography) and SNOMED CT. Each `conclusionCode` carries codings of exactly one system; different codings of the same conclusion are placed in separate repetitions, as they do not necessarily denote the same concept. 
-As an entry in the "patho-diagnostic-report" section of the [MII PR Patho Composition](StructureDefinition-mii-pr-patho-composition.md) profile, the **MII PR Patho Report** forms the core of a persistent document "pathology report". 
--------
- 
-In the table below, elements are marked with * that are duplicated in the MII PR Patho Composition profile. 
 
 **Usages:**
 
@@ -36,7 +13,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -103,7 +80,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-patho-repo
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

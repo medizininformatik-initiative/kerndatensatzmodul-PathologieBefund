@@ -1,8 +1,5 @@
 # Anwendungsfälle und Informationsmodell - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Anwendungsfälle und Informationsmodell**
-
 ## Anwendungsfälle und Informationsmodell
 
 Dieser Abschnitt beschreibt die fachlichen Anwendungsfälle des Moduls Pathologiebefundbericht sowie das zugrundeliegende Informationsmodell. Er gliedert sich in die folgenden Unterseiten:

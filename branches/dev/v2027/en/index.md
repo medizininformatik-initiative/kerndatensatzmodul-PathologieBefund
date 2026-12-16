@@ -1,14 +1,8 @@
 # Core Data Set Module Pathology Report - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Core Data Set Module Pathology Report**
-
 ## Core Data Set Module Pathology Report
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ImplementationGuide/mii-ig-modul-patho | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_IG_Modul_Patho |
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
 
 ### Introduction
 

@@ -1,9 +1,5 @@
 # mii-exa-patho-prostate-biopsy-schnitt-p63 - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-patho-prostate-biopsy-schnitt-p63**
-
 ## Beispiel Specimen: mii-exa-patho-prostate-biopsy-schnitt-p63
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) version: 2027.0.0
+Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) version: 2027.0.0
 
 **identifier**: Filler Identifier/E12345_21-A1-p63
 
@@ -24,7 +20,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
 
 **subject**: [Max Mustermann Male, DoB: 1959-08-24](Patient-mii-exa-patho-patient-12345.md)
 
-**parent**: [Specimen: identifier = Filler Identifier; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Tissue block specimen](Specimen-mii-exa-patho-prostate-biopsy-block.md)
+**parent**: [Specimen: identifier = Filler Identifier: E12345_21-A1; accessionIdentifier = https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht#E12345_21; status = available; type = Tissue block specimen](Specimen-mii-exa-patho-prostate-biopsy-block.md)
 
 **request**: [ServiceRequest Pathology consultation, comprehensive, records and specimen with report](ServiceRequest-mii-exa-patho-request.md)
 
@@ -33,7 +29,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | - | **Collector** | **Collected[x]** | **Method** | **BodySite** |
-| * | [Practitioner Lena Labor ](Practitioner-mii-exa-patho-practitioner-1234.md) | 2021-01-29 06:15:00+0000 | Tissue processing technique, routine, embed, cut and stain, per surgical specimen | Right lateral middle peripheral zone of prostate |
+| * | [Lena Labor](Practitioner-mii-exa-patho-practitioner-1234.md) | 2021-01-29 06:15:00+0000 | Tissue processing technique, routine, embed, cut and stain, per surgical specimen | Right lateral middle peripheral zone of prostate |
 
 ### Processings
 

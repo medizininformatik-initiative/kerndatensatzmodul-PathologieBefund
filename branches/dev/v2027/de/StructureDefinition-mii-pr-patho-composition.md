@@ -1,24 +1,11 @@
 # MII PR Patho Composition - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Patho Composition**
-
 ## Ressourcenprofil: MII PR Patho Composition 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-composition | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Patho_Composition |
-
- 
-Dieses Profil erbt von [Profile - ISiK - BerichtSubsysteme](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKBerichtSubSysteme.html) aus der Spezifikation [ISiK - Stufe 6 (Basismodul 6.0.0)](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/index.html). 
-Das Profil **MII PR Patho Composition** fasst als Profil einer Composition Ressource mit speziellen Constraints für ClinicalDocuments die Ressourcen für einen kompletten, textzentrierten Pathologiebefundbericht mit den Eigenschaften eines klinischen Dokuments zusammen. Ein vollständiges Beispiel einer Composition mit Narrativen findet sich im [Prostate Cancer Spec IG](https://bih-cei.github.io/ProstateCancerSpec/index.html). Dieses Profil ist das erste Entry in einem Bundle des `Bundle.type` “document”; Aufbau und Signatur des Bundles sind im Profil [MII PR Patho Bundle](StructureDefinition-mii-pr-patho-bundle.md) beschrieben. Neben dem Diagnostischen Report (`patho-diagnostic-report`) und einem oder mehreren zusätzlichen kompletten Reports (`additional-diagnostic-report`) können die Beobachtungsberichtabschnitte optional auch direkt als eigene Sections der Composition geführt werden (Makroskopie, Mikroskopie, Intraoperativ, Diagnostische Schlussfolgerung, Zusätzliche Beobachtung); jede dieser Sections referenziert denselben Grouper wie `DiagnosticReport.result`. Composition und DiagnosticReport können zusätzlich über die Extension `composition-diagnosticReportReference` bzw. die R5-Cross-Version-Extension `DiagnosticReport.composition` wechselseitig aufeinander verweisen. Alle diese Ergänzungen sind optional. Die Section `patho-diagnostic-report` ist optional; die Composition muss aber mindestens diese Section oder die Section Diagnostische Schlussfolgerung enthalten (Invariante `mii-patho-comp-1`). Damit kann der DiagnosticReport wie im HL7 EU Laboratory Report allein über die Extension referenziert werden, während die Beobachtungsberichtabschnitte als Sections geführt werden. 
 
 **Usages:**
 
-* Examples for this Profile: [Composition/mii-exa-patho-composition](Composition-mii-exa-patho-composition.md)
-* CapabilityStatements using this Profile: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
+* Examples for this Profil: [Composition/mii-exa-patho-composition](Composition-mii-exa-patho-composition.md)
+* CapabilityStatements using this Profil: [MII CPS Patho Capability Statement](CapabilityStatement-mii-cps-patho-capability-statement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.patho|current/StructureDefinition/StructureDefinition-mii-pr-patho-composition.json)
 
@@ -36,7 +23,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ISiKBerichtSubSysteme](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtSubSysteme) 
+Diese Struktur ist abgeleitet von [ISiKBerichtSubSysteme](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtSubSysteme) 
 
 #### Terminology Bindings (Differential)
 
@@ -46,40 +33,7 @@ Diese Struktur ist abgeleitet von [ISiKBerichtSubSysteme](https://simplifier.net
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ISiKBerichtSubSysteme](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtSubSysteme) 
-
-** Summary **
-
-Mandatory: 9 elements(2 nested mandatory elements)
- Must-Support: 29 elements
- Fixed: 6 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [ISiKPersonImGesundheitsberuf (https://gematik.de/fhir/isik/StructureDefinition/ISiKPersonImGesundheitsberuf)](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKPersonImGesundheitsberuf)
-* [MII PR Patho Report (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report)](StructureDefinition-mii-pr-patho-report.md)
-* [MII PR Patho Macroscopic Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-macroscopic-grouper)](StructureDefinition-mii-pr-patho-macroscopic-grouper.md)
-* [MII PR Patho Microscopic Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-microscopic-grouper)](StructureDefinition-mii-pr-patho-microscopic-grouper.md)
-* [MII PR Patho Intraoperative Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-intraoperative-grouper)](StructureDefinition-mii-pr-patho-intraoperative-grouper.md)
-* [MII PR Patho Diagnostic Conclusion Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-diagnostic-conclusion-grouper)](StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.md)
-* [MII PR Patho Additional Specified Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-additional-specified-grouper)](StructureDefinition-mii-pr-patho-additional-specified-grouper.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/composition-clinicaldocument-versionNumber](http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-composition-clinicaldocument-versionNumber.html)
-* [http://hl7.eu/fhir/extensions/StructureDefinition/composition-diagnosticReportReference](http://hl7.eu/fhir/extensions/1.3.0/StructureDefinition-composition-diagnosticReportReference.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Composition.attester
-* The element 1 is sliced based on the value of Composition.relatesTo.target[x]
-* The element 1 is sliced based on the value of Composition.section
+Diese Struktur ist abgeleitet von [ISiKBerichtSubSysteme](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtSubSysteme) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -89,7 +43,7 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [ISiKBerichtSubSysteme](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtSubSysteme) 
+Diese Struktur ist abgeleitet von [ISiKBerichtSubSysteme](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtSubSysteme) 
 
 #### Terminology Bindings (Differential)
 
@@ -101,40 +55,7 @@ Diese Struktur ist abgeleitet von [ISiKBerichtSubSysteme](https://simplifier.net
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ISiKBerichtSubSysteme](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtSubSysteme) 
-
-** Summary **
-
-Mandatory: 9 elements(2 nested mandatory elements)
- Must-Support: 29 elements
- Fixed: 6 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [ISiKPersonImGesundheitsberuf (https://gematik.de/fhir/isik/StructureDefinition/ISiKPersonImGesundheitsberuf)](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKPersonImGesundheitsberuf)
-* [MII PR Patho Report (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report)](StructureDefinition-mii-pr-patho-report.md)
-* [MII PR Patho Macroscopic Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-macroscopic-grouper)](StructureDefinition-mii-pr-patho-macroscopic-grouper.md)
-* [MII PR Patho Microscopic Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-microscopic-grouper)](StructureDefinition-mii-pr-patho-microscopic-grouper.md)
-* [MII PR Patho Intraoperative Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-intraoperative-grouper)](StructureDefinition-mii-pr-patho-intraoperative-grouper.md)
-* [MII PR Patho Diagnostic Conclusion Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-diagnostic-conclusion-grouper)](StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.md)
-* [MII PR Patho Additional Specified Grouper (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-additional-specified-grouper)](StructureDefinition-mii-pr-patho-additional-specified-grouper.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/composition-clinicaldocument-versionNumber](http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-composition-clinicaldocument-versionNumber.html)
-* [http://hl7.eu/fhir/extensions/StructureDefinition/composition-diagnosticReportReference](http://hl7.eu/fhir/extensions/1.3.0/StructureDefinition-composition-diagnosticReportReference.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Composition.attester
-* The element 1 is sliced based on the value of Composition.relatesTo.target[x]
-* The element 1 is sliced based on the value of Composition.section
+Diese Struktur ist abgeleitet von [ISiKBerichtSubSysteme](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKBerichtSubSysteme) 
 
  
 
@@ -201,7 +122,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

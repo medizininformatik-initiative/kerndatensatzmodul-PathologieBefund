@@ -1,9 +1,5 @@
 # EXA MII Patho Paraffin - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **EXA MII Patho Paraffin**
-
 ## Example Substance: EXA MII Patho Paraffin
 
 -------

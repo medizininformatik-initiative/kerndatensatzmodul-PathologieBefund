@@ -1,24 +1,11 @@
 # MII PR Patho Active Problems List - MII IG Modul Patho v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Patho Active Problems List**
-
 ## Ressourcenprofil: MII PR Patho Active Problems List 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-active-problems-list | *Version*:2027.0.0 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Patho_Active_Problems_List |
-
- 
-Das Profil **MII PR Patho Active Problems** der Ressource [List](http://hl7.org/fhir/R4/list.html) stellt eine Liste der zu dem Untersuchungszeitpunkt vorhandenen Erkrankungen u/o Probleme des/der Patient:in dar, welche die Klinische Fragestellung des Einsenders innerhalb der Supporting Information des Profils [MII PR Patho Service Request](StructureDefinition-mii-pr-patho-service-request.md) abbilden. 
-Die einzelnen Erkrankungen/Fragestellungen können mithilfe des Profils [MII PR Patho Problem List Item](StructureDefinition-mii-pr-patho-problem-list-item.md) dargestellt werden. 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Patho Service Request](StructureDefinition-mii-pr-patho-service-request.md)
-* Examples for this Profile: [List/mii-exa-patho-active-problems-list](List-mii-exa-patho-active-problems-list.md)
+* Refer to this Profil: [MII PR Patho Service Request](StructureDefinition-mii-pr-patho-service-request.md)
+* Examples for this Profil: [List/mii-exa-patho-active-problems-list](List-mii-exa-patho-active-problems-list.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.patho|current/StructureDefinition/StructureDefinition-mii-pr-patho-active-problems-list.json)
 
@@ -44,18 +31,6 @@ Diese Struktur ist abgeleitet von [List](http://hl7.org/fhir/R4/list.html)
 
 Diese Struktur ist abgeleitet von [List](http://hl7.org/fhir/R4/list.html) 
 
-** Summary **
-
-Mandatory: 5 elements
- Must-Support: 7 elements
- Fixed: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Problem List Item (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item)](StructureDefinition-mii-pr-patho-problem-list-item.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -73,18 +48,6 @@ Diese Struktur ist abgeleitet von [List](http://hl7.org/fhir/R4/list.html)
 #### Constraints
 
 Diese Struktur ist abgeleitet von [List](http://hl7.org/fhir/R4/list.html) 
-
-** Summary **
-
-Mandatory: 5 elements
- Must-Support: 7 elements
- Fixed: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Patho Problem List Item (https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item)](StructureDefinition-mii-pr-patho-problem-list-item.md)
 
  
 
@@ -129,7 +92,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     }]
   },
   "status" : "active",
-  "date" : "2026-11-27T19:20:50+00:00",
+  "date" : "2026-12-16T08:58:11+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
