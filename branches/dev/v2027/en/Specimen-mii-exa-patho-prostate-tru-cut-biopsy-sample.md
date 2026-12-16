@@ -10,7 +10,7 @@
 
 Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) version: 2027.0.0
 
-> **MII EX Biobank Feature R5**
+> **R5: The physical feature of a specimen (new)**
 * type: Structure of right lateral lobe of prostate
 * description: Marked by red ink
 

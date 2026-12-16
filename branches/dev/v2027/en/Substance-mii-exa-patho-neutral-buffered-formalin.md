@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Biobank Substance Additiv](file:///home/runner/work/kerndatensatzmodul-biobank/kerndatensatzmodul-biobank/output/StructureDefinition-mii-pr-biobank-substance-additiv.html)
+Profile: [MII PR Biobank Substance Additiv](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-substance-additiv.html)
 
 **code**: Neutral buffered formalin
 

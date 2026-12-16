@@ -21,7 +21,7 @@ Profile: [MII PR Patho Attached Image](StructureDefinition-mii-pr-patho-attached
 | | |
 | :--- | :--- |
 | - | **Url** |
-| * | [https://pathologie.klinikum-karlsruhe.de/fhir/fn/image](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.biobank@2027.0.0-ballot&canonical=https://pathologie.klinikum-karlsruhe.de/fhir/fn/image) |
+| * | [https://pathologie.klinikum-karlsruhe.de/fhir/fn/image](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0&canonical=https://pathologie.klinikum-karlsruhe.de/fhir/fn/image) |
 
 
 

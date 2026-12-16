@@ -340,6 +340,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">documentation</code> Finding: Link auf den HL7 IG Structured Data Capture versionsunabhängig</li>
   <li><code class="language-plaintext highlighter-rouge">fix</code> Logical Model <code class="language-plaintext highlighter-rouge">mii-lm-patho-logical-model</code> leitet von <code class="language-plaintext highlighter-rouge">Element</code> ab statt von <code class="language-plaintext highlighter-rouge">Base</code>. <code class="language-plaintext highlighter-rouge">Base</code> gibt es erst ab FHIR R5; abhängige Module konnten für das Modell keinen Snapshot erzeugen.</li>
   <li><code class="language-plaintext highlighter-rouge">documentation</code> Terminologien: Abschnitt Färbeergebnisse ergänzt (Finding mit Specimen-Referenz, IHC/ISH nach Modul Molekulares Tumorboard, Signalzählung bei ISH) (#273)</li>
+  <li><code class="language-plaintext highlighter-rouge">changed</code> Abhängigkeiten Meta und Basismodul auf 2027.0.0; Specimen erbt das Profil Bioprobe - Core jetzt aus dem Basismodul, die Abhängigkeit zum Modul Biobank entfällt</li>
 </ul>
 
 <h3 id="202700-ballotrc1">2027.0.0-ballot.rc1</h3>
@@ -427,7 +428,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 15:06:00 +0000">
+  <span title="2026-12-16 15:20:00 +0000">
     2026-12-16
   </span>
 

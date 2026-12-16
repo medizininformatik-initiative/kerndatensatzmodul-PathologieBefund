@@ -10,15 +10,15 @@
 
 Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) version: 2027.0.0
 
-> **MII EX Biobank Feature R5**
+> **R5: The physical feature of a specimen (new)**
 * type: Part of left breast
 * description: Praeoperative radiologische Drahtmarkierung der Biopsiestelle
 
-> **MII EX Biobank Feature R5**
+> **R5: The physical feature of a specimen (new)**
 * type: Anterior surgical margin
 * description: Fadenmarkierung lang anterior
 
-> **MII EX Biobank Feature R5**
+> **R5: The physical feature of a specimen (new)**
 * type: Distal surgical margin
 * description: Fadenmarkierung 2x kurz distal
 

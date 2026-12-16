@@ -9,14 +9,14 @@
 -------
 
 > **R5: Included anatomic location(s) (new)**
-> **url**[structure](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.biobank@2027.0.0-ballot&canonical=null/structure)
+> **url**[structure](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0&canonical=null/structure)
 **value**: Apical peripheral zone of prostate
-> **url**[laterality](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.biobank@2027.0.0-ballot&canonical=null/laterality)
+> **url**[laterality](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0&canonical=null/laterality)
 **value**: Right**landmarkDescription**: Structure of apex of prostate**surfaceOrientation**: Posterior
 > **distanceFromLandmark**
 * value: 15 mm (Details: UCUM codemm = 'mm')
 
-> **url**[bodyLandmarkOrientation](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.biobank@2027.0.0-ballot&canonical=null/bodyLandmarkOrientation)
+> **url**[bodyLandmarkOrientation](https://simplifier.net/resolve?scope=de.medizininformatikinitiative.kerndatensatz.base@2027.0.0&canonical=null/bodyLandmarkOrientation)
 
 **active**: true
 

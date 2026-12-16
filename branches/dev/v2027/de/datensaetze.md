@@ -48,7 +48,7 @@ Für die Datensätze **Patient**, **Fall** und **Verwaltende Organisation** werd
 
 ### Probe
 
-Als Basis für die Spezifikation der **Probe** wird das MII-Profil [Bioprobe - Core](https://medizininformatik-initiative.github.io/kerndatensatzmodul-biobank/2027.0.0-ballot/StructureDefinition-mii-pr-biobank-specimen-core.html), aus dem Modul [Biobank](https://medizininformatik-initiative.github.io/kerndatensatzmodul-biobank/) genutzt.
+Als Basis für die Spezifikation der **Probe** wird das MII-Profil [Bioprobe - Core](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html), aus dem [Basismodul](https://medizininformatik-initiative.github.io/kerndatensatz-basis/) genutzt.
 
 | | |
 | :--- | :--- |

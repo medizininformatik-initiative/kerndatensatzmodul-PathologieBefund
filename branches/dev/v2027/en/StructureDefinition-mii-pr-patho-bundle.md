@@ -77,7 +77,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-patho-bund
     }]
   },
   "status" : "active",
-  "date" : "2026-12-16T15:06:19+00:00",
+  "date" : "2026-12-16T15:20:55+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

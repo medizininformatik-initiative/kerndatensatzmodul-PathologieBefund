@@ -14,6 +14,7 @@ This page includes translations from the original source language in which the g
 * `documentation` Finding: link to the HL7 IG Structured Data Capture made version-independent
 * `fix` Logical model `mii-lm-patho-logical-model` derives from `Element` instead of `Base`. `Base` exists from FHIR R5 on; dependent modules could not generate a snapshot for the model.
 * `documentation` Terminologies: section Staining results added (Finding with specimen reference, IHC/ISH following the module Molecular Tumor Board, signal counts for ISH) (#273)
+* `changed` Dependencies Meta and Base module raised to 2027.0.0; Specimen now inherits the profile Bioprobe - Core from the Base module, the dependency on the Biobank module is dropped
 
 ### 2027.0.0-ballot.rc1
 

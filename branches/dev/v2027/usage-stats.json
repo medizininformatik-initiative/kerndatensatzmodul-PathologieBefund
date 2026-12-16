@@ -82,7 +82,28 @@
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature": [
       "Specimen"
     ],
+    "http://hl7.org/fhir/StructureDefinition/artifact-author": [
+      "StructureDefinition"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/artifact-editor": [
+      "StructureDefinition"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/artifact-endorser": [
+      "StructureDefinition"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/artifact-reviewer": [
+      "StructureDefinition"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/artifact-topic": [
+      "StructureDefinition"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/artifact-usage": [
+      "StructureDefinition"
+    ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm": [
+      "StructureDefinition"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy": [
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation": [
@@ -93,6 +114,9 @@
     ],
     "http://hl7.org/fhir/StructureDefinition/composition-clinicaldocument-versionNumber": [
       "Composition"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability": [
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
       "StructureDefinition.snapshot.element.constraint"
@@ -114,6 +138,12 @@
     ],
     "http://hl7.org/fhir/StructureDefinition/quantity-precision": [
       "Specimen.collection.quantity"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/resource-approvalDate": [
+      "StructureDefinition"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod": [
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-display-hint": [
       "StructureDefinition.snapshot.element"
@@ -169,6 +199,9 @@
     "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment": [
       "ImplementationGuide.dependsOn"
     ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
+      "StructureDefinition.snapshot.element"
+    ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"
     ],
@@ -184,14 +217,11 @@
     "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen": [
       "Specimen.processing"
     ],
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level": [
+      "Specimen"
+    ],
     "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene": [
       "Specimen"
-    ],
-    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-infektiositaetsstatus": [
-      "Specimen"
-    ],
-    "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable": [
-      "StructureDefinition"
     ]
   }
 }
