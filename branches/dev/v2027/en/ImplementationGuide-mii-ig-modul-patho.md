@@ -821,7 +821,7 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "description" : "Pathology Active Problems List List Example",
+      "description" : "Liste aktiver Probleme zum Untersuchungsauftrag mit maligner Neoplasie",
       "_description" : {
         "extension" : [{
           "extension" : [{
@@ -830,7 +830,7 @@
           },
           {
             "url" : "content",
-            "valueString" : "Pathology Active Problems List List Example"
+            "valueString" : "Active problems list for the service request, with malignant neoplastic disease"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -863,7 +863,7 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "description" : "Example for Attached Image",
+      "description" : "Fotodokumentation (HE-Schnitt) zur Prostatastanze, als Bild an den Befundbericht angehängt",
       "_description" : {
         "extension" : [{
           "extension" : [{
@@ -872,7 +872,7 @@
           },
           {
             "url" : "content",
-            "valueString" : "Example for Attached Image"
+            "valueString" : "Photo documentation (H&E slide) of the prostate core, attached to the pathology report"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -947,7 +947,7 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "description" : "Pathology History of Present Illness List Example",
+      "description" : "Anamnese zum Untersuchungsauftrag mit maligner Neoplasie in der Vorgeschichte",
       "_description" : {
         "extension" : [{
           "extension" : [{
@@ -956,7 +956,7 @@
           },
           {
             "url" : "content",
-            "valueString" : "Pathology History of Present Illness List Example"
+            "valueString" : "History of present illness for the service request, with history of malignant neoplasm"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -1031,7 +1031,7 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "description" : "Pathology Problem List Item Example",
+      "description" : "Problemlisteneintrag: maligne Neoplasie (aktuelles Problem)",
       "_description" : {
         "extension" : [{
           "extension" : [{
@@ -1040,7 +1040,7 @@
           },
           {
             "url" : "content",
-            "valueString" : "Pathology Problem List Item Example"
+            "valueString" : "Problem list item: malignant neoplastic disease (active problem)"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -1073,7 +1073,7 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "description" : "Pathology Problem List Item Example",
+      "description" : "Problemlisteneintrag: maligne Neoplasie in der Vorgeschichte",
       "_description" : {
         "extension" : [{
           "extension" : [{
@@ -1082,7 +1082,7 @@
           },
           {
             "url" : "content",
-            "valueString" : "Pathology Problem List Item Example"
+            "valueString" : "Problem list item: history of malignant neoplasm"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -2433,6 +2433,20 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "description" : "Makroskopie: Entnahmeort der Stanze A (rechte laterale mittlere periphere Zone der Prostata)",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Macroscopy: biopsy site of core A (right lateral middle peripheral zone of prostate)"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -2457,6 +2471,20 @@
           {
             "url" : "content",
             "valueString" : "mii-exa-patho-diagnostic-conclusion-1"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Diagnostische Schlussfolgerung: Morphologie nach ICD-O-3 (8140/3 Adenokarzinom o.n.A.)",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Diagnostic conclusion: ICD-O-3 morphology (8140/3 adenocarcinoma NOS)"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -2489,6 +2517,20 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "description" : "Diagnostische Schlussfolgerung: Gleason-Score 6 (3+3)",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Diagnostic conclusion: Gleason score 6 (3+3)"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -2513,6 +2555,20 @@
           {
             "url" : "content",
             "valueString" : "mii-exa-patho-diagnostic-conclusion-3"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Diagnostische Schlussfolgerung: ISUP-Gradgruppe 1",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Diagnostic conclusion: ISUP grade group 1"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -2545,6 +2601,20 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "description" : "Grouper der diagnostischen Schlussfolgerung: azinäres Adenokarzinom, Gleason 3+3=6, ISUP-Gradgruppe 1",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Diagnostic conclusion grouper: acinar adenocarcinoma, Gleason 3+3=6, ISUP grade group 1"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-diagnostic-conclusion-grouper"
     },
     {
@@ -2560,6 +2630,20 @@
         "reference" : "Encounter/mii-exa-patho-encounter-12345"
       },
       "name" : "mii-exa-patho-encounter-12345",
+      "description" : "Stationärer Fall, in dem der Prostata-Befundbericht erstellt wurde",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Inpatient encounter in which the prostate pathology report was created"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2575,6 +2659,20 @@
         "reference" : "Encounter/mii-exa-patho-encounter-34555"
       },
       "name" : "mii-exa-patho-encounter-34555",
+      "description" : "Ambulanter Fall der Beispiel-Composition",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Outpatient encounter of the example composition"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2590,6 +2688,20 @@
         "reference" : "Encounter/mii-exa-patho-encounter-87687"
       },
       "name" : "mii-exa-patho-encounter-87687",
+      "description" : "Stationärer Fall, aus dem der Untersuchungsauftrag gestellt wurde",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Inpatient encounter from which the service request was placed"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2614,6 +2726,20 @@
           {
             "url" : "content",
             "valueString" : "mii-exa-patho-gleason-pattern-a"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Mikroskopie: primäres Gleason-Muster 3 in Stanze A",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Microscopy: primary Gleason pattern 3 in core A"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -2646,6 +2772,20 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "description" : "Mikroskopie: histologischer Typ azinäres Adenokarzinom in Stanze A",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Microscopy: histologic type acinar adenocarcinoma in core A"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -2670,6 +2810,20 @@
           {
             "url" : "content",
             "valueString" : "mii-exa-patho-macro-grouper-a"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Makroskopie-Grouper der Prostatastanze A mit Entnahmeort und Zylinderlänge",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Macroscopy grouper of prostate core A with biopsy site and core length"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -2702,6 +2856,20 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "description" : "Mikroskopie-Grouper der Prostatastanze A mit histologischem Typ, Gleason-Muster und p63",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Microscopy grouper of prostate core A with histologic type, Gleason pattern and p63"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-microscopic-grouper"
     },
     {
@@ -2717,6 +2885,20 @@
         "reference" : "Organization/mii-exa-patho-organization-12345"
       },
       "name" : "mii-exa-patho-organization-12345",
+      "description" : "Institut für Pathologie als befundende Einrichtung",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Institute of Pathology as the reporting organization"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2732,6 +2914,20 @@
         "reference" : "Organization/mii-exa-patho-organization-123456"
       },
       "name" : "mii-exa-patho-organization-123456",
+      "description" : "Klinikum Musterstadt, verwahrende Einrichtung (custodian) der Composition",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Klinikum Musterstadt, custodian of the composition"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2756,6 +2952,20 @@
           {
             "url" : "content",
             "valueString" : "mii-exa-patho-p63-a"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Mikroskopie: p63-Immunhistochemie an Stanze A, Tumorzellen negativ",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Microscopy: p63 immunohistochemistry on core A, tumor cells negative"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -2788,6 +2998,20 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "description" : "p63-Immunfärbung (Substanz) für den Immunschnitt",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "p63 immunostain (substance) for the immunostained slide"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2803,6 +3027,20 @@
         "reference" : "Patient/mii-exa-patho-patient-12345"
       },
       "name" : "mii-exa-patho-patient-12345",
+      "description" : "Fiktiver Patient (Max Mustermann, geb. 1959), Subjekt der Prostata-Beispiele",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Fictitious patient (Max Mustermann, born 1959), subject of the prostate examples"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2818,6 +3056,20 @@
         "reference" : "Patient/mii-exa-patho-patient-34545"
       },
       "name" : "mii-exa-patho-patient-34545",
+      "description" : "Fiktive Patientin (Erika Musterfrau, geb. 1962), Subjekt des Mamma-Beispiels und der Beispiel-Composition",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Fictitious patient (Erika Musterfrau, born 1962), subject of the breast example and the example composition"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2833,6 +3085,20 @@
         "reference" : "Practitioner/mii-exa-patho-practitioner-1234"
       },
       "name" : "mii-exa-patho-practitioner-1234",
+      "description" : "MTL im Labor, fertigt den p63-Immunschnitt an",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Laboratory technologist, prepares the p63 immunostained slide"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2848,6 +3114,20 @@
         "reference" : "Practitioner/mii-exa-patho-practitioner-21234"
       },
       "name" : "mii-exa-patho-practitioner-21234",
+      "description" : "Pathologe beim Zuschnitt, erstellt den Gewebeblock",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Pathologist performing grossing, creates the tissue block"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2863,6 +3143,20 @@
         "reference" : "Practitioner/mii-exa-patho-practitioner-2346545"
       },
       "name" : "mii-exa-patho-practitioner-2346545",
+      "description" : "Befundende Pathologin: Performer des Befundberichts, Autorin der Composition",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Reporting pathologist: performer of the pathology report, author of the composition"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2878,6 +3172,20 @@
         "reference" : "Practitioner/mii-exa-patho-practitioner-34456"
       },
       "name" : "mii-exa-patho-practitioner-34456",
+      "description" : "Einsendender Urologe, Auftraggeber (requester) des Untersuchungsauftrags",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Submitting urologist, requester of the pathology service request"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2893,6 +3201,20 @@
         "reference" : "Practitioner/mii-exa-patho-practitioner-765879"
       },
       "name" : "mii-exa-patho-practitioner-765879",
+      "description" : "Pathologe als rechtlich verantwortlicher Attester der Composition",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Pathologist as legally responsible attester of the composition"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleBoolean" : true
     },
     {
@@ -2917,6 +3239,20 @@
           {
             "url" : "content",
             "valueString" : "mii-exa-patho-prostate-biopsy-block"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Paraffinblock A1 aus der Prostatastanze A (Kind des Parts)",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Paraffin block A1 from prostate core A (child of the part)"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -2949,6 +3285,20 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "description" : "HE-gefärbter Schnitt aus Block A1",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "H&E-stained slide from block A1"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen"
     },
     {
@@ -2973,6 +3323,20 @@
           {
             "url" : "content",
             "valueString" : "mii-exa-patho-prostate-biopsy-schnitt-p63"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "p63-immunhistochemisch gefärbter Schnitt aus Block A1",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "p63 immunostained slide from block A1"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -3005,6 +3369,20 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "description" : "Einsendeprobe (Part) A: Prostatastanze aus der rechten lateralen peripheren Zone, in Formalin",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Submitted specimen (part) A: prostate tru-cut core from the right lateral peripheral zone, in formalin"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen"
     },
     {
@@ -3029,6 +3407,20 @@
           {
             "url" : "content",
             "valueString" : "mii-exa-patho-report"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Pathologie-Befundbericht einer Prostatastanzbiopsie: azinäres Adenokarzinom, ISUP-Gradgruppe 1",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Pathology report of a prostate core biopsy: acinar adenocarcinoma, ISUP grade group 1"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -3061,6 +3453,20 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "description" : "Untersuchungsauftrag an die Pathologie für eine Prostatastanzbiopsie, mit Anamnese und Problemliste",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Pathology service request for a prostate core biopsy, with history and problem list"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request"
     },
     {
@@ -3089,6 +3495,20 @@
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "description" : "Makroskopie: Länge des Stanzzylinders A (1,2 cm)",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Macroscopy: length of tissue core A (1.2 cm)"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -3113,6 +3533,20 @@
           {
             "url" : "content",
             "valueString" : "Pathology Report"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "description" : "Dokument (Composition) zum Prostata-Befundbericht mit Befundtext als Section",
+      "_description" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Document (composition) for the prostate pathology report with the report text as section"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]

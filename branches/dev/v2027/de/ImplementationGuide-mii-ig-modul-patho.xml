@@ -434,7 +434,7 @@
         <reference value="List/mii-exa-patho-active-problems-list"/>
       </reference>
       <name value="MII EXA Patho Active Problems List"/>
-      <description value="Pathology Active Problems List List Example"/>
+      <description value="Liste aktiver Probleme zum Untersuchungsauftrag mit maligner Neoplasie"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-active-problems-list"/>
     </resource>
     <resource>
@@ -445,7 +445,7 @@
         <reference value="Media/mii-exa-patho-attached-image"/>
       </reference>
       <name value="MII EXA Patho Attached Image"/>
-      <description value="Example for Attached Image"/>
+      <description value="Fotodokumentation (HE-Schnitt) zur Prostatastanze, als Bild an den Befundbericht angehängt"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-attached-image"/>
     </resource>
     <resource>
@@ -467,7 +467,7 @@
         <reference value="List/mii-exa-patho-history-of-present-illness"/>
       </reference>
       <name value="MII EXA Patho History Of Present Illness"/>
-      <description value="Pathology History of Present Illness List Example"/>
+      <description value="Anamnese zum Untersuchungsauftrag mit maligner Neoplasie in der Vorgeschichte"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-history-of-present-illness"/>
     </resource>
     <resource>
@@ -489,7 +489,7 @@
         <reference value="Condition/mii-exa-patho-problem-list-item-1"/>
       </reference>
       <name value="MII EXA Patho Problem List Item 1"/>
-      <description value="Pathology Problem List Item Example"/>
+      <description value="Problemlisteneintrag: maligne Neoplasie (aktuelles Problem)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item"/>
     </resource>
     <resource>
@@ -500,7 +500,7 @@
         <reference value="Condition/mii-exa-patho-problem-list-item-2"/>
       </reference>
       <name value="MII EXA Patho Problem List Item 2"/>
-      <description value="Pathology Problem List Item Example"/>
+      <description value="Problemlisteneintrag: maligne Neoplasie in der Vorgeschichte"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item"/>
     </resource>
     <resource>
@@ -863,6 +863,7 @@
         <reference value="Observation/mii-exa-patho-biopsy-site-a"/>
       </reference>
       <name value="mii-exa-patho-biopsy-site-a"/>
+      <description value="Makroskopie: Entnahmeort der Stanze A (rechte laterale mittlere periphere Zone der Prostata)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"/>
     </resource>
     <resource>
@@ -873,6 +874,7 @@
         <reference value="Observation/mii-exa-patho-diagnostic-conclusion-1"/>
       </reference>
       <name value="mii-exa-patho-diagnostic-conclusion-1"/>
+      <description value="Diagnostische Schlussfolgerung: Morphologie nach ICD-O-3 (8140/3 Adenokarzinom o.n.A.)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"/>
     </resource>
     <resource>
@@ -883,6 +885,7 @@
         <reference value="Observation/mii-exa-patho-diagnostic-conclusion-2"/>
       </reference>
       <name value="mii-exa-patho-diagnostic-conclusion-2"/>
+      <description value="Diagnostische Schlussfolgerung: Gleason-Score 6 (3+3)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"/>
     </resource>
     <resource>
@@ -893,6 +896,7 @@
         <reference value="Observation/mii-exa-patho-diagnostic-conclusion-3"/>
       </reference>
       <name value="mii-exa-patho-diagnostic-conclusion-3"/>
+      <description value="Diagnostische Schlussfolgerung: ISUP-Gradgruppe 1"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"/>
     </resource>
     <resource>
@@ -903,6 +907,7 @@
         <reference value="Observation/mii-exa-patho-diagnostic-conclusion-grouper"/>
       </reference>
       <name value="mii-exa-patho-diagnostic-conclusion-grouper"/>
+      <description value="Grouper der diagnostischen Schlussfolgerung: azinäres Adenokarzinom, Gleason 3+3=6, ISUP-Gradgruppe 1"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-diagnostic-conclusion-grouper"/>
     </resource>
     <resource>
@@ -913,6 +918,7 @@
         <reference value="Encounter/mii-exa-patho-encounter-12345"/>
       </reference>
       <name value="mii-exa-patho-encounter-12345"/>
+      <description value="Stationärer Fall, in dem der Prostata-Befundbericht erstellt wurde"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -923,6 +929,7 @@
         <reference value="Encounter/mii-exa-patho-encounter-34555"/>
       </reference>
       <name value="mii-exa-patho-encounter-34555"/>
+      <description value="Ambulanter Fall der Beispiel-Composition"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -933,6 +940,7 @@
         <reference value="Encounter/mii-exa-patho-encounter-87687"/>
       </reference>
       <name value="mii-exa-patho-encounter-87687"/>
+      <description value="Stationärer Fall, aus dem der Untersuchungsauftrag gestellt wurde"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -943,6 +951,7 @@
         <reference value="Observation/mii-exa-patho-gleason-pattern-a"/>
       </reference>
       <name value="mii-exa-patho-gleason-pattern-a"/>
+      <description value="Mikroskopie: primäres Gleason-Muster 3 in Stanze A"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"/>
     </resource>
     <resource>
@@ -953,6 +962,7 @@
         <reference value="Observation/mii-exa-patho-histologic-type-a"/>
       </reference>
       <name value="mii-exa-patho-histologic-type-a"/>
+      <description value="Mikroskopie: histologischer Typ azinäres Adenokarzinom in Stanze A"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"/>
     </resource>
     <resource>
@@ -963,6 +973,7 @@
         <reference value="Observation/mii-exa-patho-macro-grouper-a"/>
       </reference>
       <name value="mii-exa-patho-macro-grouper-a"/>
+      <description value="Makroskopie-Grouper der Prostatastanze A mit Entnahmeort und Zylinderlänge"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-macroscopic-grouper"/>
     </resource>
     <resource>
@@ -973,6 +984,7 @@
         <reference value="Observation/mii-exa-patho-micro-grouper-a"/>
       </reference>
       <name value="mii-exa-patho-micro-grouper-a"/>
+      <description value="Mikroskopie-Grouper der Prostatastanze A mit histologischem Typ, Gleason-Muster und p63"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-microscopic-grouper"/>
     </resource>
     <resource>
@@ -983,6 +995,7 @@
         <reference value="Organization/mii-exa-patho-organization-12345"/>
       </reference>
       <name value="mii-exa-patho-organization-12345"/>
+      <description value="Institut für Pathologie als befundende Einrichtung"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -993,6 +1006,7 @@
         <reference value="Organization/mii-exa-patho-organization-123456"/>
       </reference>
       <name value="mii-exa-patho-organization-123456"/>
+      <description value="Klinikum Musterstadt, verwahrende Einrichtung (custodian) der Composition"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1003,6 +1017,7 @@
         <reference value="Observation/mii-exa-patho-p63-a"/>
       </reference>
       <name value="mii-exa-patho-p63-a"/>
+      <description value="Mikroskopie: p63-Immunhistochemie an Stanze A, Tumorzellen negativ"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"/>
     </resource>
     <resource>
@@ -1013,6 +1028,7 @@
         <reference value="Substance/mii-exa-patho-p63-immunostain"/>
       </reference>
       <name value="mii-exa-patho-p63-immunostain"/>
+      <description value="p63-Immunfärbung (Substanz) für den Immunschnitt"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1023,6 +1039,7 @@
         <reference value="Patient/mii-exa-patho-patient-12345"/>
       </reference>
       <name value="mii-exa-patho-patient-12345"/>
+      <description value="Fiktiver Patient (Max Mustermann, geb. 1959), Subjekt der Prostata-Beispiele"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1033,6 +1050,7 @@
         <reference value="Patient/mii-exa-patho-patient-34545"/>
       </reference>
       <name value="mii-exa-patho-patient-34545"/>
+      <description value="Fiktive Patientin (Erika Musterfrau, geb. 1962), Subjekt des Mamma-Beispiels und der Beispiel-Composition"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1043,6 +1061,7 @@
         <reference value="Practitioner/mii-exa-patho-practitioner-1234"/>
       </reference>
       <name value="mii-exa-patho-practitioner-1234"/>
+      <description value="MTL im Labor, fertigt den p63-Immunschnitt an"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1053,6 +1072,7 @@
         <reference value="Practitioner/mii-exa-patho-practitioner-21234"/>
       </reference>
       <name value="mii-exa-patho-practitioner-21234"/>
+      <description value="Pathologe beim Zuschnitt, erstellt den Gewebeblock"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1063,6 +1083,7 @@
         <reference value="Practitioner/mii-exa-patho-practitioner-2346545"/>
       </reference>
       <name value="mii-exa-patho-practitioner-2346545"/>
+      <description value="Befundende Pathologin: Performer des Befundberichts, Autorin der Composition"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1073,6 +1094,7 @@
         <reference value="Practitioner/mii-exa-patho-practitioner-34456"/>
       </reference>
       <name value="mii-exa-patho-practitioner-34456"/>
+      <description value="Einsendender Urologe, Auftraggeber (requester) des Untersuchungsauftrags"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1083,6 +1105,7 @@
         <reference value="Practitioner/mii-exa-patho-practitioner-765879"/>
       </reference>
       <name value="mii-exa-patho-practitioner-765879"/>
+      <description value="Pathologe als rechtlich verantwortlicher Attester der Composition"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1093,6 +1116,7 @@
         <reference value="Specimen/mii-exa-patho-prostate-biopsy-block"/>
       </reference>
       <name value="mii-exa-patho-prostate-biopsy-block"/>
+      <description value="Paraffinblock A1 aus der Prostatastanze A (Kind des Parts)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen"/>
     </resource>
     <resource>
@@ -1103,6 +1127,7 @@
         <reference value="Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE"/>
       </reference>
       <name value="mii-exa-patho-prostate-biopsy-schnitt-HE"/>
+      <description value="HE-gefärbter Schnitt aus Block A1"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen"/>
     </resource>
     <resource>
@@ -1113,6 +1138,7 @@
         <reference value="Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63"/>
       </reference>
       <name value="mii-exa-patho-prostate-biopsy-schnitt-p63"/>
+      <description value="p63-immunhistochemisch gefärbter Schnitt aus Block A1"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen"/>
     </resource>
     <resource>
@@ -1123,6 +1149,7 @@
         <reference value="Specimen/mii-exa-patho-prostate-tru-cut-biopsy-sample"/>
       </reference>
       <name value="mii-exa-patho-prostate-tru-cut-biopsy-sample"/>
+      <description value="Einsendeprobe (Part) A: Prostatastanze aus der rechten lateralen peripheren Zone, in Formalin"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen"/>
     </resource>
     <resource>
@@ -1133,6 +1160,7 @@
         <reference value="DiagnosticReport/mii-exa-patho-report"/>
       </reference>
       <name value="mii-exa-patho-report"/>
+      <description value="Pathologie-Befundbericht einer Prostatastanzbiopsie: azinäres Adenokarzinom, ISUP-Gradgruppe 1"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report"/>
     </resource>
     <resource>
@@ -1143,6 +1171,7 @@
         <reference value="ServiceRequest/mii-exa-patho-request"/>
       </reference>
       <name value="mii-exa-patho-request"/>
+      <description value="Untersuchungsauftrag an die Pathologie für eine Prostatastanzbiopsie, mit Anamnese und Problemliste"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request"/>
     </resource>
     <resource>
@@ -1153,6 +1182,7 @@
         <reference value="Observation/mii-exa-patho-tissue-length-a"/>
       </reference>
       <name value="mii-exa-patho-tissue-length-a"/>
+      <description value="Makroskopie: Länge des Stanzzylinders A (1,2 cm)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"/>
     </resource>
     <resource>
@@ -1163,6 +1193,7 @@
         <reference value="Composition/mii-exa-patho-composition"/>
       </reference>
       <name value="Pathologie Befundbericht"/>
+      <description value="Dokument (Composition) zum Prostata-Befundbericht mit Befundtext als Section"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-composition"/>
     </resource>
     <page>

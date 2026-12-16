@@ -552,7 +552,7 @@
         "reference" : "List/mii-exa-patho-active-problems-list"
       },
       "name" : "MII EXA Patho Active Problems List",
-      "description" : "Pathology Active Problems List List Example",
+      "description" : "Liste aktiver Probleme zum Untersuchungsauftrag mit maligner Neoplasie",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-active-problems-list"
     },
     {
@@ -564,7 +564,7 @@
         "reference" : "Media/mii-exa-patho-attached-image"
       },
       "name" : "MII EXA Patho Attached Image",
-      "description" : "Example for Attached Image",
+      "description" : "Fotodokumentation (HE-Schnitt) zur Prostatastanze, als Bild an den Befundbericht angehängt",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-attached-image"
     },
     {
@@ -588,7 +588,7 @@
         "reference" : "List/mii-exa-patho-history-of-present-illness"
       },
       "name" : "MII EXA Patho History Of Present Illness",
-      "description" : "Pathology History of Present Illness List Example",
+      "description" : "Anamnese zum Untersuchungsauftrag mit maligner Neoplasie in der Vorgeschichte",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-history-of-present-illness"
     },
     {
@@ -612,7 +612,7 @@
         "reference" : "Condition/mii-exa-patho-problem-list-item-1"
       },
       "name" : "MII EXA Patho Problem List Item 1",
-      "description" : "Pathology Problem List Item Example",
+      "description" : "Problemlisteneintrag: maligne Neoplasie (aktuelles Problem)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item"
     },
     {
@@ -624,7 +624,7 @@
         "reference" : "Condition/mii-exa-patho-problem-list-item-2"
       },
       "name" : "MII EXA Patho Problem List Item 2",
-      "description" : "Pathology Problem List Item Example",
+      "description" : "Problemlisteneintrag: maligne Neoplasie in der Vorgeschichte",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item"
     },
     {
@@ -1020,6 +1020,7 @@
         "reference" : "Observation/mii-exa-patho-biopsy-site-a"
       },
       "name" : "mii-exa-patho-biopsy-site-a",
+      "description" : "Makroskopie: Entnahmeort der Stanze A (rechte laterale mittlere periphere Zone der Prostata)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -1031,6 +1032,7 @@
         "reference" : "Observation/mii-exa-patho-diagnostic-conclusion-1"
       },
       "name" : "mii-exa-patho-diagnostic-conclusion-1",
+      "description" : "Diagnostische Schlussfolgerung: Morphologie nach ICD-O-3 (8140/3 Adenokarzinom o.n.A.)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -1042,6 +1044,7 @@
         "reference" : "Observation/mii-exa-patho-diagnostic-conclusion-2"
       },
       "name" : "mii-exa-patho-diagnostic-conclusion-2",
+      "description" : "Diagnostische Schlussfolgerung: Gleason-Score 6 (3+3)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -1053,6 +1056,7 @@
         "reference" : "Observation/mii-exa-patho-diagnostic-conclusion-3"
       },
       "name" : "mii-exa-patho-diagnostic-conclusion-3",
+      "description" : "Diagnostische Schlussfolgerung: ISUP-Gradgruppe 1",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -1064,6 +1068,7 @@
         "reference" : "Observation/mii-exa-patho-diagnostic-conclusion-grouper"
       },
       "name" : "mii-exa-patho-diagnostic-conclusion-grouper",
+      "description" : "Grouper der diagnostischen Schlussfolgerung: azinäres Adenokarzinom, Gleason 3+3=6, ISUP-Gradgruppe 1",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-diagnostic-conclusion-grouper"
     },
     {
@@ -1075,6 +1080,7 @@
         "reference" : "Encounter/mii-exa-patho-encounter-12345"
       },
       "name" : "mii-exa-patho-encounter-12345",
+      "description" : "Stationärer Fall, in dem der Prostata-Befundbericht erstellt wurde",
       "exampleBoolean" : true
     },
     {
@@ -1086,6 +1092,7 @@
         "reference" : "Encounter/mii-exa-patho-encounter-34555"
       },
       "name" : "mii-exa-patho-encounter-34555",
+      "description" : "Ambulanter Fall der Beispiel-Composition",
       "exampleBoolean" : true
     },
     {
@@ -1097,6 +1104,7 @@
         "reference" : "Encounter/mii-exa-patho-encounter-87687"
       },
       "name" : "mii-exa-patho-encounter-87687",
+      "description" : "Stationärer Fall, aus dem der Untersuchungsauftrag gestellt wurde",
       "exampleBoolean" : true
     },
     {
@@ -1108,6 +1116,7 @@
         "reference" : "Observation/mii-exa-patho-gleason-pattern-a"
       },
       "name" : "mii-exa-patho-gleason-pattern-a",
+      "description" : "Mikroskopie: primäres Gleason-Muster 3 in Stanze A",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -1119,6 +1128,7 @@
         "reference" : "Observation/mii-exa-patho-histologic-type-a"
       },
       "name" : "mii-exa-patho-histologic-type-a",
+      "description" : "Mikroskopie: histologischer Typ azinäres Adenokarzinom in Stanze A",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -1130,6 +1140,7 @@
         "reference" : "Observation/mii-exa-patho-macro-grouper-a"
       },
       "name" : "mii-exa-patho-macro-grouper-a",
+      "description" : "Makroskopie-Grouper der Prostatastanze A mit Entnahmeort und Zylinderlänge",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-macroscopic-grouper"
     },
     {
@@ -1141,6 +1152,7 @@
         "reference" : "Observation/mii-exa-patho-micro-grouper-a"
       },
       "name" : "mii-exa-patho-micro-grouper-a",
+      "description" : "Mikroskopie-Grouper der Prostatastanze A mit histologischem Typ, Gleason-Muster und p63",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-microscopic-grouper"
     },
     {
@@ -1152,6 +1164,7 @@
         "reference" : "Organization/mii-exa-patho-organization-12345"
       },
       "name" : "mii-exa-patho-organization-12345",
+      "description" : "Institut für Pathologie als befundende Einrichtung",
       "exampleBoolean" : true
     },
     {
@@ -1163,6 +1176,7 @@
         "reference" : "Organization/mii-exa-patho-organization-123456"
       },
       "name" : "mii-exa-patho-organization-123456",
+      "description" : "Klinikum Musterstadt, verwahrende Einrichtung (custodian) der Composition",
       "exampleBoolean" : true
     },
     {
@@ -1174,6 +1188,7 @@
         "reference" : "Observation/mii-exa-patho-p63-a"
       },
       "name" : "mii-exa-patho-p63-a",
+      "description" : "Mikroskopie: p63-Immunhistochemie an Stanze A, Tumorzellen negativ",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -1185,6 +1200,7 @@
         "reference" : "Substance/mii-exa-patho-p63-immunostain"
       },
       "name" : "mii-exa-patho-p63-immunostain",
+      "description" : "p63-Immunfärbung (Substanz) für den Immunschnitt",
       "exampleBoolean" : true
     },
     {
@@ -1196,6 +1212,7 @@
         "reference" : "Patient/mii-exa-patho-patient-12345"
       },
       "name" : "mii-exa-patho-patient-12345",
+      "description" : "Fiktiver Patient (Max Mustermann, geb. 1959), Subjekt der Prostata-Beispiele",
       "exampleBoolean" : true
     },
     {
@@ -1207,6 +1224,7 @@
         "reference" : "Patient/mii-exa-patho-patient-34545"
       },
       "name" : "mii-exa-patho-patient-34545",
+      "description" : "Fiktive Patientin (Erika Musterfrau, geb. 1962), Subjekt des Mamma-Beispiels und der Beispiel-Composition",
       "exampleBoolean" : true
     },
     {
@@ -1218,6 +1236,7 @@
         "reference" : "Practitioner/mii-exa-patho-practitioner-1234"
       },
       "name" : "mii-exa-patho-practitioner-1234",
+      "description" : "MTL im Labor, fertigt den p63-Immunschnitt an",
       "exampleBoolean" : true
     },
     {
@@ -1229,6 +1248,7 @@
         "reference" : "Practitioner/mii-exa-patho-practitioner-21234"
       },
       "name" : "mii-exa-patho-practitioner-21234",
+      "description" : "Pathologe beim Zuschnitt, erstellt den Gewebeblock",
       "exampleBoolean" : true
     },
     {
@@ -1240,6 +1260,7 @@
         "reference" : "Practitioner/mii-exa-patho-practitioner-2346545"
       },
       "name" : "mii-exa-patho-practitioner-2346545",
+      "description" : "Befundende Pathologin: Performer des Befundberichts, Autorin der Composition",
       "exampleBoolean" : true
     },
     {
@@ -1251,6 +1272,7 @@
         "reference" : "Practitioner/mii-exa-patho-practitioner-34456"
       },
       "name" : "mii-exa-patho-practitioner-34456",
+      "description" : "Einsendender Urologe, Auftraggeber (requester) des Untersuchungsauftrags",
       "exampleBoolean" : true
     },
     {
@@ -1262,6 +1284,7 @@
         "reference" : "Practitioner/mii-exa-patho-practitioner-765879"
       },
       "name" : "mii-exa-patho-practitioner-765879",
+      "description" : "Pathologe als rechtlich verantwortlicher Attester der Composition",
       "exampleBoolean" : true
     },
     {
@@ -1273,6 +1296,7 @@
         "reference" : "Specimen/mii-exa-patho-prostate-biopsy-block"
       },
       "name" : "mii-exa-patho-prostate-biopsy-block",
+      "description" : "Paraffinblock A1 aus der Prostatastanze A (Kind des Parts)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen"
     },
     {
@@ -1284,6 +1308,7 @@
         "reference" : "Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE"
       },
       "name" : "mii-exa-patho-prostate-biopsy-schnitt-HE",
+      "description" : "HE-gefärbter Schnitt aus Block A1",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen"
     },
     {
@@ -1295,6 +1320,7 @@
         "reference" : "Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63"
       },
       "name" : "mii-exa-patho-prostate-biopsy-schnitt-p63",
+      "description" : "p63-immunhistochemisch gefärbter Schnitt aus Block A1",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen"
     },
     {
@@ -1306,6 +1332,7 @@
         "reference" : "Specimen/mii-exa-patho-prostate-tru-cut-biopsy-sample"
       },
       "name" : "mii-exa-patho-prostate-tru-cut-biopsy-sample",
+      "description" : "Einsendeprobe (Part) A: Prostatastanze aus der rechten lateralen peripheren Zone, in Formalin",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen"
     },
     {
@@ -1317,6 +1344,7 @@
         "reference" : "DiagnosticReport/mii-exa-patho-report"
       },
       "name" : "mii-exa-patho-report",
+      "description" : "Pathologie-Befundbericht einer Prostatastanzbiopsie: azinäres Adenokarzinom, ISUP-Gradgruppe 1",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report"
     },
     {
@@ -1328,6 +1356,7 @@
         "reference" : "ServiceRequest/mii-exa-patho-request"
       },
       "name" : "mii-exa-patho-request",
+      "description" : "Untersuchungsauftrag an die Pathologie für eine Prostatastanzbiopsie, mit Anamnese und Problemliste",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request"
     },
     {
@@ -1339,6 +1368,7 @@
         "reference" : "Observation/mii-exa-patho-tissue-length-a"
       },
       "name" : "mii-exa-patho-tissue-length-a",
+      "description" : "Makroskopie: Länge des Stanzzylinders A (1,2 cm)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
     },
     {
@@ -1350,6 +1380,7 @@
         "reference" : "Composition/mii-exa-patho-composition"
       },
       "name" : "Pathologie Befundbericht",
+      "description" : "Dokument (Composition) zum Prostata-Befundbericht mit Befundtext als Section",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-composition"
     }],
     "page" : {

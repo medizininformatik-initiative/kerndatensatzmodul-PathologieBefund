@@ -555,7 +555,7 @@ MII IG Modul Patho - Local Development build (v2027.0.0) built by the FHIR (HL7&
           Package de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Erstellt 
-            <span title="2026-12-16 09:20:00 +0000">
+            <span title="2026-12-16 15:06:00 +0000">
     2026-12-16
   </span>
 
@@ -34816,6 +34816,19 @@ Für eine vollständige, exemplarische Umsetzung dieses Anwendungsfalls als FHIR
           <a href="de/terminologien.html">web</a>
         </td>
         <td>
+          <a href="https://ihtsdo.github.io/sct-implementation-demonstrator/#/cancer-reporting">ihtsdo.github.io</a>
+        </td>
+        <td>
+Für synoptische Befundberichte in der Onkologie sollten die Vorschläge des           <a href="https://docs.snomed.org/implementation-guides/cancer-synoptic-reporting-implementation-guide">SNOMED CT Implementation Guide for Cancer Synoptic Reporting</a>
+ berücksichtigt und die           <a href="https://ihtsdo.github.io/sct-implementation-demonstrator/#/cancer-reporting">SNOMED CT Implementation Demos</a>
+ genutzt werden.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/terminologien.html">web</a>
+        </td>
+        <td>
           <a href="http://unitsofmeasure.org/ucum.html">unitsofmeasure.org</a>
         </td>
         <td>
@@ -34947,6 +34960,116 @@ Für           <strong>in-situ-Hybridisierungen (ISH), PCR-, Methylierungs- und 
  zulässig; er sollte in einem Namensraum der eigenen Einrichtung liegen und über           <code class="language-plaintext highlighter-rouge">Specimen.processing.additive</code>
  referenziert werden. Für die strukturierte Angabe des Antikörpertyps steht zusätzlich           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1236876007">1236876007 Type of antibody used in immunohistochemistry technique</a>
  zur Verfügung.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+          <strong>Immunhistochemische Färbeergebnisse</strong>
+ folgen dem IHC-Profil des Moduls           <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/">Molekulares Tumorboard</a>
+.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ enthält immer           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1234806008">1234806008 Observation using immunohistochemistry</a>
+. Gibt es einen konkreten LOINC- oder SNOMED-CT-Code für die Untersuchung, wird dieser zusätzlich angegeben (spezifische IHC, z. B.           <a href="https://loinc.org/40557-1/">40557-1 Progesterone receptor Ag [Presence] in Tissue by Immune stain</a>
+). Insbesondere wenn es keinen konkreten LOINC- oder SNOMED-CT-Code gibt, wird das untersuchte Protein (bzw. das zugrundeliegende Gen) HGNC-kodiert in           <code class="language-plaintext highlighter-rouge">Observation.component:gene-studied</code>
+ angegeben.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1234806008">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+          <strong>Immunhistochemische Färbeergebnisse</strong>
+ folgen dem IHC-Profil des Moduls           <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/">Molekulares Tumorboard</a>
+.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ enthält immer           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1234806008">1234806008 Observation using immunohistochemistry</a>
+. Gibt es einen konkreten LOINC- oder SNOMED-CT-Code für die Untersuchung, wird dieser zusätzlich angegeben (spezifische IHC, z. B.           <a href="https://loinc.org/40557-1/">40557-1 Progesterone receptor Ag [Presence] in Tissue by Immune stain</a>
+). Insbesondere wenn es keinen konkreten LOINC- oder SNOMED-CT-Code gibt, wird das untersuchte Protein (bzw. das zugrundeliegende Gen) HGNC-kodiert in           <code class="language-plaintext highlighter-rouge">Observation.component:gene-studied</code>
+ angegeben.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=51864006">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+          <strong>Ergebnisse von In-situ-Hybridisierungen</strong>
+ folgen dem ISH-Profil desselben Moduls.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ enthält immer           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=51864006">51864006 Nucleic acid hybridization</a>
+, ggf. ergänzt um einen spezifischen Code (z. B.           <a href="https://loinc.org/49683-6/">49683-6 ERBB2 gene copy number/Chromosome 17 copy number in Tissue by FISH</a>
+). Die Methode ist in           <code class="language-plaintext highlighter-rouge">Observation.method</code>
+ Pflicht: FISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1303773004">1303773004</a>
+, CISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787997001">787997001</a>
+ oder SISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787998006">787998006</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1303773004">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+          <strong>Ergebnisse von In-situ-Hybridisierungen</strong>
+ folgen dem ISH-Profil desselben Moduls.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ enthält immer           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=51864006">51864006 Nucleic acid hybridization</a>
+, ggf. ergänzt um einen spezifischen Code (z. B.           <a href="https://loinc.org/49683-6/">49683-6 ERBB2 gene copy number/Chromosome 17 copy number in Tissue by FISH</a>
+). Die Methode ist in           <code class="language-plaintext highlighter-rouge">Observation.method</code>
+ Pflicht: FISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1303773004">1303773004</a>
+, CISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787997001">787997001</a>
+ oder SISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787998006">787998006</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787997001">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+          <strong>Ergebnisse von In-situ-Hybridisierungen</strong>
+ folgen dem ISH-Profil desselben Moduls.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ enthält immer           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=51864006">51864006 Nucleic acid hybridization</a>
+, ggf. ergänzt um einen spezifischen Code (z. B.           <a href="https://loinc.org/49683-6/">49683-6 ERBB2 gene copy number/Chromosome 17 copy number in Tissue by FISH</a>
+). Die Methode ist in           <code class="language-plaintext highlighter-rouge">Observation.method</code>
+ Pflicht: FISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1303773004">1303773004</a>
+, CISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787997001">787997001</a>
+ oder SISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787998006">787998006</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787998006">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+          <strong>Ergebnisse von In-situ-Hybridisierungen</strong>
+ folgen dem ISH-Profil desselben Moduls.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ enthält immer           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=51864006">51864006 Nucleic acid hybridization</a>
+, ggf. ergänzt um einen spezifischen Code (z. B.           <a href="https://loinc.org/49683-6/">49683-6 ERBB2 gene copy number/Chromosome 17 copy number in Tissue by FISH</a>
+). Die Methode ist in           <code class="language-plaintext highlighter-rouge">Observation.method</code>
+ Pflicht: FISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1303773004">1303773004</a>
+, CISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787997001">787997001</a>
+ oder SISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787998006">787998006</a>
+.
         </td>
       </tr>
       <tr>
@@ -35096,7 +35219,7 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
           Package de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Generated 
-            <span title="2026-12-16 09:20:00 +0000">
+            <span title="2026-12-16 15:06:00 +0000">
     2026-12-16
   </span>
 
@@ -35880,6 +36003,19 @@ For a complete, exemplary implementation of this use case as a FHIR implementati
           <a href="en/terminologien.html">web</a>
         </td>
         <td>
+          <a href="https://ihtsdo.github.io/sct-implementation-demonstrator/#/cancer-reporting">ihtsdo.github.io</a>
+        </td>
+        <td>
+For synoptic reports in oncology, the recommendations of the           <a href="https://docs.snomed.org/implementation-guides/cancer-synoptic-reporting-implementation-guide">SNOMED CT Implementation Guide for Cancer Synoptic Reporting</a>
+ should be taken into account and the           <a href="https://ihtsdo.github.io/sct-implementation-demonstrator/#/cancer-reporting">SNOMED CT Implementation Demos</a>
+ should be used.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/terminologien.html">web</a>
+        </td>
+        <td>
           <a href="http://unitsofmeasure.org/ucum.html">unitsofmeasure.org</a>
         </td>
         <td>
@@ -36011,6 +36147,116 @@ For           <strong>in-situ hybridizations (ISH), PCR, methylation and NGS ana
  is permissible; it should live in a namespace of the institution and be referenced via           <code class="language-plaintext highlighter-rouge">Specimen.processing.additive</code>
 . For a structured statement of the antibody type,           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1236876007">1236876007 Type of antibody used in immunohistochemistry technique</a>
  is additionally available.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+          <strong>Immunohistochemical staining results</strong>
+ follow the IHC profile of the module           <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/">Molecular Tumor Board</a>
+.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ always contains           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1234806008">1234806008 Observation using immunohistochemistry</a>
+. If a specific LOINC or SNOMED CT code exists for the examination, it is given in addition (specific IHC, e.g.           <a href="https://loinc.org/40557-1/">40557-1 Progesterone receptor Ag [Presence] in Tissue by Immune stain</a>
+). In particular if no specific LOINC or SNOMED CT code exists, the examined protein (or the underlying gene) is given HGNC-coded in           <code class="language-plaintext highlighter-rouge">Observation.component:gene-studied</code>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1234806008">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+          <strong>Immunohistochemical staining results</strong>
+ follow the IHC profile of the module           <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/">Molecular Tumor Board</a>
+.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ always contains           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1234806008">1234806008 Observation using immunohistochemistry</a>
+. If a specific LOINC or SNOMED CT code exists for the examination, it is given in addition (specific IHC, e.g.           <a href="https://loinc.org/40557-1/">40557-1 Progesterone receptor Ag [Presence] in Tissue by Immune stain</a>
+). In particular if no specific LOINC or SNOMED CT code exists, the examined protein (or the underlying gene) is given HGNC-coded in           <code class="language-plaintext highlighter-rouge">Observation.component:gene-studied</code>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=51864006">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+          <strong>Results of in situ hybridisations</strong>
+ follow the ISH profile of the same module.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ always contains           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=51864006">51864006 Nucleic acid hybridization</a>
+, supplemented by a specific code where available (e.g.           <a href="https://loinc.org/49683-6/">49683-6 ERBB2 gene copy number/Chromosome 17 copy number in Tissue by FISH</a>
+). The method is mandatory in           <code class="language-plaintext highlighter-rouge">Observation.method</code>
+: FISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1303773004">1303773004</a>
+, CISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787997001">787997001</a>
+ or SISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787998006">787998006</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1303773004">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+          <strong>Results of in situ hybridisations</strong>
+ follow the ISH profile of the same module.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ always contains           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=51864006">51864006 Nucleic acid hybridization</a>
+, supplemented by a specific code where available (e.g.           <a href="https://loinc.org/49683-6/">49683-6 ERBB2 gene copy number/Chromosome 17 copy number in Tissue by FISH</a>
+). The method is mandatory in           <code class="language-plaintext highlighter-rouge">Observation.method</code>
+: FISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1303773004">1303773004</a>
+, CISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787997001">787997001</a>
+ or SISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787998006">787998006</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787997001">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+          <strong>Results of in situ hybridisations</strong>
+ follow the ISH profile of the same module.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ always contains           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=51864006">51864006 Nucleic acid hybridization</a>
+, supplemented by a specific code where available (e.g.           <a href="https://loinc.org/49683-6/">49683-6 ERBB2 gene copy number/Chromosome 17 copy number in Tissue by FISH</a>
+). The method is mandatory in           <code class="language-plaintext highlighter-rouge">Observation.method</code>
+: FISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1303773004">1303773004</a>
+, CISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787997001">787997001</a>
+ or SISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787998006">787998006</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/terminologien.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787998006">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+          <strong>Results of in situ hybridisations</strong>
+ follow the ISH profile of the same module.           <code class="language-plaintext highlighter-rouge">Observation.code</code>
+ always contains           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=51864006">51864006 Nucleic acid hybridization</a>
+, supplemented by a specific code where available (e.g.           <a href="https://loinc.org/49683-6/">49683-6 ERBB2 gene copy number/Chromosome 17 copy number in Tissue by FISH</a>
+). The method is mandatory in           <code class="language-plaintext highlighter-rouge">Observation.method</code>
+: FISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1303773004">1303773004</a>
+, CISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787997001">787997001</a>
+ or SISH           <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787998006">787998006</a>
+.
         </td>
       </tr>
       <tr>

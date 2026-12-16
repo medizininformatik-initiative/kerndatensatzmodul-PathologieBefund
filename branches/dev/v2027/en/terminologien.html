@@ -331,6 +331,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#stainings" id="markdown-toc-stainings">Stainings</a></li>
+  <li><a href="#staining-results" id="markdown-toc-staining-results">Staining results</a></li>
   <li><a href="#module-valuesets" id="markdown-toc-module-valuesets">Module ValueSets</a></li>
 </ul>
 
@@ -342,32 +343,32 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>The numerous possibilities of describing observations with code-value pairs are limited, for non-numeric observation results, to two (three) basic options:</p>
 
 <ol>
-  <li>The <code class="language-plaintext highlighter-rouge">Observation.code</code> represents the type of the observation and the <code class="language-plaintext highlighter-rouge">Observation.value</code> the non-numeric observation value.</li>
+  <li>
+    <p>The <code class="language-plaintext highlighter-rouge">Observation.code</code> represents the type of the observation and the <code class="language-plaintext highlighter-rouge">Observation.value</code> the non-numeric observation value.</p>
+
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">Observation.code</code>: extent of extraprostatic tumor spread</li>
+      <li><code class="language-plaintext highlighter-rouge">Observation.valueCodeableConcept</code>: focal</li>
+    </ul>
+  </li>
+  <li>
+    <p>The <code class="language-plaintext highlighter-rouge">Observation.code</code> is expressed in a way that does not code the action of the observation but represents a statement about a finding. In this way the <code class="language-plaintext highlighter-rouge">Observation.value</code> is a qualifier that codes the presence or absence of the finding.</p>
+
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">Observation.code</code>: perineural sheath invasion</li>
+      <li><code class="language-plaintext highlighter-rouge">Observation.valueCodeableConcept</code>: yes/no indicator or <code class="language-plaintext highlighter-rouge">Observation.valueBoolean</code></li>
+    </ul>
+  </li>
+  <li>
+    <p>The <code class="language-plaintext highlighter-rouge">Observation.code</code> is represented by a statement about a finding as in 2., the <code class="language-plaintext highlighter-rouge">Observation.value</code> is omitted.</p>
+
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">Observation.code</code>: perineural sheath invasion</li>
+      <li><code class="language-plaintext highlighter-rouge">Observation.valueCodeableConcept</code>:</li>
+      <li><code class="language-plaintext highlighter-rouge">Observation.dataAbsentReason</code>: not-applicable</li>
+    </ul>
+  </li>
 </ol>
-
-<ul>
-  <li><code class="language-plaintext highlighter-rouge">Observation.code</code>: extent of extraprostatic tumor spread</li>
-  <li><code class="language-plaintext highlighter-rouge">Observation.valueCodebleConcept</code>: focal</li>
-</ul>
-
-<ol>
-  <li>The <code class="language-plaintext highlighter-rouge">Observation.code</code> is expressed in a way that does not code the action of the observation but represents a statement about a finding. In this way the <code class="language-plaintext highlighter-rouge">Observation.value</code> is a qualifier that codes the presence or absence of the finding.</li>
-</ol>
-
-<ul>
-  <li><code class="language-plaintext highlighter-rouge">Observation.code</code>: perineural sheath invasion</li>
-  <li><code class="language-plaintext highlighter-rouge">Observation.valueCodebleConcept</code>: yes/no indicator or <code class="language-plaintext highlighter-rouge">Observation.valueBoolean</code></li>
-</ul>
-
-<ol>
-  <li>The <code class="language-plaintext highlighter-rouge">Observation.code</code> is represented by a statement about a finding as in 2., the <code class="language-plaintext highlighter-rouge">Observation.value</code> is omitted.</li>
-</ol>
-
-<ul>
-  <li><code class="language-plaintext highlighter-rouge">Observation.code</code>: perineural sheath invasion</li>
-  <li><code class="language-plaintext highlighter-rouge">Observation.valueCodebleConcept</code>:</li>
-  <li><code class="language-plaintext highlighter-rouge">Observation.dataAbsentReason</code>: not-applicable</li>
-</ul>
 
 <p>For the first option, all <a href="https://www.loinc.org/">LOINC</a> terms of the types "Lab" and "Clinical" are available. If no suitable LOINC code is available, a <a href="http://www.snomed.org/">SNOMED CT</a> code is used that comes from the hierarchy axis <code class="language-plaintext highlighter-rouge">363787002</code> (Observable entity) or <code class="language-plaintext highlighter-rouge">386053000</code> (Evaluation procedure). The Observation.values are preferably SNOMED CT codes or corresponding LOINC answer codes.</p>
 
@@ -377,7 +378,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>If no suitable LOINC terms or SNOMED CT codes can be found, further standardized code systems (e.g. HL7 V2.x or V3, ICD-10, ICD-11, ICD-O-3, ADT/GEKID) are to be preferred over codes from local code systems.</p>
 
-<p>For synoptic reports on tumors, the SNOMED CT Clinical Implementation Guide for Cancer Synoptic Reporting (https://confluence.ihtsdotools.org/display/DOCCANSIG/SNOMED+CT+Clinical+Implementation+Guide+for+Cancer+Synoptic+Reporting) should be taken into account.</p>
+<p>For synoptic reports in oncology, the recommendations of the <a href="https://docs.snomed.org/implementation-guides/cancer-synoptic-reporting-implementation-guide">SNOMED CT Implementation Guide for Cancer Synoptic Reporting</a> should be taken into account and the <a href="https://ihtsdo.github.io/sct-implementation-demonstrator/#/cancer-reporting">SNOMED CT Implementation Demos</a> should be used.</p>
 
 <p>The <strong>units of measurement for measured values</strong> must be given in <a href="http://unitsofmeasure.org/ucum.html">UCUM</a> units so that the results can be converted into one another. <a href="https://ucum.nlm.nih.gov/ucum-lhc/demo.html">Validators</a> can be used to ensure that the units used are permissible.</p>
 
@@ -408,6 +409,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>With postcoordinated codes it should be noted, however, that they are hardly evaluable without a suitable terminology server. For this reason our recommendation would be to first transfer the relationships between staining processes and their respective staining substances to the FHIR information model and to represent them by means of .processing.procedure and .processing.additive.</p>
 
 <p>The processing procedures used in this module are collected in the ValueSet <a href="ValueSet-mii-vs-patho-processing-procedure-snomed-ct.html">MII VS Patho Processing Procedure [SNOMED CT]</a>. A dedicated ValueSet for staining substances is in preparation.</p>
+
+<h3 id="staining-results">Staining results</h3>
+
+<p>For <strong>observations on stained preparations</strong> the following approach is recommended:</p>
+
+<ul>
+  <li><strong>Histological and cytological staining results</strong> are not coded as a separate Observation. Every observation on a stained preparation is a staining result and is represented as an <a href="StructureDefinition-mii-pr-patho-finding.html">MII PR Patho Finding</a>. <code class="language-plaintext highlighter-rouge">Observation.specimen</code> references the stained section whose staining is coded in <code class="language-plaintext highlighter-rouge">Specimen.processing</code> (procedure, additive if applicable), e.g. <a href="Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.html">mii-exa-patho-prostate-biopsy-schnitt-HE</a>.</li>
+  <li><strong>Immunohistochemical staining results</strong> follow the IHC profile of the module <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/">Molecular Tumor Board</a>. <code class="language-plaintext highlighter-rouge">Observation.code</code> always contains <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1234806008">1234806008 Observation using immunohistochemistry</a>. If a specific LOINC or SNOMED CT code exists for the examination, it is given in addition (specific IHC, e.g. <a href="https://loinc.org/40557-1/">40557-1 Progesterone receptor Ag [Presence] in Tissue by Immune stain</a>). In particular if no specific LOINC or SNOMED CT code exists, the examined protein (or the underlying gene) is given HGNC-coded in <code class="language-plaintext highlighter-rouge">Observation.component:gene-studied</code>.</li>
+  <li><strong>Results of in situ hybridisations</strong> follow the ISH profile of the same module. <code class="language-plaintext highlighter-rouge">Observation.code</code> always contains <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=51864006">51864006 Nucleic acid hybridization</a>, supplemented by a specific code where available (e.g. <a href="https://loinc.org/49683-6/">49683-6 ERBB2 gene copy number/Chromosome 17 copy number in Tissue by FISH</a>). The method is mandatory in <code class="language-plaintext highlighter-rouge">Observation.method</code>: FISH <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=1303773004">1303773004</a>, CISH <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787997001">787997001</a> or SISH <a href="https://browser.ihtsdotools.org/?perspective=full&amp;conceptId1=787998006">787998006</a>.</li>
+  <li><strong>Signal counts</strong> apply to in situ hybridisations in general: signals of the target probe per nucleus, signals of the reference probe per nucleus and the number of cells evaluated (<a href="https://loinc.org/62361-1/">62361-1 Cells counted</a>) are given as <code class="language-plaintext highlighter-rouge">Observation.component</code>, the ratio as <code class="language-plaintext highlighter-rouge">valueRatio</code>. LOINC lists the signal codes per probe, e.g. <a href="https://loinc.org/74860-8/">74860-8</a>/<a href="https://loinc.org/74861-6/">74861-6</a> (ERBB2/chromosome 17), <a href="https://loinc.org/93805-0/">93805-0</a>/<a href="https://loinc.org/93804-3/">93804-3</a> (MDM2/chromosome 12) or <a href="https://loinc.org/93798-7/">93798-7</a>/<a href="https://loinc.org/93799-5/">93799-5</a> (MYCN/chromosome 2). In the module Molecular Tumor Board this approach is so far specified in the HER2 ISH profile (LOINC panel <a href="https://loinc.org/74885-5/">74885-5</a> with 74860-8, 74861-6, 62361-1 and <a href="https://loinc.org/48018-6/">48018-6</a>).</li>
+</ul>
 
 <hr />
 
@@ -449,7 +461,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 09:20:00 +0000">
+  <span title="2026-12-16 15:06:00 +0000">
     2026-12-16
   </span>
 
