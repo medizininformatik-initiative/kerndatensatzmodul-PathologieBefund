@@ -56,7 +56,7 @@
     }]
   },
   "status" : "active",
-  "date" : "2026-12-16T16:11:05+00:00",
+  "date" : "2026-12-16T16:19:33+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
