@@ -33,3 +33,9 @@ input/fsh/externe-referenzen
 /docs/
 # Vom IG Publisher bei jedem Build ins Repo-Wurzelverzeichnis geschrieben
 /Requirements-fromNarrative.json
+
+# HL7-Build-Skripte gehoeren nicht ins Repo (IG Publisher >= 3.0.6 meldet sie als Fehler).
+# Bei Bedarf aus https://github.com/HL7/ig-publisher-scripts holen.
+_build.*
+_genonce.*
+_updatePublisher.*

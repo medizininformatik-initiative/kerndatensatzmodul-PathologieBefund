@@ -3,7 +3,7 @@ Parent: $mii-bio-specimencore
 Id: mii-pr-patho-specimen
 Title: "MII PR Patho Specimen"
 Description: """
-Dieses Profil erbt von [Profile - Specimen - Bioprobe - Core](https://simplifier.net/medizininformatikinitiative-modulbiobank/mii_pr_biobank_specimen_bioprobe_core)
+Dieses Profil erbt von [Profile - Specimen - Bioprobe - Core](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html)
 Ihm liegt das Domänen-Analyse-Modell von HL7 (HL7_DAM_SPECIMEN_R2_INFORM_2019APR) zugrunde. Dieses berücksichtigt insbesondere für die Pathologie das Rollenmodell von Specimen, welche sowohl Gegenstand als auch Produkt von Laborprozessen sind. Das Rootelement(Sample) ist ein klinisch gewonnenes Probenmaterial von einem Patienten, entspricht im Pathologie-Workflow einem Part. Tochterelemente sind Blöcke und Schnitte bzw. ein zytologisches Präparat. Die Kinderproben (Blöcke und Schnitte) sollten stets und mindestens ihre direkte Elternprobe über das Element Specimen.parent referenzieren.
 
 Proben werden in verschiedenen Profilen referenziert. Im "PathologieBefund" und in den "Einzelbeobachtungen" der Grouper für Makroskopie und Diagnostische Schlussfolgerungen sollten die Proben des Eingangs (Parts), in den "Einzelbeobachtungen" des Mikroskopie-Groupers die Proben der gefärbten Gewebsschnitt-Ebene referenziert werden.
@@ -17,7 +17,7 @@ Proben werden in verschiedenen Profilen referenziert. Im "PathologieBefund" und 
 * ^description.extension[=].extension[=].valueCode = #en-US
 * ^description.extension[=].extension[+].url = "content"
 * ^description.extension[=].extension[=].valueString = """
-This profile inherits from [Profile - Specimen - Bioprobe - Core](https://simplifier.net/medizininformatikinitiative-modulbiobank/mii_pr_biobank_specimen_bioprobe_core)
+This profile inherits from [Profile - Specimen - Bioprobe - Core](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html)
 It is based on the HL7 Domain Analysis Model (HL7_DAM_SPECIMEN_R2_INFORM_2019APR). This model, in particular for pathology, accounts for the role model of specimens, which are both the subject and the product of laboratory processes. The root element (Sample) is clinically obtained specimen material from a patient and corresponds to a Part in the pathology workflow. Child elements are blocks and slides, or a cytological preparation. The child specimens (blocks and slides) should always reference at least their direct parent specimen via the Specimen.parent element.
 
 Specimens are referenced in various profiles. In the "PathologyReport" and in the "individual observations" of the groupers for Macroscopy and Diagnostic Conclusions, the specimens of the accession (Parts) should be referenced; in the "individual observations" of the Microscopy grouper, the specimens of the stained tissue slide level should be referenced.
@@ -227,7 +227,8 @@ Description: "HE-stained slide from Prostate tru-cut biopsy sample (specimen)"
 Instance: mii-exa-patho-prostate-tru-cut-biopsy-sample
 InstanceOf: mii-pr-patho-specimen
 Usage: #example
-* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0-ballot"
+Description: "Einsendeprobe (Part) A: Prostatastanze aus der rechten lateralen peripheren Zone, in Formalin"
+* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * status = #available
 * text.status = #additional
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Narrative skipped for better readability</b></p></div>"
@@ -257,7 +258,8 @@ Usage: #example
 Instance: mii-exa-patho-prostate-biopsy-block
 InstanceOf: mii-pr-patho-specimen
 Usage: #example
-* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0-ballot"
+Description: "Paraffinblock A1 aus der Prostatastanze A (Kind des Parts)"
+* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * status = #available
 * text.status = #additional
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Narrative skipped for better readability</b></p></div>"
@@ -266,7 +268,7 @@ Usage: #example
 * identifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
 * accessionIdentifier.value = "E12345_21"
 * accessionIdentifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
-* type = $SCT#1201985008 "Tissue block specimen"
+* type = $SCT#1201985008 "Gewebeblock-Probe"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * parent = Reference(mii-exa-patho-prostate-tru-cut-biopsy-sample)
 * request = Reference(mii-exa-patho-request)
@@ -285,7 +287,8 @@ Usage: #example
 Instance: mii-exa-patho-prostate-biopsy-schnitt-HE
 InstanceOf: mii-pr-patho-specimen
 Usage: #example
-* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0-ballot"
+Description: "HE-gefärbter Schnitt aus Block A1"
+* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * status = #available
 * text.status = #additional
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Narrative skipped for better readability</b></p></div>"
@@ -294,7 +297,7 @@ Usage: #example
 * identifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
 * accessionIdentifier.value = "E12345_21"
 * accessionIdentifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
-* type = $SCT#430856003 "Tissue section"
+* type = $SCT#430856003 "Gewebeschnitt"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * parent = Reference(mii-exa-patho-prostate-biopsy-block)
 * request = Reference(mii-exa-patho-request)
@@ -315,7 +318,8 @@ Usage: #example
 Instance: mii-exa-patho-prostate-biopsy-schnitt-p63
 InstanceOf: mii-pr-patho-specimen
 Usage: #example
-* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0-ballot"
+Description: "p63-immunhistochemisch gefärbter Schnitt aus Block A1"
+* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * status = #available
 * text.status = #additional
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Narrative skipped for better readability</b></p></div>"
@@ -324,7 +328,7 @@ Usage: #example
 * identifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
 * accessionIdentifier.value = "E12345_21"
 * accessionIdentifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
-* type = $SCT#430856003 "Tissue section"
+* type = $SCT#430856003 "Gewebeschnitt"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * parent = Reference(mii-exa-patho-prostate-biopsy-block)
 * request = Reference(mii-exa-patho-request)
@@ -334,7 +338,7 @@ Usage: #example
 * collection.bodySite = $SCT#716917000 "Right lateral middle peripheral zone of prostate"
 * processing.extension[temperaturbedingungen].valueRange.low = 0 'Cel' "°C"
 * processing.extension[temperaturbedingungen].valueRange.high = 30 'Cel' "°C"
-* processing.procedure.coding[sct] = $SCT#13269000 "Immunocytochemical stain"
+* processing.procedure.coding[sct] = $SCT#13269000 "Immunhistologische Färbung"
 //* processing.procedure.extension.url = "http://hl7.org/fhir/StructureDefinition/narrativeLink"
 //* processing.procedure.extension.valueUrl = "#immunfaerbung"
 * processing.additive = Reference(Substance/mii-exa-patho-p63-immunostain)
@@ -360,7 +364,7 @@ InstanceOf: $mii-bio-additive
 Usage: #example
 Title: "EXA MII Patho Neutral Buffered Formalin"
 Description: "Neutral buffered formalin (substance)"
-* code.coding = $SCT#434162003 "Neutral buffered formalin"
+* code.coding = $SCT#434162003 "Neutral gepuffertes Formalin"
 
 Instance: mii-exa-patho-microscope-slide-mounting-medium
 InstanceOf: $mii-bio-additive
@@ -374,7 +378,7 @@ InstanceOf: $mii-bio-additive
 Usage: #example
 Title: "EXA MII Patho Paraffin"
 Description: "Paraffin wax (substance)"
-* code.coding = $SCT#311731000 "Paraffin wax"
+* code.coding = $SCT#311731000 "Paraffinwachs"
 
 Instance: mii-exa-patho-canadabalsam
 InstanceOf: $mii-bio-additive
@@ -386,6 +390,7 @@ Description: "Canada balsam (substance)"
 Instance: mii-exa-patho-p63-immunostain
 InstanceOf: $mii-bio-additive
 Usage: #example
+Description: "p63-Immunfärbung (Substanz) für den Immunschnitt"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance"
 * identifier.type = $v2-0203#LI "Labor and industries number"
 * identifier.value = "p63"
@@ -426,7 +431,7 @@ InstanceOf: mii-pr-patho-specimen
 Usage: #example
 Title: "MII EXA Patho Prostate Resection Sample"
 Description: "Radikalprostatektomie-Praeparat als Einsendeprobe (Part)"
-* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0-ballot"
+* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * identifier[+]
   * type = $v2-0203#PLAC
   * system = "https://urologie.example-hospital.de/fhir/specimen/placer"
@@ -487,7 +492,7 @@ InstanceOf: mii-pr-patho-specimen
 Usage: #example
 Title: "MII EXA Patho Breast Resection Sample"
 Description: "BET-Exzisionspraeparat der linken Mamma als Einsendeprobe (Part), mit Draht- und Fadenmarkierungen"
-* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0-ballot"
+* meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * identifier[+]
   * type = $v2-0203#PLAC
   * system = "https://senologie.example-hospital.de/fhir/specimen/placer"

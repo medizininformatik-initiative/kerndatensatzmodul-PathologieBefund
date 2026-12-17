@@ -72,14 +72,13 @@ aller Codes. Betroffen sind **nur ValueSet-Definitionen**, nie Instanzen —
 derselbe Code validiert in einer Beispielinstanz fehlerfrei. Trat gegen
 `tx.fhir.org` nicht auf.
 
-Codes zu entfernen wäre falsch. Dokumentiert in `input/ignoreWarnings.txt`,
-gemeldet an `hapifhir/org.hl7.fhir.core` (Text: `/tmp/issue/valueset-invalid-concept.md`).
+Codes zu entfernen wäre falsch. Dokumentiert in `input/ignoreWarnings.txt`.
 
 ---
 
 ## 4. Lokaler Build ≠ CI
 
-Lokal (`./_build.sh build`) läuft der Publisher gegen **`tx.fhir.org`**, in CI
+Lokal (`java -jar input-cache/publisher.jar -ig .`) läuft der Publisher gegen **`tx.fhir.org`**, in CI
 gegen **SU-TermServ**. Die beiden Server widersprechen sich bei Displays
 (`Hematoxylin` vs. `Haematoxylin`), bei Editionen (`20260701` vs. `20250201`)
 und bei der Strenge der Prüfung.

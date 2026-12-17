@@ -4,16 +4,16 @@
     "fshName": "mii-exa-patho-left-breast-body-structure",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 457,
-    "endLine": 483
+    "startLine": 462,
+    "endLine": 488
   },
   {
     "outputFile": "BodyStructure-mii-exa-patho-prostate-body-structure.json",
     "fshName": "mii-exa-patho-prostate-body-structure",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 400,
-    "endLine": 422
+    "startLine": 405,
+    "endLine": 427
   },
   {
     "outputFile": "CapabilityStatement-mii-cps-patho-capability-statement.json",
@@ -28,72 +28,72 @@
     "fshName": "mii-exa-patho-composition",
     "fshType": "Instance",
     "fshFile": "pathology-report.fsh",
-    "startLine": 647,
-    "endLine": 711
+    "startLine": 710,
+    "endLine": 775
   },
   {
     "outputFile": "Condition-mii-exa-patho-problem-list-item-1.json",
     "fshName": "mii-exa-patho-problem-list-item-1",
     "fshType": "Instance",
     "fshFile": "serviceRequest.fsh",
-    "startLine": 363,
-    "endLine": 371
+    "startLine": 364,
+    "endLine": 372
   },
   {
     "outputFile": "Condition-mii-exa-patho-problem-list-item-2.json",
     "fshName": "mii-exa-patho-problem-list-item-2",
     "fshType": "Instance",
     "fshFile": "serviceRequest.fsh",
-    "startLine": 373,
-    "endLine": 381
+    "startLine": 374,
+    "endLine": 382
   },
   {
     "outputFile": "DiagnosticReport-mii-exa-patho-report.json",
     "fshName": "mii-exa-patho-report",
     "fshType": "Instance",
     "fshFile": "pathology-report.fsh",
-    "startLine": 539,
-    "endLine": 562
+    "startLine": 599,
+    "endLine": 625
   },
   {
     "outputFile": "Encounter-mii-exa-patho-encounter-12345.json",
     "fshName": "mii-exa-patho-encounter-12345",
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
-    "startLine": 57,
-    "endLine": 62
+    "startLine": 64,
+    "endLine": 70
   },
   {
     "outputFile": "Encounter-mii-exa-patho-encounter-34555.json",
     "fshName": "mii-exa-patho-encounter-34555",
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
-    "startLine": 64,
-    "endLine": 69
+    "startLine": 72,
+    "endLine": 78
   },
   {
     "outputFile": "Encounter-mii-exa-patho-encounter-87687.json",
     "fshName": "mii-exa-patho-encounter-87687",
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
-    "startLine": 71,
-    "endLine": 76
+    "startLine": 80,
+    "endLine": 86
   },
   {
     "outputFile": "List-mii-exa-patho-active-problems-list.json",
     "fshName": "mii-exa-patho-active-problems-list",
     "fshType": "Instance",
     "fshFile": "serviceRequest.fsh",
-    "startLine": 395,
-    "endLine": 409
+    "startLine": 396,
+    "endLine": 410
   },
   {
     "outputFile": "List-mii-exa-patho-history-of-present-illness.json",
     "fshName": "mii-exa-patho-history-of-present-illness",
     "fshType": "Instance",
     "fshFile": "serviceRequest.fsh",
-    "startLine": 383,
-    "endLine": 393
+    "startLine": 384,
+    "endLine": 394
   },
   {
     "outputFile": "Media-mii-exa-patho-attached-image.json",
@@ -108,56 +108,56 @@
     "fshName": "mii-exa-patho-biopsy-site-a",
     "fshType": "Instance",
     "fshFile": "patho-findings.fsh",
-    "startLine": 201,
-    "endLine": 214
+    "startLine": 202,
+    "endLine": 216
   },
   {
     "outputFile": "Observation-mii-exa-patho-diagnostic-conclusion-1.json",
     "fshName": "mii-exa-patho-diagnostic-conclusion-1",
     "fshType": "Instance",
     "fshFile": "patho-findings.fsh",
-    "startLine": 327,
-    "endLine": 338
+    "startLine": 332,
+    "endLine": 344
   },
   {
     "outputFile": "Observation-mii-exa-patho-diagnostic-conclusion-2.json",
     "fshName": "mii-exa-patho-diagnostic-conclusion-2",
     "fshType": "Instance",
     "fshFile": "patho-findings.fsh",
-    "startLine": 341,
-    "endLine": 351
+    "startLine": 347,
+    "endLine": 358
   },
   {
     "outputFile": "Observation-mii-exa-patho-diagnostic-conclusion-3.json",
     "fshName": "mii-exa-patho-diagnostic-conclusion-3",
     "fshType": "Instance",
     "fshFile": "patho-findings.fsh",
-    "startLine": 353,
-    "endLine": 363
+    "startLine": 360,
+    "endLine": 371
   },
   {
     "outputFile": "Observation-mii-exa-patho-diagnostic-conclusion-grouper.json",
     "fshName": "mii-exa-patho-diagnostic-conclusion-grouper",
     "fshType": "Instance",
     "fshFile": "patho-groupers.fsh",
-    "startLine": 362,
-    "endLine": 375
+    "startLine": 364,
+    "endLine": 378
   },
   {
     "outputFile": "Observation-mii-exa-patho-gleason-pattern-a.json",
     "fshName": "mii-exa-patho-gleason-pattern-a",
     "fshType": "Instance",
     "fshFile": "patho-findings.fsh",
-    "startLine": 260,
-    "endLine": 271
+    "startLine": 263,
+    "endLine": 275
   },
   {
     "outputFile": "Observation-mii-exa-patho-histologic-type-a.json",
     "fshName": "mii-exa-patho-histologic-type-a",
     "fshType": "Instance",
     "fshFile": "patho-findings.fsh",
-    "startLine": 276,
-    "endLine": 287
+    "startLine": 280,
+    "endLine": 292
   },
   {
     "outputFile": "Observation-mii-exa-patho-macro-grouper-a.json",
@@ -165,23 +165,23 @@
     "fshType": "Instance",
     "fshFile": "patho-groupers.fsh",
     "startLine": 126,
-    "endLine": 136
+    "endLine": 137
   },
   {
     "outputFile": "Observation-mii-exa-patho-micro-grouper-a.json",
     "fshName": "mii-exa-patho-micro-grouper-a",
     "fshType": "Instance",
     "fshFile": "patho-groupers.fsh",
-    "startLine": 204,
-    "endLine": 216
+    "startLine": 205,
+    "endLine": 218
   },
   {
     "outputFile": "Observation-mii-exa-patho-p63-a.json",
     "fshName": "mii-exa-patho-p63-a",
     "fshType": "Instance",
     "fshFile": "patho-findings.fsh",
-    "startLine": 246,
-    "endLine": 258
+    "startLine": 248,
+    "endLine": 261
   },
   {
     "outputFile": "Observation-mii-exa-patho-tissue-length-a.json",
@@ -189,23 +189,23 @@
     "fshType": "Instance",
     "fshFile": "patho-findings.fsh",
     "startLine": 182,
-    "endLine": 199
+    "endLine": 200
   },
   {
     "outputFile": "Organization-mii-exa-patho-organization-12345.json",
     "fshName": "mii-exa-patho-organization-12345",
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
-    "startLine": 79,
-    "endLine": 82
+    "startLine": 89,
+    "endLine": 93
   },
   {
     "outputFile": "Organization-mii-exa-patho-organization-123456.json",
     "fshName": "mii-exa-patho-organization-123456",
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
-    "startLine": 84,
-    "endLine": 87
+    "startLine": 95,
+    "endLine": 99
   },
   {
     "outputFile": "Patient-mii-exa-patho-patient-12345.json",
@@ -213,55 +213,55 @@
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
     "startLine": 9,
-    "endLine": 15
+    "endLine": 16
   },
   {
     "outputFile": "Patient-mii-exa-patho-patient-34545.json",
     "fshName": "mii-exa-patho-patient-34545",
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
-    "startLine": 17,
-    "endLine": 23
+    "startLine": 18,
+    "endLine": 25
   },
   {
     "outputFile": "Practitioner-mii-exa-patho-practitioner-1234.json",
     "fshName": "mii-exa-patho-practitioner-1234",
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
-    "startLine": 50,
-    "endLine": 54
+    "startLine": 56,
+    "endLine": 61
   },
   {
     "outputFile": "Practitioner-mii-exa-patho-practitioner-21234.json",
     "fshName": "mii-exa-patho-practitioner-21234",
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
-    "startLine": 44,
-    "endLine": 48
+    "startLine": 49,
+    "endLine": 54
   },
   {
     "outputFile": "Practitioner-mii-exa-patho-practitioner-2346545.json",
     "fshName": "mii-exa-patho-practitioner-2346545",
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
-    "startLine": 26,
-    "endLine": 30
+    "startLine": 28,
+    "endLine": 33
   },
   {
     "outputFile": "Practitioner-mii-exa-patho-practitioner-34456.json",
     "fshName": "mii-exa-patho-practitioner-34456",
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
-    "startLine": 38,
-    "endLine": 42
+    "startLine": 42,
+    "endLine": 47
   },
   {
     "outputFile": "Practitioner-mii-exa-patho-practitioner-765879.json",
     "fshName": "mii-exa-patho-practitioner-765879",
     "fshType": "Instance",
     "fshFile": "examples-external.fsh",
-    "startLine": 32,
-    "endLine": 36
+    "startLine": 35,
+    "endLine": 40
   },
   {
     "outputFile": "ServiceRequest-mii-exa-patho-request.json",
@@ -269,47 +269,47 @@
     "fshType": "Instance",
     "fshFile": "serviceRequest.fsh",
     "startLine": 343,
-    "endLine": 360
+    "endLine": 361
   },
   {
     "outputFile": "Specimen-mii-exa-patho-breast-resection-sample.json",
     "fshName": "mii-exa-patho-breast-resection-sample",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 485,
-    "endLine": 530
+    "startLine": 490,
+    "endLine": 535
   },
   {
     "outputFile": "Specimen-mii-exa-patho-prostate-biopsy-block.json",
     "fshName": "mii-exa-patho-prostate-biopsy-block",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 257,
-    "endLine": 283
+    "startLine": 258,
+    "endLine": 285
   },
   {
     "outputFile": "Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.json",
     "fshName": "mii-exa-patho-prostate-biopsy-schnitt-HE",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 285,
-    "endLine": 313
+    "startLine": 287,
+    "endLine": 316
   },
   {
     "outputFile": "Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63.json",
     "fshName": "mii-exa-patho-prostate-biopsy-schnitt-p63",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 315,
-    "endLine": 342
+    "startLine": 318,
+    "endLine": 346
   },
   {
     "outputFile": "Specimen-mii-exa-patho-prostate-resection-sample.json",
     "fshName": "mii-exa-patho-prostate-resection-sample",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 424,
-    "endLine": 453
+    "startLine": 429,
+    "endLine": 458
   },
   {
     "outputFile": "Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.json",
@@ -317,7 +317,7 @@
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
     "startLine": 227,
-    "endLine": 255
+    "endLine": 256
   },
   {
     "outputFile": "StructureDefinition-mii-lm-patho-logical-model.json",
@@ -325,7 +325,7 @@
     "fshType": "Logical",
     "fshFile": "logicalModel.fsh",
     "startLine": 2,
-    "endLine": 78
+    "endLine": 79
   },
   {
     "outputFile": "StructureDefinition-mii-pr-patho-active-problems-list.json",
@@ -340,8 +340,8 @@
     "fshName": "MII_PR_Patho_Additional_Specified_Grouper",
     "fshType": "Profile",
     "fshFile": "patho-groupers.fsh",
-    "startLine": 222,
-    "endLine": 265
+    "startLine": 224,
+    "endLine": 267
   },
   {
     "outputFile": "StructureDefinition-mii-pr-patho-attached-image.json",
@@ -357,7 +357,7 @@
     "fshType": "Profile",
     "fshFile": "patho-abstract-observations.fsh",
     "startLine": 5,
-    "endLine": 77
+    "endLine": 87
   },
   {
     "outputFile": "StructureDefinition-mii-pr-patho-bundle.json",
@@ -372,16 +372,16 @@
     "fshName": "MII_PR_Patho_Composition",
     "fshType": "Profile",
     "fshFile": "pathology-report.fsh",
-    "startLine": 261,
-    "endLine": 503
+    "startLine": 308,
+    "endLine": 558
   },
   {
     "outputFile": "StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.json",
     "fshName": "MII_PR_Patho_Diagnostic_Conclusion_Grouper",
     "fshType": "Profile",
     "fshFile": "patho-groupers.fsh",
-    "startLine": 273,
-    "endLine": 342
+    "startLine": 275,
+    "endLine": 344
   },
   {
     "outputFile": "StructureDefinition-mii-pr-patho-finding.json",
@@ -420,8 +420,8 @@
     "fshName": "MII_PR_Patho_Microscopic_Grouper",
     "fshType": "Profile",
     "fshFile": "patho-groupers.fsh",
-    "startLine": 143,
-    "endLine": 186
+    "startLine": 144,
+    "endLine": 187
   },
   {
     "outputFile": "StructureDefinition-mii-pr-patho-problem-list-item.json",
@@ -437,15 +437,15 @@
     "fshType": "Profile",
     "fshFile": "pathology-report.fsh",
     "startLine": 4,
-    "endLine": 256
+    "endLine": 303
   },
   {
     "outputFile": "StructureDefinition-mii-pr-patho-section-grouper.json",
     "fshName": "MII_PR_Patho_Section_Grouper",
     "fshType": "Profile",
     "fshFile": "patho-abstract-observations.fsh",
-    "startLine": 82,
-    "endLine": 162
+    "startLine": 92,
+    "endLine": 172
   },
   {
     "outputFile": "StructureDefinition-mii-pr-patho-service-request.json",
@@ -468,56 +468,56 @@
     "fshName": "mii-exa-patho-canadabalsam",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 379,
-    "endLine": 384
+    "startLine": 383,
+    "endLine": 388
   },
   {
     "outputFile": "Substance-mii-exa-patho-eosin-y.json",
     "fshName": "mii-exa-patho-eosin-y",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 351,
-    "endLine": 356
+    "startLine": 355,
+    "endLine": 360
   },
   {
     "outputFile": "Substance-mii-exa-patho-hematoxylin-stain.json",
     "fshName": "mii-exa-patho-hematoxylin-stain",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 344,
-    "endLine": 349
+    "startLine": 348,
+    "endLine": 353
   },
   {
     "outputFile": "Substance-mii-exa-patho-microscope-slide-mounting-medium.json",
     "fshName": "mii-exa-patho-microscope-slide-mounting-medium",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 365,
-    "endLine": 370
+    "startLine": 369,
+    "endLine": 374
   },
   {
     "outputFile": "Substance-mii-exa-patho-neutral-buffered-formalin.json",
     "fshName": "mii-exa-patho-neutral-buffered-formalin",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 358,
-    "endLine": 363
+    "startLine": 362,
+    "endLine": 367
   },
   {
     "outputFile": "Substance-mii-exa-patho-p63-immunostain.json",
     "fshName": "mii-exa-patho-p63-immunostain",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 386,
-    "endLine": 395
+    "startLine": 390,
+    "endLine": 400
   },
   {
     "outputFile": "Substance-mii-exa-patho-paraffin.json",
     "fshName": "mii-exa-patho-paraffin",
     "fshType": "Instance",
     "fshFile": "specimen.fsh",
-    "startLine": 372,
-    "endLine": 377
+    "startLine": 376,
+    "endLine": 381
   },
   {
     "outputFile": "ValueSet-mii-vs-patho-all-loinc.json",

@@ -15,7 +15,7 @@ This IG is for FHIR version 4.0.1, while the package 'hl7.fhir.uv.subscriptions-
 # ValueSet.compose.include.concept-Eintraege, nie Instanzen - derselbe Code 434464009
 # validiert in Specimen/mii-exa-patho-prostate-biopsy-block fehlerfrei. Gegen
 # tx.fhir.org trat die Meldung nicht auf. Codes zu entfernen waere falsch, sie sind
-# gueltig und werden gebraucht; gemeldet an hapifhir/org.hl7.fhir.core.
+# gueltig und werden gebraucht.
 Der Code 100969-5 ist im System http://loinc.org nicht gültig
 Der Code 11526-1 ist im System http://loinc.org nicht gültig
 Der Code 11529-5 ist im System http://loinc.org nicht gültig
@@ -41,3 +41,11 @@ Der Code 60568-3 ist im System http://loinc.org nicht gültig
 Der Code 701627004 ist im System http://snomed.info/sct nicht gültig
 Der Code 706053007 ist im System http://snomed.info/sct nicht gültig
 Der Code 706582001 ist im System http://snomed.info/sct nicht gültig
+
+# ICD-O-3 8140/3 wird ueber das Basismodul aus dem BfArM-Paket bfarm.terminologien.icdo3 aufgeloest, dessen CodeSystem keine Bezeichnungen liefert ("Default display is 'null'"); jede Display-Angabe wird daher abgelehnt, "Adenokarzinom o.n.A." ist die korrekte deutsche Bezeichnung.
+Wrong Display Name 'Adenokarzinom o.n.A.' for http://terminology.hl7.org/CodeSystem/icd-o-3#8140/3. There are no valid display names found for language(s) 'de'. Default display is 'null'
+
+# SNOMED-Displays schwanken auf SU-TermServ: CI-Lauf 49830890082 (16.12.2026) verlangte genau diese deutschen Bezeichnungen (de-x-sctlang-31000274-107), die Folgelaeufe 49838561899 und Re-run finden keine deutsche Bezeichnung; der Guide ist deutschsprachig, daher bleiben die deutschen Displays stehen (siehe .claude/haeufige-fehler.md Punkt 1).
+Wrong Display Name 'Gewebeblock-Probe' for http://snomed.info/sct#1201985008. There are no valid display names found for language(s) 'de'. Default display is 'Tissue block specimen'
+Wrong Display Name 'Gewebeschnitt' for http://snomed.info/sct#430856003. There are no valid display names found for language(s) 'de'. Default display is 'Tissue section'
+Wrong Display Name 'Immunhistologische Färbung' for http://snomed.info/sct#13269000. There are no valid display names found for language(s) 'de'. Default display is 'Immunocytochemical stain'

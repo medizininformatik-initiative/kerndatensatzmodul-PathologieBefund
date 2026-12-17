@@ -1,3 +1,15 @@
+### 2027.0.0
+- `feature` Base Observation (inherited by Section Grouper and Finding): R5 extension `Observation.bodyStructure` as a reference to BodyStructure (#271)
+- `feature` DiagnosticReport.conclusionCode: slices per code system (ICD-10-GM, ICD-O-3, SNOMED CT)
+- `changed` Composition.section:patho-diagnostic-report 1..* → 0..*; new invariant `mii-patho-comp-1`: section Pathology Diagnostic Report or Diagnostic Conclusion is mandatory
+- `changed` Composition.relatesTo.targetIdentifier as Must Support (e.g. prior report from a legacy system)
+- `changed` Dependency ISiK 5.1.2 → 6.0.0 (parent of Composition, Bundle and Composition.author)
+- `documentation` Finding: link to the HL7 IG Structured Data Capture made version-independent
+- `fix` Logical model `mii-lm-patho-logical-model` derives from `Element` instead of `Base`. `Base` exists from FHIR R5 on; dependent modules could not generate a snapshot for the model.
+- `documentation` Terminologies: section Staining results added (Finding with specimen reference, IHC/ISH following the module Molecular Tumor Board, signal counts for ISH) (#273)
+- `changed` Dependencies Meta and Base module raised to 2027.0.0; Specimen now inherits the profile Bioprobe - Core from the Base module, the dependency on the Biobank module is dropped
+- `fix` Examples: SNOMED CT displays changed to the German designations (Gewebeblock-Probe, Gewebeschnitt, Immunhistologische Färbung, Neutral gepuffertes Formalin, Paraffinwachs)
+
 ### 2027.0.0-ballot.rc1
 - `documentation` References to the [Prostate Cancer Spec IG](https://bih-cei.github.io/ProstateCancerSpec/index.html) added as a reference example
 - `documentation` References to originalText/narrativeLink removed from the section grouper description
