@@ -3,7 +3,7 @@ MII_IG_Modul_Patho : Validation Results
 
 err = 6, warn = 377, info = 550, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Wed Dec 16 16:49:43 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-patho)
+Generated Thu Dec 17 11:22:26 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-patho)
  Build Errors : 0 / 6 / 0
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/BodyStructure-mii-exa-patho-left-breast-body-structure : 0 / 0 / 18
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/BodyStructure-mii-exa-patho-prostate-body-structure : 0 / 0 / 13
@@ -86,7 +86,7 @@ Generated Wed Dec 16 16:49:43 UTC 2026. FHIR version 4.0.1 for de.medizininforma
 </table>
 
 == n/a ==
-WARNING: ImplementationGuide: The IG's repository has 18 scripts or programs in sub-folders: scripts/check-updates.mjs, scripts/convention-check.mjs, scripts/copy-localized-table-backgrounds.sh, scripts/fix-cloud-redirects.mjs, scripts/fix-ig-registry-entry.mjs, scripts/fix-publication-history-links.mjs, scripts/gen-pages-index.mjs, scripts/gen-rendering-demo.py, scripts/install-history-template.mjs, scripts/language-model-check.sh, .... The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+WARNING: ImplementationGuide: The IG's repository has 20 scripts or programs in sub-folders: scripts/build-local.sh, scripts/check-updates.mjs, scripts/convention-check.mjs, scripts/copy-localized-table-backgrounds.sh, scripts/fix-cloud-redirects.mjs, scripts/fix-ig-registry-entry.mjs, scripts/fix-publication-history-links.mjs, scripts/gen-pages-index.mjs, scripts/gen-rendering-demo.py, scripts/install-history-template.mjs, .... The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
 WARNING: ImplementationGuide.id: The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.patho
 WARNING: 1: An HTML fragment from the set [ip-statements.xhtml, ip-statements.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml, cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
