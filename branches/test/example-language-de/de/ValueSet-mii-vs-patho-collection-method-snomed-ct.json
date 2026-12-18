@@ -4,14 +4,14 @@
   "language" : "de",
   "text" : {
     "status" : "generated",
-    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: ValueSet mii-vs-patho-collection-method-snomed-ct</b></p><a name=\"mii-vs-patho-collection-method-snomed-ct\"> </a><a name=\"hcmii-vs-patho-collection-method-snomed-ct\"> </a><ul><li>Include codes from<a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span> wo concept  is-a 118292001 (Removal)</li></ul></div>"
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: ValueSet mii-vs-patho-collection-method-snomed-ct</b></p><a name=\"mii-vs-patho-collection-method-snomed-ct\"> </a><a name=\"hcmii-vs-patho-collection-method-snomed-ct\"> </a><ul><li>Include codes from<a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115\"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> wo concept  is-a 118292001 (Removal)</li></ul></div>"
   },
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-collection-method-snomed-ct",
   "version" : "2027.0.0",
   "name" : "MII_VS_Patho_Collection_Method_SNOMED_CT",
   "title" : "MII VS Patho Collection Method [SNOMED CT]",
   "status" : "active",
-  "date" : "2026-12-18T09:01:29+00:00",
+  "date" : "2026-12-18T09:12:08+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -35,6 +35,7 @@
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",

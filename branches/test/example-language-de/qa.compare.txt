@@ -1,7 +1,7 @@
 MII_IG_Modul_Patho : Validation Results
 =========================================
 
-err = 2, warn = 376, info = 564, broken links = 0
+err = 5, warn = 375, info = 560, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.patho#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-patho)
  Build Errors : 1 / 6 / 0
@@ -9,8 +9,8 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/BodyStructure-mii-exa-patho-prostate-body-structure : 0 / 0 / 13
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/CapabilityStatement-mii-cps-patho-capability-statement : 0 / 18 / 5
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Composition-mii-exa-patho-composition : 0 / 4 / 10
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-1 : 0 / 0 / 4
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-2 : 0 / 0 / 4
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-1 : 1 / 0 / 3
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-2 : 1 / 0 / 3
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/DiagnosticReport-mii-exa-patho-report : 0 / 2 / 7
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Encounter-mii-exa-patho-encounter-12345 : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Encounter-mii-exa-patho-encounter-34555 : 0 / 0 / 4
@@ -40,11 +40,11 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Practitioner-mii-exa-patho-practitioner-34456 : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Practitioner-mii-exa-patho-practitioner-765879 : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/ServiceRequest-mii-exa-patho-request : 0 / 1 / 5
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-breast-resection-sample : 0 / 5 / 17
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-breast-resection-sample : 1 / 5 / 16
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-block : 0 / 4 / 17
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE : 0 / 4 / 17
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63 : 1 / 4 / 16
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-resection-sample : 0 / 5 / 11
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63 : 0 / 3 / 16
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-resection-sample : 1 / 5 / 10
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample : 0 / 5 / 12
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/StructureDefinition-mii-lm-patho-logical-model : 0 / 198 / 4
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/StructureDefinition-mii-pr-patho-active-problems-list : 0 / 1 / 8
@@ -171,12 +171,12 @@ WARNING: IG: "The narrative includes custom content for the default language (de
 
 
 == fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-1.json ==
-INFORMATION: Condition/mii-exa-patho-problem-list-item-1: Condition.code.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#363346000 for language(s) 'de'. The display is 'Malignant neoplastic disease' which is a valid display for the default language
+ERROR: Condition/mii-exa-patho-problem-list-item-1: Condition.code.coding[0].display: Wrong Display Name 'Malignant neoplastic disease' for http://snomed.info/sct#363346000. Valid display is 'Bösartige Neubildung' (de-x-sctlang-31000274-107) (for the language(s) 'de')
 INFORMATION: Coding.display: Unused 'en' translation 'Malignant neoplastic disease (disorder)' -> 'Malignant neoplastic disease (disorder)'
 
 
 == fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-2.json ==
-INFORMATION: Condition/mii-exa-patho-problem-list-item-2: Condition.code.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#266987004 for language(s) 'de'. The display is 'H/O: malignant neoplasm' which is a valid display for the default language
+ERROR: Condition/mii-exa-patho-problem-list-item-2: Condition.code.coding[0].display: Wrong Display Name 'H/O: malignant neoplasm' for http://snomed.info/sct#266987004. Valid display is 'Vorgeschichte: Bösartige Neubildung' (de-x-sctlang-31000274-107) (for the language(s) 'de')
 INFORMATION: Coding.display: Unused 'en' translation 'History of malignant neoplasm (situation)' -> 'History of malignant neoplasm (situation)'
 
 
@@ -429,7 +429,7 @@ WARNING: Specimen/mii-exa-patho-breast-resection-sample: Specimen.identifier[1].
 WARNING: Specimen/mii-exa-patho-breast-resection-sample: Specimen.accessionIdentifier.system: URL-Wert 'https://pathologie.example-hospital.de/fhir/fn/befundbericht' löst nicht auf
 INFORMATION: Specimen/mii-exa-patho-breast-resection-sample: Specimen.type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#397199005 for language(s) 'de'. The display is 'Specimen from breast obtained by excision' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-breast-resection-sample: Specimen.type.coding[0]: There are no valid display names found for the code http://snomed.info/sct#397199005 for language(s) 'de'. The display is 'Specimen from breast obtained by excision' which is a valid display for the default language
-INFORMATION: Specimen/mii-exa-patho-breast-resection-sample: Specimen.collection.method.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#237371007 for language(s) 'de'. The display is 'Wide local excision of breast lesion' which is a valid display for the default language
+ERROR: Specimen/mii-exa-patho-breast-resection-sample: Specimen.collection.method.coding[0].display: Wrong Display Name 'Wide local excision of breast lesion' for http://snomed.info/sct#237371007. Valid display is 'Breite lokale Exzision einer Brustläsion' (de-x-sctlang-31000274-107) (for the language(s) 'de')
 INFORMATION: Specimen/mii-exa-patho-breast-resection-sample: Specimen.collection.bodySite.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#33564002 for language(s) 'de'. The display is 'Structure of lower outer quadrant of breast' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-breast-resection-sample: Specimen.collection.bodySite.coding[0]: There are no valid display names found for the code http://snomed.info/sct#33564002 for language(s) 'de'. The display is 'Structure of lower outer quadrant of breast' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-breast-resection-sample: Specimen.container[0].type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#434746001 for language(s) 'de'. The display is 'Specimen vial' which is a valid display for the default language
@@ -498,8 +498,6 @@ INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.collec
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.collection.bodySite.coding[0]: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].extension[0].value.ofType(Range).low: Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].extension[0].value.ofType(Range).high: Reference to experimental CodeSystem http://unitsofmeasure.org|
-ERROR: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].procedure.coding[0].display: Wrong Display Name 'Immunhistologische Färbung' for http://snomed.info/sct#13269000. There are no valid display names found for language(s) 'de'. Default display is 'Immunocytochemical stain'
-WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].procedure.coding[0].version: The code system 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20261201' for the versionless include in the ValueSet include is different to the one in the value ('http://snomed.info/sct/11000274103')
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.container[0].type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#433466003 for language(s) 'de'. The display is 'Microscope slide' which is a valid display for the default language
 INFORMATION: Coding.display: Unused 'en' translation 'Gewebeschnitt' -> 'Tissue section'
 INFORMATION: Coding.display: Unused 'en' translation 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen (procedure)' -> 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen (procedure)'
@@ -515,7 +513,7 @@ WARNING: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.identifier[1
 WARNING: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.accessionIdentifier.system: URL-Wert 'https://pathologie.example-hospital.de/fhir/fn/befundbericht' löst nicht auf
 INFORMATION: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#122725003 for language(s) 'de'. The display is 'Specimen from prostate obtained by radical prostatectomy' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.type.coding[0]: There are no valid display names found for the code http://snomed.info/sct#122725003 for language(s) 'de'. The display is 'Specimen from prostate obtained by radical prostatectomy' which is a valid display for the default language
-INFORMATION: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.collection.method.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#26294005 for language(s) 'de'. The display is 'Radical prostatectomy' which is a valid display for the default language
+ERROR: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.collection.method.coding[0].display: Wrong Display Name 'Radical prostatectomy' for http://snomed.info/sct#26294005. Valid display is 'Radikale Prostatektomie' (de-x-sctlang-31000274-107) (for the language(s) 'de')
 INFORMATION: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.collection.bodySite.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#41216001 for language(s) 'de'. The display is 'Prostate' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.collection.bodySite.coding[0]: There are no valid display names found for the code http://snomed.info/sct#41216001 for language(s) 'de'. The display is 'Prostate' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.container[0].type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#434746001 for language(s) 'de'. The display is 'Specimen vial' which is a valid display for the default language

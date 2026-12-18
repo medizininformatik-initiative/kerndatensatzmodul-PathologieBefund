@@ -55,7 +55,7 @@
     }]
   },
   "status" : "active",
-  "date" : "2026-12-18T09:01:29+00:00",
+  "date" : "2026-12-18T09:12:08+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -105,6 +105,7 @@
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "descendent-of",

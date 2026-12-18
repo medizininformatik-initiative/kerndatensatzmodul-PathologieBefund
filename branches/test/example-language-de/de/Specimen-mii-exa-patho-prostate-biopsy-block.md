@@ -77,7 +77,7 @@ Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) ve
   "type" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "1201985008",
       "display" : "Gewebeblock-Probe"
     }]

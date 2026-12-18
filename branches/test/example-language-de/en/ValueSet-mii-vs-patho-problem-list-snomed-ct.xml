@@ -4,14 +4,14 @@
   <id value="mii-vs-patho-problem-list-snomed-ct"/>
   <language value="en"/>
   <text>
-    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-patho-problem-list-snomed-ct</b></p><a name="en-mii-vs-patho-problem-list-snomed-ct"> </a><a name="en-hcmii-vs-patho-problem-list-snomed-ct"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span> where concept  is-a 64572001 (Disease)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span> where concept  is-a 418799008 (Finding reported by subject or history provider)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span> where concept  is-a 404684003 (Clinical finding)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span> where concept  is-a 409586006 (Complaint)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span> where concept  is-a 248536006 (Finding of functional performance and activity)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span> where concept  is-a 55607006 (Problem)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span> where concept  is-a 282291009 (Diagnosis interpretation)</li></ul></div>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-patho-problem-list-snomed-ct</b></p><a name="en-mii-vs-patho-problem-list-snomed-ct"> </a><a name="en-hcmii-vs-patho-problem-list-snomed-ct"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> where concept  is-a 64572001 (Disease)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> where concept  is-a 418799008 (Finding reported by subject or history provider)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> where concept  is-a 404684003 (Clinical finding)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> where concept  is-a 409586006 (Complaint)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> where concept  is-a 248536006 (Finding of functional performance and activity)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> where concept  is-a 55607006 (Problem)</li><li>Include codes from<a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is explicitly stated to be http://snomed.info/sct/11000274103/version/20261115"> version &#x1F4CD;http://snomed.info/sct/11000274103/version/20261115</span> where concept  is-a 282291009 (Diagnosis interpretation)</li></ul></div>
   </text>
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-problem-list-snomed-ct"/>
   <version value="2027.0.0"/>
   <name value="MII_VS_Patho_Problem_List_SNOMED_CT"/>
   <title value="MII VS Patho Problem List [SNOMED CT]"/>
   <status value="active"/>
-  <date value="2026-12-18T09:01:29+00:00"/>
+  <date value="2026-12-18T09:12:08+00:00"/>
   <publisher value="Medizininformatik-Initiative"/>
   <contact>
     <name value="Medizininformatik-Initiative"/>
@@ -35,6 +35,7 @@
   <compose>
     <include>
       <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -43,6 +44,7 @@
     </include>
     <include>
       <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -51,6 +53,7 @@
     </include>
     <include>
       <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -59,6 +62,7 @@
     </include>
     <include>
       <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -67,6 +71,7 @@
     </include>
     <include>
       <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -75,6 +80,7 @@
     </include>
     <include>
       <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>
@@ -83,6 +89,7 @@
     </include>
     <include>
       <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <filter>
         <property value="concept"/>
         <op value="is-a"/>

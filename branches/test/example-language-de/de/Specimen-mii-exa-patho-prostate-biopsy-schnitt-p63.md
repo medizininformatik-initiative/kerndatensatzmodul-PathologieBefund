@@ -77,7 +77,7 @@ Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) ve
   "type" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "430856003",
       "display" : "Gewebeschnitt"
     }]
@@ -132,7 +132,7 @@ Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) ve
     "procedure" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "13269000",
         "display" : "Immunhistologische Färbung"
       }]
