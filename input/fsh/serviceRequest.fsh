@@ -370,6 +370,7 @@ InstanceOf: mii-pr-patho-problem-list-item
 Usage: #example
 Title: "MII EXA Patho Problem List Item 1"
 Description: "Problemlisteneintrag: maligne Neoplasie (aktuelles Problem)"
+* language = #de
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item|2027.0.0"
 * category[problem-list-item] = $cs-hl7-condition-category#problem-list-item
 * code = $sct#363346000 "Bösartige Neubildung"
@@ -380,6 +381,7 @@ InstanceOf: mii-pr-patho-problem-list-item
 Usage: #example
 Title: "MII EXA Patho Problem List Item 2"
 Description: "Problemlisteneintrag: maligne Neoplasie in der Vorgeschichte"
+* language = #de
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item|2027.0.0"
 * category[problem-list-item] = $cs-hl7-condition-category#problem-list-item
 * code = $sct#266987004 "Vorgeschichte: Bösartige Neubildung"
