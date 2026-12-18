@@ -366,8 +366,8 @@ In addition to the Diagnostic Report (`patho-diagnostic-report`) and one or more
 * insert Translation(type.coding[sct] ^definition, en-US, SNOMED CT coding for document type)
 
 * type.coding[sct].system 1.. MS
-* type.coding[sct] ^patternCoding.system = $SCT
-* type.coding[sct].system = $SCT (exactly)
+* type.coding[sct] ^patternCoding.system = $sct-no-ver
+* type.coding[sct].system = $sct-no-ver (exactly)
 * type.coding[sct] from mii-vs-patho-composition-type-snomed-ct (extensible)
 * type.coding[sct].code 1.. MS
 
@@ -391,7 +391,7 @@ In addition to the Diagnostic Report (`patho-diagnostic-report`) and one or more
 * insert Translation(category.coding[sct] ^definition, en-US, SNOMED CT coding for document category)
 
 // SCT Slice für Category
-* category.coding[sct].system = $SCT (exactly)
+* category.coding[sct].system = $sct-no-ver (exactly)
 * category.coding[sct] from mii-vs-patho-composition-type-snomed-ct (extensible)
 
 // IHE Slice ist bereits vererbt, nur Code setzen  
@@ -589,7 +589,7 @@ Description: "Example for MII_PR_Patho_Report"
 * result[microscopic-observations] = Reference(mii-exa-patho-micro-grouper-a)
 * result[diagnostic-conclusion] = Reference(mii-exa-patho-diagnostic-conclusion-grouper)
 * conclusion = "Mäßig differenziertes azinäres Adenokarzinom der Prostata, ISUP-Gradgruppe 2"
-* conclusionCode = $SCT#399490008  
+* conclusionCode = $sct-no-ver#399490008  
 * effectiveDateTime = "2021-06-01"
 // * issued = "2021-06-02T13:28:17.239+02:00"
 * media.link = Reference(mii-exa-patho-attached-image)
@@ -618,7 +618,7 @@ Description: "Pathologie-Befundbericht einer Prostatastanzbiopsie: azinäres Ade
 * result[microscopic-observations] = Reference(Observation/mii-exa-patho-micro-grouper-a)
 * result[diagnostic-conclusion] = Reference(Observation/mii-exa-patho-diagnostic-conclusion-grouper)
 * conclusion = "Gut differenziertes azinäres Adenokarzinom der Prostata, ISUP-Gradgruppe 1"
-* conclusionCode[sct] = $SCT#1525761000004109
+* conclusionCode[sct] = $sct-no-ver#1525761000004109
 * conclusionCode[icd10-gm] = $icd10gm|2021#C61 "Bösartige Neubildung der Prostata"
 * conclusionCode[icd-o-3] = $icd-o-3|2019#8140/3 "Adenokarzinom o.n.A."
 * effectiveDateTime = "2021-06-01"
@@ -752,7 +752,7 @@ Description: "Dokument (Composition) zum Prostata-Befundbericht mit Befundtext a
 * extension[document-version].valueString = "1"
 * status = #final
 * type.coding[XDS].code = #PATH
-* type.coding[sct] = $SCT#371528001 "Pathology report"
+* type.coding[sct] = $sct-no-ver#371528001 "Pathology report"
 * attester[legal].mode = #legal
 * attester[legal].party = Reference(Practitioner/mii-exa-patho-practitioner-765879)
 * section[patho-diagnostic-report].code = $LOINC#60567-5 "Comprehensive pathology report panel"

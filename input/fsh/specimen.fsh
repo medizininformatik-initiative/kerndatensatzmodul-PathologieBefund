@@ -131,17 +131,17 @@ Description: "Prostate tru-cut biopsy sample (specimen)"
 * accessionIdentifier
   * value = "E12345_21"
   * system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
-* type = $SCT#309134005 "Prostate tru-cut biopsy specimen"
+* type = $sct-no-ver#309134005 "Prostate tru-cut biopsy specimen"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * parent = Reference(Specimen/E12345_21)
 * request = Reference(mii-exa-patho-request)
 * collection
   * collector = Reference(Practitioner/mii-exa-patho-practitioner-2346545)
   * collectedDateTime = "2021-01-29T06:15:00Z"
-  * method = $SCT#301759007 "Tru-cut biopsy of prostate"
-  * bodySite = $SCT#716917000 "Right lateral middle peripheral zone of prostate"
+  * method = $sct-no-ver#301759007 "Tru-cut biopsy of prostate"
+  * bodySite = $sct-no-ver#716917000 "Right lateral middle peripheral zone of prostate"
 * container[+] 
-  * type = $SCT#434746001 "Specimen vial"
+  * type = $sct-no-ver#434746001 "Specimen vial"
   * additiveReference = Reference(mii-exa-patho-neutral-buffered-formalin)
 
 Instance: mii-exa-patho-he-stained-slide-prostate
@@ -177,15 +177,15 @@ Description: "HE-stained slide from Prostate tru-cut biopsy sample (specimen)"
 * accessionIdentifier
   * value = "E12345_21"
   * system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
-* type = $SCT#787150001 "Stained slide of tissue section"
+* type = $sct-no-ver#787150001 "Stained slide of tissue section"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * parent = Reference(mii-exa-patho-prostate-tru-cut-biopsy-sample)
 * request = Reference(mii-exa-patho-request)
 * collection
   * collector = Reference(Practitioner/mii-exa-patho-practitioner-2346545)
   * collectedDateTime = "2021-01-29T06:15:00Z"
-  * method = $SCT#301759007 "Tru-cut biopsy of prostate"
-  * bodySite = $SCT#716917000 "Right lateral middle peripheral zone of prostate"
+  * method = $sct-no-ver#301759007 "Tru-cut biopsy of prostate"
+  * bodySite = $sct-no-ver#716917000 "Right lateral middle peripheral zone of prostate"
 * processing[+].extension[temperaturbedingungen].valueRange
   * low
     * unit = "°C"
@@ -197,7 +197,7 @@ Description: "HE-stained slide from Prostate tru-cut biopsy sample (specimen)"
     * system = $UCUM
     * code = #Cel
     * value = 30
-* processing[=].procedure.coding[sct] = $SCT#40923002 "Tissue processing technique, routine, embed, cut and stain, per surgical specimen"
+* processing[=].procedure.coding[sct] = $sct-no-ver#40923002 "Tissue processing technique, routine, embed, cut and stain, per surgical specimen"
 * processing[=].procedure.extension.url = $fhir-narrative-link
 * processing[=].procedure.extension.valueUrl = "#bearbeitungsprozedur"
 * processing[+].extension[temperaturbedingungen].valueRange
@@ -211,16 +211,16 @@ Description: "HE-stained slide from Prostate tru-cut biopsy sample (specimen)"
     * system = $UCUM
     * code = #Cel
     * value = 30
-* processing[=].procedure.coding[sct] = $SCT#104210008 "Hematoxylin and eosin stain method"
+* processing[=].procedure.coding[sct] = $sct-no-ver#104210008 "Hematoxylin and eosin stain method"
 * processing[=].procedure.extension.url = $fhir-narrative-link
 * processing[=].procedure.extension.valueUrl = "#faerbung"
 * processing[=].additive[+] = Reference(mii-exa-patho-hematoxylin-stain)
 * processing[=].additive[+] = Reference(mii-exa-patho-eosin-y)
 * container[+] 
-  * type = $SCT#433466003 "Microscope slide"
+  * type = $sct-no-ver#433466003 "Microscope slide"
   * additiveReference = Reference(mii-exa-patho-microscope-slide-mounting-medium)
 * container[+]
-  * type = $SCT#433472003 "Microscope slide coverslip"
+  * type = $sct-no-ver#433472003 "Microscope slide coverslip"
   * additiveReference = Reference(mii-exa-patho-microscope-slide-mounting-medium)
 */
 
@@ -240,17 +240,17 @@ Description: "Einsendeprobe (Part) A: Prostatastanze aus der rechten lateralen p
 * identifier[=].system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht" //  (Typ nicht zu verwenden im Untersuchungsauftrag) - angehangen
 * accessionIdentifier.value = "E12345_21"
 * accessionIdentifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht" // (Accession identifier nicht zu verwenden im Untersuchungsauftrag) - angehangen
-* type = $SCT#309134005 "Prostate tru-cut biopsy specimen"
+* type = $sct-no-ver#309134005 "Prostate tru-cut biopsy specimen"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * request = Reference(mii-exa-patho-request)
 * collection.collector = Reference(Practitioner/mii-exa-patho-practitioner-2346545)
 * collection.collectedDateTime = "2021-01-29T06:15:00Z"
-* collection.method = $SCT#301759007 "Tru-cut biopsy of prostate"
-* collection.bodySite = $SCT#716917000 "Right lateral middle peripheral zone of prostate"
-* container.type = $SCT#434746001 "Specimen vial"
+* collection.method = $sct-no-ver#301759007 "Tru-cut biopsy of prostate"
+* collection.bodySite = $sct-no-ver#716917000 "Right lateral middle peripheral zone of prostate"
+* container.type = $sct-no-ver#434746001 "Specimen vial"
 * container.additiveReference = Reference(Substance/mii-exa-patho-neutral-buffered-formalin)
 * extension[feature].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature"
-* extension[feature].extension[type].valueCodeableConcept = $SCT#251597001 "Structure of right lateral lobe of prostate"
+* extension[feature].extension[type].valueCodeableConcept = $sct-no-ver#251597001 "Structure of right lateral lobe of prostate"
 * extension[feature].extension[type].url = "type"
 * extension[feature].extension[description].valueString = "Marked by red ink"
 * extension[feature].extension[description].url = "description"
@@ -269,20 +269,20 @@ Description: "Paraffinblock A1 aus der Prostatastanze A (Kind des Parts)"
 * identifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
 * accessionIdentifier.value = "E12345_21"
 * accessionIdentifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
-* type = $SCT|http://snomed.info/sct/11000274103#1201985008 "Gewebeblock-Probe"
+* type = $sct#1201985008 "Gewebeblock-Probe"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * parent = Reference(mii-exa-patho-prostate-tru-cut-biopsy-sample)
 * request = Reference(mii-exa-patho-request)
 * collection.collector = Reference(Practitioner/mii-exa-patho-practitioner-21234)
 * collection.collectedDateTime = "2021-01-29T06:15:00Z"
-* collection.method = $SCT#168126000 "Sample macroscopy"
-* collection.bodySite = $SCT#716917000 "Right lateral middle peripheral zone of prostate"
+* collection.method = $sct-no-ver#168126000 "Sample macroscopy"
+* collection.bodySite = $sct-no-ver#716917000 "Right lateral middle peripheral zone of prostate"
 * processing.extension[temperaturbedingungen].valueRange.low = 0 'Cel' "°C"
 * processing.extension[temperaturbedingungen].valueRange.high = 30 'Cel' "°C"
-* processing.procedure.coding[sct] = $SCT#787376009 "Preparation of formalin fixed paraffin embedded tissue specimen"
+* processing.procedure.coding[sct] = $sct-no-ver#787376009 "Preparation of formalin fixed paraffin embedded tissue specimen"
 //* processing.procedure.extension.url = "http://hl7.org/fhir/StructureDefinition/narrativeLink"
 //* processing.procedure.extension.valueUrl = "#bearbeitungsprozedur"
-* container.type = $SCT#434464009 "Tissue cassette"
+* container.type = $sct-no-ver#434464009 "Tissue cassette"
 * container.additiveReference = Reference(Substance/mii-exa-patho-paraffin)
 
 Instance: mii-exa-patho-prostate-biopsy-schnitt-HE
@@ -299,22 +299,22 @@ Description: "HE-gefärbter Schnitt aus Block A1"
 * identifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
 * accessionIdentifier.value = "E12345_21"
 * accessionIdentifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
-* type = $SCT|http://snomed.info/sct/11000274103#430856003 "Gewebeschnitt"
+* type = $sct#430856003 "Gewebeschnitt"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * parent = Reference(mii-exa-patho-prostate-biopsy-block)
 * request = Reference(mii-exa-patho-request)
 * collection.collector = Reference(Practitioner/mii-exa-patho-practitioner-2346545)
 * collection.collectedDateTime = "2021-01-29T06:15:00Z"
-* collection.method = $SCT#40923002 "Tissue processing technique, routine, embed, cut and stain, per surgical specimen"
-* collection.bodySite = $SCT#716917000 "Right lateral middle peripheral zone of prostate"
+* collection.method = $sct-no-ver#40923002 "Tissue processing technique, routine, embed, cut and stain, per surgical specimen"
+* collection.bodySite = $sct-no-ver#716917000 "Right lateral middle peripheral zone of prostate"
 * processing.extension[temperaturbedingungen].valueRange.low = 0 'Cel' "°C"
 * processing.extension[temperaturbedingungen].valueRange.high = 30 'Cel' "°C"
-* processing.procedure.coding[sct] = $SCT#104210008 "Hematoxylin and eosin stain method"
+* processing.procedure.coding[sct] = $sct-no-ver#104210008 "Hematoxylin and eosin stain method"
 //* processing.procedure.extension.url = "http://hl7.org/fhir/StructureDefinition/narrativeLink"
 //* processing.procedure.extension.valueUrl = "#faerbung"
 * processing.additive[0] = Reference(Substance/mii-exa-patho-hematoxylin-stain)
 * processing.additive[+] = Reference(Substance/mii-exa-patho-eosin-y)
-* container.type = $SCT#433466003 "Microscope slide"
+* container.type = $sct-no-ver#433466003 "Microscope slide"
 * container.additiveReference = Reference(Substance/mii-exa-patho-canadabalsam)
 
 Instance: mii-exa-patho-prostate-biopsy-schnitt-p63
@@ -331,21 +331,21 @@ Description: "p63-immunhistochemisch gefärbter Schnitt aus Block A1"
 * identifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
 * accessionIdentifier.value = "E12345_21"
 * accessionIdentifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
-* type = $SCT|http://snomed.info/sct/11000274103#430856003 "Gewebeschnitt"
+* type = $sct#430856003 "Gewebeschnitt"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * parent = Reference(mii-exa-patho-prostate-biopsy-block)
 * request = Reference(mii-exa-patho-request)
 * collection.collector = Reference(Practitioner/mii-exa-patho-practitioner-1234)
 * collection.collectedDateTime = "2021-01-29T06:15:00Z"
-* collection.method = $SCT#40923002 "Tissue processing technique, routine, embed, cut and stain, per surgical specimen"
-* collection.bodySite = $SCT#716917000 "Right lateral middle peripheral zone of prostate"
+* collection.method = $sct-no-ver#40923002 "Tissue processing technique, routine, embed, cut and stain, per surgical specimen"
+* collection.bodySite = $sct-no-ver#716917000 "Right lateral middle peripheral zone of prostate"
 * processing.extension[temperaturbedingungen].valueRange.low = 0 'Cel' "°C"
 * processing.extension[temperaturbedingungen].valueRange.high = 30 'Cel' "°C"
-* processing.procedure.coding[sct] = $SCT|http://snomed.info/sct/11000274103#13269000 "Immunhistologische Färbung"
+* processing.procedure.coding[sct] = $sct#13269000 "Immunhistologische Färbung"
 //* processing.procedure.extension.url = "http://hl7.org/fhir/StructureDefinition/narrativeLink"
 //* processing.procedure.extension.valueUrl = "#immunfaerbung"
 * processing.additive = Reference(Substance/mii-exa-patho-p63-immunostain)
-* container.type = $SCT#433466003 "Microscope slide"
+* container.type = $sct-no-ver#433466003 "Microscope slide"
 * container.additiveReference = Reference(Substance/mii-exa-patho-canadabalsam)
 
 Instance: mii-exa-patho-hematoxylin-stain
@@ -353,14 +353,14 @@ InstanceOf: $mii-bio-additive
 Usage: #example
 Title: "EXA MII Patho Hematoxylin-stain"
 Description: "Hematoxylin stain (substance)"
-* code.coding = $SCT#12710003 "Hematoxylin stain"
+* code.coding = $sct-no-ver#12710003 "Hematoxylin stain"
 
 Instance: mii-exa-patho-eosin-y
 InstanceOf: $mii-bio-additive
 Usage: #example
 Title: "EXA MII Patho Eosin Y"
 Description: "Eosin Y (substance)"
-* code.coding = $SCT#763042003 "Eosin Y"
+* code.coding = $sct-no-ver#763042003 "Eosin Y"
 
 Instance: mii-exa-patho-neutral-buffered-formalin
 InstanceOf: $mii-bio-additive
@@ -368,14 +368,14 @@ Usage: #example
 Title: "EXA MII Patho Neutral Buffered Formalin"
 Description: "Neutral buffered formalin (substance)"
 * language = #de
-* code.coding = $SCT|http://snomed.info/sct/11000274103#434162003 "Neutral gepuffertes Formalin"
+* code.coding = $sct#434162003 "Neutral gepuffertes Formalin"
 
 Instance: mii-exa-patho-microscope-slide-mounting-medium
 InstanceOf: $mii-bio-additive
 Usage: #example
 Title: "EXA MII Patho Microscope Slide Mounting Medium"
 Description: "Microscope slide mounting medium (substance)"
-* code.coding = $SCT#430862008 "Microscope slide mounting medium"
+* code.coding = $sct-no-ver#430862008 "Microscope slide mounting medium"
 
 Instance: mii-exa-patho-paraffin
 InstanceOf: $mii-bio-additive
@@ -383,14 +383,14 @@ Usage: #example
 Title: "EXA MII Patho Paraffin"
 Description: "Paraffin wax (substance)"
 * language = #de
-* code.coding = $SCT|http://snomed.info/sct/11000274103#311731000 "Paraffinwachs"
+* code.coding = $sct#311731000 "Paraffinwachs"
 
 Instance: mii-exa-patho-canadabalsam
 InstanceOf: $mii-bio-additive
 Usage: #example
 Title: "EXA MII Patho Canada Balsam"
 Description: "Canada balsam (substance)"
-* code.coding = $SCT#412582000 "Canada balsam"
+* code.coding = $sct-no-ver#412582000 "Canada balsam"
 
 Instance: mii-exa-patho-p63-immunostain
 InstanceOf: $mii-bio-additive
@@ -414,19 +414,19 @@ Title: "MII EXA Patho Prostate Body Structure"
 Description: "Lokalisation im Prostatektomie-Praeparat: rechte apikale periphere Zone, posterior, 15 mm proximal des Apex"
 * active = true
 * patient = Reference(Patient/mii-exa-patho-patient-12345)
-* location = $SCT#717007000 "Apical peripheral zone of prostate"
-* locationQualifier[+] = $SCT#24028007 "Right"
+* location = $sct-no-ver#717007000 "Apical peripheral zone of prostate"
+* locationQualifier[+] = $sct-no-ver#24028007 "Right"
 * description = "Rechte apikale periphere Zone der Prostata, posterior, 15 mm proximal des Apex"
 * extension[0].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-BodyStructure.includedStructure"
 * extension[0].extension[0].url = "structure"
-* extension[0].extension[0].valueCodeableConcept = $SCT#717007000 "Apical peripheral zone of prostate"
+* extension[0].extension[0].valueCodeableConcept = $sct-no-ver#717007000 "Apical peripheral zone of prostate"
 * extension[0].extension[1].url = "laterality"
-* extension[0].extension[1].valueCodeableConcept = $SCT#24028007 "Right"
+* extension[0].extension[1].valueCodeableConcept = $sct-no-ver#24028007 "Right"
 * extension[0].extension[2].url = "bodyLandmarkOrientation"
 * extension[0].extension[2].extension[0].url = "landmarkDescription"
-* extension[0].extension[2].extension[0].valueCodeableConcept = $SCT#68756004 "Structure of apex of prostate"
+* extension[0].extension[2].extension[0].valueCodeableConcept = $sct-no-ver#68756004 "Structure of apex of prostate"
 * extension[0].extension[2].extension[1].url = "surfaceOrientation"
-* extension[0].extension[2].extension[1].valueCodeableConcept = $SCT#255551008 "Posterior"
+* extension[0].extension[2].extension[1].valueCodeableConcept = $sct-no-ver#255551008 "Posterior"
 * extension[0].extension[2].extension[2].url = "distanceFromLandmark"
 * extension[0].extension[2].extension[2].extension[0].url = "value"
 * extension[0].extension[2].extension[2].extension[0].valueQuantity = 15 'mm' "mm"
@@ -449,16 +449,16 @@ Description: "Radikalprostatektomie-Praeparat als Einsendeprobe (Part)"
   * system = "https://pathologie.example-hospital.de/fhir/fn/befundbericht"
   * value = "E_25_311"
 * status = #available
-* type = $SCT#122725003 "Specimen from prostate obtained by radical prostatectomy"
+* type = $sct-no-ver#122725003 "Specimen from prostate obtained by radical prostatectomy"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * collection
   * collector = Reference(Practitioner/mii-exa-patho-practitioner-2346545)
   * collectedDateTime = "2025-02-05T10:00:00+01:00"
-  * method = $SCT#26294005 "Radical prostatectomy"
-  * bodySite = $SCT#41216001 "Prostate"
+  * method = $sct-no-ver#26294005 "Radical prostatectomy"
+  * bodySite = $sct-no-ver#41216001 "Prostate"
   * bodySite.extension[bodyStructure].valueReference = Reference(BodyStructure/mii-exa-patho-prostate-body-structure)
 * container
-  * type = $SCT#434746001 "Specimen vial"
+  * type = $sct-no-ver#434746001 "Specimen vial"
   * additiveReference = Reference(Substance/mii-exa-patho-neutral-buffered-formalin)
 * note.text = "Radikalprostatektomie-Praeparat, Tumorregion rechte apikale periphere Zone (posterior) markiert. In Formalin fixiert."
 
@@ -471,23 +471,23 @@ Title: "MII EXA Patho Left Breast Body Structure"
 Description: "Lokalisation im BET-Exzisionspraeparat: linke Mamma, unterer aeusserer Quadrant, 5 Uhr, 50 mm distal der Mamille"
 * active = true
 * patient = Reference(Patient/mii-exa-patho-patient-34545)
-* morphology = $SCT#82711006 "Infiltrating duct carcinoma"
+* morphology = $sct-no-ver#82711006 "Infiltrating duct carcinoma"
 * morphology.text = "Bioptisch gesichertes invasives Karzinom"
-* location = $SCT#110502005 "Lower outer quadrant of left breast"
-* locationQualifier[+] = $SCT#7771000 "Left"
+* location = $sct-no-ver#110502005 "Lower outer quadrant of left breast"
+* locationQualifier[+] = $sct-no-ver#7771000 "Left"
 * description = "5 x 3 x 3 cm, eine Draht- und eine Fadenmarkierung"
 * extension[0].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-BodyStructure.includedStructure"
 * extension[0].extension[0].url = "structure"
-* extension[0].extension[0].valueCodeableConcept = $SCT#110502005 "Lower outer quadrant of left breast"
+* extension[0].extension[0].valueCodeableConcept = $sct-no-ver#110502005 "Lower outer quadrant of left breast"
 * extension[0].extension[1].url = "laterality"
-* extension[0].extension[1].valueCodeableConcept = $SCT#7771000 "Left"
+* extension[0].extension[1].valueCodeableConcept = $sct-no-ver#7771000 "Left"
 * extension[0].extension[2].url = "bodyLandmarkOrientation"
 * extension[0].extension[2].extension[0].url = "landmarkDescription"
-* extension[0].extension[2].extension[0].valueCodeableConcept = $SCT#24142002 "Nipple structure"
+* extension[0].extension[2].extension[0].valueCodeableConcept = $sct-no-ver#24142002 "Nipple structure"
 * extension[0].extension[2].extension[1].url = "clockFacePosition"
-* extension[0].extension[2].extension[1].valueCodeableConcept = $SCT#260335000 "5 o'clock position"
+* extension[0].extension[2].extension[1].valueCodeableConcept = $sct-no-ver#260335000 "5 o'clock position"
 * extension[0].extension[2].extension[2].url = "surfaceOrientation"
-* extension[0].extension[2].extension[2].valueCodeableConcept = $SCT#46053002 "Distal"
+* extension[0].extension[2].extension[2].valueCodeableConcept = $sct-no-ver#46053002 "Distal"
 * extension[0].extension[2].extension[3].url = "distanceFromLandmark"
 * extension[0].extension[2].extension[3].extension[0].url = "value"
 * extension[0].extension[2].extension[3].extension[0].valueQuantity = 50 'mm' "mm"
@@ -510,31 +510,31 @@ Description: "BET-Exzisionspraeparat der linken Mamma als Einsendeprobe (Part), 
   * system = "https://pathologie.example-hospital.de/fhir/fn/befundbericht"
   * value = "E_25_210"
 * status = #available
-* type = $SCT#397199005 "Specimen from breast obtained by excision"
+* type = $sct-no-ver#397199005 "Specimen from breast obtained by excision"
 * subject = Reference(Patient/mii-exa-patho-patient-34545)
 * request = Reference(mii-exa-patho-request)
 * extension[0].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature"
 * extension[0].extension[0].url = "type"
-* extension[0].extension[0].valueCodeableConcept = $SCT#735083009 "Part of left breast"
+* extension[0].extension[0].valueCodeableConcept = $sct-no-ver#735083009 "Part of left breast"
 * extension[0].extension[1].url = "description"
 * extension[0].extension[1].valueString = "Praeoperative radiologische Drahtmarkierung der Biopsiestelle"
 * extension[1].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature"
 * extension[1].extension[0].url = "type"
-* extension[1].extension[0].valueCodeableConcept = $SCT#3680001000004109 "Anterior surgical margin"
+* extension[1].extension[0].valueCodeableConcept = $sct-no-ver#3680001000004109 "Anterior surgical margin"
 * extension[1].extension[1].url = "description"
 * extension[1].extension[1].valueString = "Fadenmarkierung lang anterior"
 * extension[2].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature"
 * extension[2].extension[0].url = "type"
-* extension[2].extension[0].valueCodeableConcept = $SCT#880001000004108 "Distal surgical margin"
+* extension[2].extension[0].valueCodeableConcept = $sct-no-ver#880001000004108 "Distal surgical margin"
 * extension[2].extension[1].url = "description"
 * extension[2].extension[1].valueString = "Fadenmarkierung 2x kurz distal"
 * collection
   * collector = Reference(Practitioner/mii-exa-patho-practitioner-2346545)
   * collectedDateTime = "2025-02-05T10:00:00+01:00"
-  * method = $SCT#237371007 "Wide local excision of breast lesion"
-  * bodySite = $SCT#33564002 "Structure of lower outer quadrant of breast"
+  * method = $sct-no-ver#237371007 "Wide local excision of breast lesion"
+  * bodySite = $sct-no-ver#33564002 "Structure of lower outer quadrant of breast"
   * bodySite.extension[bodyStructure].valueReference = Reference(BodyStructure/mii-exa-patho-left-breast-body-structure)
 * container
-  * type = $SCT#434746001 "Specimen vial"
+  * type = $sct-no-ver#434746001 "Specimen vial"
   * additiveReference = Reference(Substance/mii-exa-patho-neutral-buffered-formalin)
 * note.text = "BET-Exzisionspraeparat Mamma links, unterer aeusserer Quadrant, 5 Uhr, 50 mm von der Mamille. Drahthaekchen und zwei Fadenmarkierungen."
