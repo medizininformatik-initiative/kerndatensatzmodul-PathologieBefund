@@ -259,6 +259,7 @@ Instance: mii-exa-patho-prostate-biopsy-block
 InstanceOf: mii-pr-patho-specimen
 Usage: #example
 Description: "Paraffinblock A1 aus der Prostatastanze A (Kind des Parts)"
+* language = #de
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * status = #available
 * text.status = #additional
@@ -288,6 +289,7 @@ Instance: mii-exa-patho-prostate-biopsy-schnitt-HE
 InstanceOf: mii-pr-patho-specimen
 Usage: #example
 Description: "HE-gefärbter Schnitt aus Block A1"
+* language = #de
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * status = #available
 * text.status = #additional
@@ -319,6 +321,7 @@ Instance: mii-exa-patho-prostate-biopsy-schnitt-p63
 InstanceOf: mii-pr-patho-specimen
 Usage: #example
 Description: "p63-immunhistochemisch gefärbter Schnitt aus Block A1"
+* language = #de
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * status = #available
 * text.status = #additional
@@ -364,6 +367,7 @@ InstanceOf: $mii-bio-additive
 Usage: #example
 Title: "EXA MII Patho Neutral Buffered Formalin"
 Description: "Neutral buffered formalin (substance)"
+* language = #de
 * code.coding = $SCT#434162003 "Neutral gepuffertes Formalin"
 
 Instance: mii-exa-patho-microscope-slide-mounting-medium
@@ -378,6 +382,7 @@ InstanceOf: $mii-bio-additive
 Usage: #example
 Title: "EXA MII Patho Paraffin"
 Description: "Paraffin wax (substance)"
+* language = #de
 * code.coding = $SCT#311731000 "Paraffinwachs"
 
 Instance: mii-exa-patho-canadabalsam
