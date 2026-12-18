@@ -333,6 +333,7 @@ Instance: mii-exa-patho-diagnostic-conclusion-1
 InstanceOf: mii-pr-patho-finding
 Usage: #example
 Description: "Diagnostische Schlussfolgerung: Morphologie nach ICD-O-3 (8140/3 Adenokarzinom o.n.A.)"
+* language = #de
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding|2027.0.0"
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22637-3
