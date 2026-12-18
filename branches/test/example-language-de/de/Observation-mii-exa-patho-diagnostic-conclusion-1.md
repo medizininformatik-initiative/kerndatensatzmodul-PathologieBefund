@@ -54,6 +54,7 @@ Profil: [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.md) vers
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "8140/3",
       "display" : "Adenokarzinom o.n.A."
     }],

@@ -147,6 +147,7 @@ Gut differenziertes azinäres Adenokarzinom der Prostata, ISUP-Gradgruppe 1
   {
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "8140/3",
       "display" : "Adenokarzinom o.n.A."
     }]
