@@ -29,6 +29,7 @@ Profile: [MII PR Biobank Substance Additiv](https://medizininformatik-initiative
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103",
       "code" : "311731000",
       "display" : "Paraffinwachs"
     }]

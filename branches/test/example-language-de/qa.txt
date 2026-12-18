@@ -1,9 +1,9 @@
 MII_IG_Modul_Patho : Validation Results
 =========================================
 
-err = 6, warn = 377, info = 564, broken links = 0
-IG Publisher Version: 3.0.11
-Generated Fri Dec 18 08:47:58 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-patho)
+err = 3, warn = 378, info = 564, broken links = 0
+IG Publisher Version: 3.0.11 Out of date - current version is null
+Generated Fri Dec 18 08:57:26 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-patho)
  Build Errors : 0 / 6 / 0
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/BodyStructure-mii-exa-patho-left-breast-body-structure : 0 / 0 / 18
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/BodyStructure-mii-exa-patho-prostate-body-structure : 0 / 0 / 13
@@ -41,9 +41,9 @@ Generated Fri Dec 18 08:47:58 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Practitioner-mii-exa-patho-practitioner-765879 : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/ServiceRequest-mii-exa-patho-request : 0 / 1 / 5
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-breast-resection-sample : 0 / 5 / 17
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-block : 1 / 4 / 17
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE : 1 / 4 / 17
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63 : 2 / 3 / 16
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-block : 0 / 4 / 17
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE : 0 / 4 / 17
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63 : 1 / 4 / 16
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-resection-sample : 0 / 5 / 11
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample : 0 / 5 / 12
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/StructureDefinition-mii-lm-patho-logical-model : 0 / 198 / 4
@@ -452,7 +452,6 @@ INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.language: Re
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.identifier[0].system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.accessionIdentifier.system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
-ERROR: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.type.coding[0].display: Wrong Display Name 'Gewebeblock-Probe' for http://snomed.info/sct#1201985008. There are no valid display names found for language(s) 'de'. Default display is 'Tissue block specimen'
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.collection.method.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#168126000 for language(s) 'de'. The display is 'Sample macroscopy' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.collection.bodySite.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-block: Specimen.collection.bodySite.coding[0]: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
@@ -475,7 +474,6 @@ INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.languag
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.identifier[0].system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.accessionIdentifier.system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
-ERROR: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.type.coding[0].display: Wrong Display Name 'Gewebeschnitt' for http://snomed.info/sct#430856003. There are no valid display names found for language(s) 'de'. Default display is 'Tissue section'
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.collection.method.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#40923002 for language(s) 'de'. The display is 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.collection.bodySite.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE: Specimen.collection.bodySite.coding[0]: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
@@ -498,13 +496,13 @@ INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.langua
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.identifier[0].system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.accessionIdentifier.system: URL-Wert 'https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht' löst nicht auf
-ERROR: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.type.coding[0].display: Wrong Display Name 'Gewebeschnitt' for http://snomed.info/sct#430856003. There are no valid display names found for language(s) 'de'. Default display is 'Tissue section'
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.collection.method.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#40923002 for language(s) 'de'. The display is 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.collection.bodySite.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
 WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.collection.bodySite.coding[0]: There are no valid display names found for the code http://snomed.info/sct#716917000 for language(s) 'de'. The display is 'Right lateral middle peripheral zone of prostate' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].extension[0].value.ofType(Range).low: Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].extension[0].value.ofType(Range).high: Reference to experimental CodeSystem http://unitsofmeasure.org|
 ERROR: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].procedure.coding[0].display: Wrong Display Name 'Immunhistologische Färbung' for http://snomed.info/sct#13269000. There are no valid display names found for language(s) 'de'. Default display is 'Immunocytochemical stain'
+WARNING: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.processing[0].procedure.coding[0].version: The code system 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20261201' for the versionless include in the ValueSet include is different to the one in the value ('http://snomed.info/sct/11000274103')
 INFORMATION: Specimen/mii-exa-patho-prostate-biopsy-schnitt-p63: Specimen.container[0].type.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#433466003 for language(s) 'de'. The display is 'Microscope slide' which is a valid display for the default language
 INFORMATION: Coding.display: Unused 'en' translation 'Gewebeschnitt' -> 'Tissue section'
 INFORMATION: Coding.display: Unused 'en' translation 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen (procedure)' -> 'Tissue processing technique, routine, embed, cut and stain, per surgical specimen (procedure)'
