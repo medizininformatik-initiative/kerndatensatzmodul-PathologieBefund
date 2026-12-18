@@ -341,7 +341,7 @@ Description: "Diagnostische Schlussfolgerung: Morphologie nach ICD-O-3 (8140/3 A
 * code = $LOINC#59847-4 //"Histology and Behavior ICD-O-3 Cancer"
 //* code.extension.url = "http://hl7.org/fhir/StructureDefinition/narrativeLink" 
 //* code.extension.valueUrl = "#diagnostic-conclusion-icdo-3-key"
-* valueCodeableConcept = $icd-o-3#8140/3 "Adenokarzinom o.n.A."
+* valueCodeableConcept = $icd-o-3|2019#8140/3 "Adenokarzinom o.n.A."
 * valueCodeableConcept.text = "Adenokarzinom o.n.A."
 
 
