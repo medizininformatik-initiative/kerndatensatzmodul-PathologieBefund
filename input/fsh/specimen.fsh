@@ -269,7 +269,7 @@ Description: "Paraffinblock A1 aus der Prostatastanze A (Kind des Parts)"
 * identifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
 * accessionIdentifier.value = "E12345_21"
 * accessionIdentifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
-* type = $SCT#1201985008 "Gewebeblock-Probe"
+* type = $SCT|http://snomed.info/sct/11000274103#1201985008 "Gewebeblock-Probe"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * parent = Reference(mii-exa-patho-prostate-tru-cut-biopsy-sample)
 * request = Reference(mii-exa-patho-request)
@@ -299,7 +299,7 @@ Description: "HE-gefärbter Schnitt aus Block A1"
 * identifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
 * accessionIdentifier.value = "E12345_21"
 * accessionIdentifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
-* type = $SCT#430856003 "Gewebeschnitt"
+* type = $SCT|http://snomed.info/sct/11000274103#430856003 "Gewebeschnitt"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * parent = Reference(mii-exa-patho-prostate-biopsy-block)
 * request = Reference(mii-exa-patho-request)
@@ -331,7 +331,7 @@ Description: "p63-immunhistochemisch gefärbter Schnitt aus Block A1"
 * identifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
 * accessionIdentifier.value = "E12345_21"
 * accessionIdentifier.system = "https://pathologie.klinikum-karlsruhe.de/fhir/fn/befundbericht"
-* type = $SCT#430856003 "Gewebeschnitt"
+* type = $SCT|http://snomed.info/sct/11000274103#430856003 "Gewebeschnitt"
 * subject = Reference(Patient/mii-exa-patho-patient-12345)
 * parent = Reference(mii-exa-patho-prostate-biopsy-block)
 * request = Reference(mii-exa-patho-request)
@@ -341,7 +341,7 @@ Description: "p63-immunhistochemisch gefärbter Schnitt aus Block A1"
 * collection.bodySite = $SCT#716917000 "Right lateral middle peripheral zone of prostate"
 * processing.extension[temperaturbedingungen].valueRange.low = 0 'Cel' "°C"
 * processing.extension[temperaturbedingungen].valueRange.high = 30 'Cel' "°C"
-* processing.procedure.coding[sct] = $SCT#13269000 "Immunhistologische Färbung"
+* processing.procedure.coding[sct] = $SCT|http://snomed.info/sct/11000274103#13269000 "Immunhistologische Färbung"
 //* processing.procedure.extension.url = "http://hl7.org/fhir/StructureDefinition/narrativeLink"
 //* processing.procedure.extension.valueUrl = "#immunfaerbung"
 * processing.additive = Reference(Substance/mii-exa-patho-p63-immunostain)
@@ -368,7 +368,7 @@ Usage: #example
 Title: "EXA MII Patho Neutral Buffered Formalin"
 Description: "Neutral buffered formalin (substance)"
 * language = #de
-* code.coding = $SCT#434162003 "Neutral gepuffertes Formalin"
+* code.coding = $SCT|http://snomed.info/sct/11000274103#434162003 "Neutral gepuffertes Formalin"
 
 Instance: mii-exa-patho-microscope-slide-mounting-medium
 InstanceOf: $mii-bio-additive
@@ -383,7 +383,7 @@ Usage: #example
 Title: "EXA MII Patho Paraffin"
 Description: "Paraffin wax (substance)"
 * language = #de
-* code.coding = $SCT#311731000 "Paraffinwachs"
+* code.coding = $SCT|http://snomed.info/sct/11000274103#311731000 "Paraffinwachs"
 
 Instance: mii-exa-patho-canadabalsam
 InstanceOf: $mii-bio-additive
