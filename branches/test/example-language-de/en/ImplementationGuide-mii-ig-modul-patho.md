@@ -58,7 +58,7 @@
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "info@medizininformatik-initiative.de"
+        "value" : "thimo-andre.hoelter@charite.de"
       }]
     }
   },
@@ -196,6 +196,7 @@
       "value" : "info@medizininformatik-initiative.de"
     }]
   }],
+  "description" : "Implementierungsleitfaden für das Modul Pathologie-Befund des Kerndatensatzes der Medizininformatik-Initiative.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -103,7 +103,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-patho-spec
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "info@medizininformatik-initiative.de"
+        "value" : "thimo-andre.hoelter@charite.de"
       }]
     }
   },

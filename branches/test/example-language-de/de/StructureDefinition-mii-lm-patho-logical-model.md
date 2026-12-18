@@ -113,7 +113,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-patho
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "info@medizininformatik-initiative.de"
+        "value" : "thimo-andre.hoelter@charite.de"
       }]
     }
   },

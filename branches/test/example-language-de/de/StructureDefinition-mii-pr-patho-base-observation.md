@@ -133,7 +133,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-patho
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "info@medizininformatik-initiative.de"
+        "value" : "thimo-andre.hoelter@charite.de"
       }]
     }
   },

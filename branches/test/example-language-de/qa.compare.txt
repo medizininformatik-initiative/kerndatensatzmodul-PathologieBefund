@@ -1,7 +1,7 @@
 MII_IG_Modul_Patho : Validation Results
 =========================================
 
-err = 6, warn = 389, info = 3896, broken links = 0
+err = 5, warn = 389, info = 3896, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.patho#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-patho)
  Build Errors : 1 / 8 / 0
@@ -15,7 +15,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Encounter-mii-exa-patho-encounter-12345 : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Encounter-mii-exa-patho-encounter-34555 : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Encounter-mii-exa-patho-encounter-87687 : 0 / 0 / 4
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/ImplementationGuide-mii-ig-modul-patho : 1 / 4 / 83
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/ImplementationGuide-mii-ig-modul-patho : 0 / 4 / 83
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/List-mii-exa-patho-active-problems-list : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/List-mii-exa-patho-history-of-present-illness : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Media-mii-exa-patho-attached-image : 0 / 0 / 2
@@ -438,7 +438,6 @@ INFORMATION: ImplementationGuide/mii-ig-modul-patho: ImplementationGuide.extensi
 INFORMATION: ImplementationGuide/mii-ig-modul-patho: ImplementationGuide.extension[13]: Dieses Element stimmt mit keinem bekannten Slicedefined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|3.0.0-ballot überein.
 INFORMATION: ImplementationGuide/mii-ig-modul-patho: ImplementationGuide.extension[14]: Dieses Element stimmt mit keinem bekannten Slicedefined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|3.0.0-ballot überein.
 INFORMATION: ImplementationGuide/mii-ig-modul-patho: ImplementationGuide.extension[15]: Dieses Element stimmt mit keinem bekannten Slicedefined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|3.0.0-ballot überein.
-ERROR: ImplementationGuide/mii-ig-modul-patho: ImplementationGuide: ImplementationGuide.description: mindestens erforderlich = 1, aber nur gefunden 0
 INFORMATION: ImplementationGuide/mii-ig-modul-patho: ImplementationGuide.extension[2]: Dieses Element stimmt mit keinem bekannten Slicedefined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide|3.0.0-ballot überein.
 INFORMATION: ImplementationGuide/mii-ig-modul-patho: ImplementationGuide.extension[3]: Dieses Element stimmt mit keinem bekannten Slicedefined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide|3.0.0-ballot überein.
 INFORMATION: ImplementationGuide/mii-ig-modul-patho: ImplementationGuide.extension[11]: Dieses Element stimmt mit keinem bekannten Slicedefined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide|3.0.0-ballot überein.
