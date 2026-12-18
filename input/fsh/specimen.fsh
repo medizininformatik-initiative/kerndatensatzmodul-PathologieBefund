@@ -436,6 +436,7 @@ InstanceOf: mii-pr-patho-specimen
 Usage: #example
 Title: "MII EXA Patho Prostate Resection Sample"
 Description: "Radikalprostatektomie-Praeparat als Einsendeprobe (Part)"
+* language = #de
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * identifier[+]
   * type = $v2-0203#PLAC
@@ -497,6 +498,7 @@ InstanceOf: mii-pr-patho-specimen
 Usage: #example
 Title: "MII EXA Patho Breast Resection Sample"
 Description: "BET-Exzisionspraeparat der linken Mamma als Einsendeprobe (Part), mit Draht- und Fadenmarkierungen"
+* language = #de
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
 * identifier[+]
   * type = $v2-0203#PLAC
