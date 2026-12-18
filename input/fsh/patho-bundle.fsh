@@ -10,6 +10,7 @@ Das Profil verwendet `Bundle.type` = “document” und einen persistenten, eind
 Das Bundle enthält eine Signatur.
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * insert Translation(^title, de-DE, MII PR Patho Bundle)
 * insert Translation(^title, en-US, MII PR Patho Bundle)

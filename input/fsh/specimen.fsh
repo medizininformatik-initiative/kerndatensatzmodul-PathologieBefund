@@ -9,6 +9,7 @@ Ihm liegt das Domänen-Analyse-Modell von HL7 (HL7_DAM_SPECIMEN_R2_INFORM_2019AP
 Proben werden in verschiedenen Profilen referenziert. Im "PathologieBefund" und in den "Einzelbeobachtungen" der Grouper für Makroskopie und Diagnostische Schlussfolgerungen sollten die Proben des Eingangs (Parts), in den "Einzelbeobachtungen" des Mikroskopie-Groupers die Proben der gefärbten Gewebsschnitt-Ebene referenziert werden.
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * insert Translation(^title, de-DE, MII PR Patho Probe)
 * insert Translation(^title, en-US, MII PR Patho Specimen)

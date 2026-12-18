@@ -8,6 +8,7 @@ Description: """
 Mit dem Profil **MII PR Patho Attached Image** der Ressource Media wird  die Beschreibung von in den Befund, d.h. den [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.html), eingebetteten Bildern vorgenommen. Um Bilder in [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.html) einzubinden, muss auf eine Referenz zu einer ImagingStudy zurückgegriffen werden. Das vorliegende Profil sollte vorzugsweise nur zur "Illustration" eines Pathologiebefundberichts verwendet werden.
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * insert Translation(^title, de-DE, MII PR Patho Angefügtes Bild)
 * insert Translation(^title, en-US, MII PR Patho Attached Image)

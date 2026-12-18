@@ -15,6 +15,7 @@ Falls der Beobachtungsberichtsabschnitt mehrere Eingangspräparate (Proben) bein
 Auflistung und Erklärung der FHIR-Elemente siehe **(abstract) MII PR Patho Section Grouper**.
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * insert Translation(^title, de-DE, MII PR Patho Intraoperative Grouper)
 * insert Translation(^title, en-US, MII PR Patho Intraoperative Grouper)
@@ -66,6 +67,7 @@ Falls der Beobachtungsberichtsabschnitt mehrere Eingangspräparate (Proben) bein
 Auflistung und Erklärung der FHIR-Elemente siehe [MII PR Patho Section Grouper](StructureDefinition-mii-pr-patho-section-grouper.html).
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * insert Translation(^title, de-DE, MII PR Patho Macroscopic Grouper)
 * insert Translation(^title, en-US, MII PR Patho Macroscopic Grouper)
@@ -155,6 +157,7 @@ Falls der Beobachtungsberichtsabschnitt mehrere Eingangspräparate (Proben) bein
 Auflistung und Erklärung der FHIR-Elemente siehe [MII PR Patho Section Grouper](StructureDefinition-mii-pr-patho-section-grouper.html).
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * insert Translation(^title, de-DE, MII PR Patho Microscopic Grouper)
 * insert Translation(^title, en-US, MII PR Patho Microscopic Grouper)
@@ -235,6 +238,7 @@ Falls der Beobachtungsberichtsabschnitt mehrere Eingangspräparate (Proben) bein
 Auflistung und Erklärung der FHIR-Elemente siehe **(abstract) MII PR Patho Section Grouper**.
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * insert Translation(^title, de-DE, MII PR Patho Additional Specified Grouper)
 * insert Translation(^title, en-US, MII PR Patho Additional Specified Grouper)
@@ -286,6 +290,7 @@ Falls der Beobachtungsberichtsabschnitt mehrere Eingangspräparate (Proben) bein
 Auflistung und Erklärung der FHIR-Elemente siehe **(abstract) MII PR Patho Section Grouper**.
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * insert Translation(^title, de-DE, MII PR Patho Diagnostic Conclusion Grouper)
 * insert Translation(^title, en-US, MII PR Patho Diagnostic Conclusion Grouper)

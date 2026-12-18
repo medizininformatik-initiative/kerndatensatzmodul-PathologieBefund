@@ -15,6 +15,7 @@ Das Profil **MII PR Patho Finding** der Ressource Observation bildet als `hasMem
 Für spezifische Observation-Konstrukte, speziell aus dem Bereich des onkologischen Basisdatensatzes oBDS (TNM, Histologischer Tumortyp, etc.), kann auch auf Observation-Profile des [MII Erweiterungsmoduls Onkologie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-onkologie/) zurückgegriffen werden. Für Beobachtungen an immunhistochemischen Färbungen, in-situ-Hybridisierungen, PCR-Tests, Methylierungs-Tests und NGS-Untersuchungen sollten Observation-Profile des [MII Erweiterungsmoduls Molekulares Tumorboard](https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/) bzw. des [MII Erweiterungsmoduls Molekulargenetischer Befundbericht](https://medizininformatik-initiative.github.io/kerndatensatzmodul-GenetischeTests/) genutzt werden.
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * insert Translation(^title, de-DE, MII PR Patho Befund)
 * insert Translation(^title, en-US, MII PR Patho Finding)

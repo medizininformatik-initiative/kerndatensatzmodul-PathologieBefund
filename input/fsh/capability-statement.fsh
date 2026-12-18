@@ -3,6 +3,7 @@ InstanceOf: CapabilityStatement
 Usage: #definition
 * insert SP_Publisher
 * insert Version
+* insert CRMICapabilityStatement
 * name = "MII_CPS_Patho_Capability_Statement"
 * title = "MII CPS Patho Capability Statement"
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/CapabilityStatement/mii-cps-patho-capability-statement"

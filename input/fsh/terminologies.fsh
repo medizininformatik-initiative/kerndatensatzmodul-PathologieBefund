@@ -6,6 +6,7 @@ Id: mii-vs-patho-collection-method-snomed-ct
 Title: "MII VS Patho Collection Method [SNOMED CT]"
 Description: "ValueSet for the clinical collection method"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 * include codes from system $sct where concept is-a #118292001
 // Specimen Collection 17636008 or Removal 118292001? 
@@ -15,6 +16,7 @@ Id: mii-vs-patho-container-type-snomed-ct
 Title: "MII VS Patho Container Type [SNOMED CT]"
 Description: "ValueSet for container type based on IHE PaLM's ContainerEntityClassType ValueSet"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 * $sct#434746001 "Specimen vial"
 * $sct#434464009 "Tissue cassette"
@@ -32,6 +34,7 @@ Id: mii-vs-patho-processing-procedure-snomed-ct
 Title: "MII VS Patho Processing Procedure [SNOMED CT]"
 Description: "Specimen processing procedure"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 * include codes from system $sct where concept is-a #108252007
 
@@ -43,6 +46,7 @@ Id: mii-vs-patho-media-modality-snomed-ct
 Title: "MII VS Patho Media Modality [SNOMED CT]"
 Description: "ValueSet with some of the main Media.modalities needed in the pathological scope"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 * $sct#706821004 "Scanner"
 * $sct#706582001 "Microscope camera"
@@ -58,6 +62,7 @@ Id: mii-vs-patho-composition-type-snomed-ct
 Title: "MII VS Patho Composition Type [Snomed CT]"
 Description: "ValueSet for the types a pathology Composition can have"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 /* Codes des alten Valuesets [LOINC]
 * $LOINC#18743-5 "Autopsy report"
@@ -75,6 +80,7 @@ Id: mii-vs-patho-report-category-hl7
 Title: "MII VS Patho Report Category HL7"
 Description: "ValueSet for the categorization of Pathology Report documents"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 * ^experimental = false
 * $v2-0074#CP "Cytopathology"
@@ -88,6 +94,7 @@ Id: mii-vs-patho-report-code-loinc
 Title: "MII VS Patho Report Code [LOINC]"
 Description: "ValueSet for the report type codes of pathology DiagnosticReports"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 * $LOINC#60568-3 "Pathology Synoptic report"
 * $LOINC#11526-1 "Pathology study"
@@ -106,6 +113,7 @@ Id: mii-vs-patho-service-request-code
 Title: "MII VS Patho Service Request Code"
 Description: "ValueSet for a preferred set of ServiceRequest codes"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 * include codes from system $sct where concept descendent-of #108252007 "Laboratory procedure (procedure)"
 * include codes from system http://loinc.org where
@@ -137,6 +145,7 @@ Id: mii-vs-patho-problem-list-snomed-ct
 Title: "MII VS Patho Problem List [SNOMED CT]"
 Description: "ValueSet containing the recommended vocabulary for describing problems, according to the IHE Patient Care Coordination Technical Framework (Vol. 2)"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 * include codes from system $sct where concept is-a #64572001 "Disease (disorder)" // Condition
 * include codes from system $sct where concept is-a #418799008 "Finding reported by subject or history provider (finding)" // Symptom
@@ -154,6 +163,7 @@ Id: mii-vs-patho-section-types-loinc
 Title: "MII VS Patho Section Types [LOINC]"
 Description: "ValueSet for IHE PaLM APSR's section types"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 * $LOINC#83321-0 "Pathology report intraoperative observation in Specimen Document" //Intraoperative Observation Section
 * $LOINC#22634-0 "Pathology report gross observation" //Macroscopic Observation Section //24419-4 "Pathology report gross observation"
@@ -167,6 +177,7 @@ Id: mii-vs-patho-all-loinc
 Title: "MII VS Patho All [LOINC]"
 Description: "ValueSet for general LOINC VS binding"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 * include codes from system $LOINC
 
@@ -178,6 +189,7 @@ Id: mii-vs-patho-composition-type-kdl
 Title: "MII VS Patho Composition Type KDL"
 Description: "ValueSet for the categorization of Pathology Report documents"
 * insert PR_CS_VS_Version
+* insert CRMIValueSet
 * insert Publisher
 * http://dvmd.de/fhir/CodeSystem/kdl#PT080102 "Histologiebefund"
 * http://dvmd.de/fhir/CodeSystem/kdl#PT130102 "Molekularpathologiebefund"

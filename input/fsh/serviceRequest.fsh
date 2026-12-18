@@ -11,6 +11,7 @@ Das Profil **MII PR Patho Service Request** der Ressource [ServiceRequest](http:
 Ein Untersuchungsauftrag ist immer an eine (oder mehrere) Probe(n) gebunden, zu denen detaillierte Beschreibungen des Einsenders vorliegen können. Ein Untersuchungsauftrag begründet in der Regel einen Fall (Einsendung, "Accession") der Pathologieeinrichtung. Wenn eine `ServiceRequest.requisition` vorliegt, bildet diese in der Regel den Fall (Einsendung, Accession). Durch die den Untersuchungsauftrag abarbeitende Pathologieeinrichtung kann eine Zusammenfassung oder Aufteilung von Untersuchungsanträgen entsprechend den laborinternen Erfordernissen zu einem Fall oder mehreren Fällen erfolgen.
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * insert Translation(^title, de-DE, MII PR Patho Untersuchungsauftrag)
 * insert Translation(^title, en-US, MII PR Patho Service Request)
@@ -217,6 +218,7 @@ Description: """
 Das Profil **MII PR Patho Problem List Item** der Resource Condition stellt die einzelnen Listeneinträge der Profile **MII PR Patho Active Problems** und **MII PR Patho History of Present Illness** dar.
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * ^description.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"
 * ^description.extension[=].extension[+].url = "lang"
@@ -256,6 +258,7 @@ Das Profil **MII PR Patho Active Problems** der Ressource [List](http://hl7.org/
 Die einzelnen Erkrankungen/Fragestellungen können mithilfe des Profils [MII PR Patho Problem List Item](StructureDefinition-mii-pr-patho-problem-list-item.html) dargestellt werden.
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * ^description.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"
 * ^description.extension[=].extension[+].url = "lang"
@@ -292,6 +295,7 @@ Das Profil **MII PR Patho History of Present Illness** der Resource [List](http:
 Die einzelnen Erkrankungen/Probleme können mithilfe des Profils [MII PR Patho Problem List Item](StructureDefinition-mii-pr-patho-problem-list-item.html) dargestellt werden.
 """
 * insert PR_CS_VS_Version
+* insert CRMIProfile
 * insert Publisher
 * ^description.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"
 * ^description.extension[=].extension[+].url = "lang"
