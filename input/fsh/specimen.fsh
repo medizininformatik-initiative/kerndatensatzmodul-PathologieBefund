@@ -455,7 +455,7 @@ Description: "Radikalprostatektomie-Praeparat als Einsendeprobe (Part)"
 * collection
   * collector = Reference(Practitioner/mii-exa-patho-practitioner-2346545)
   * collectedDateTime = "2025-02-05T10:00:00+01:00"
-  * method = $sct-no-ver#26294005 "Radical prostatectomy"
+  * method = $sct#26294005 "Radikale Prostatektomie"
   * bodySite = $sct-no-ver#41216001 "Prostate"
   * bodySite.extension[bodyStructure].valueReference = Reference(BodyStructure/mii-exa-patho-prostate-body-structure)
 * container
@@ -532,7 +532,7 @@ Description: "BET-Exzisionspraeparat der linken Mamma als Einsendeprobe (Part), 
 * collection
   * collector = Reference(Practitioner/mii-exa-patho-practitioner-2346545)
   * collectedDateTime = "2025-02-05T10:00:00+01:00"
-  * method = $sct-no-ver#237371007 "Wide local excision of breast lesion"
+  * method = $sct#237371007 "Breite lokale Exzision einer Brustläsion"
   * bodySite = $sct-no-ver#33564002 "Structure of lower outer quadrant of breast"
   * bodySite.extension[bodyStructure].valueReference = Reference(BodyStructure/mii-exa-patho-left-breast-body-structure)
 * container
