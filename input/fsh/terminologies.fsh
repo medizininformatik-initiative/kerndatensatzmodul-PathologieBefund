@@ -7,7 +7,7 @@ Title: "MII VS Patho Collection Method [SNOMED CT]"
 Description: "ValueSet for the clinical collection method"
 * insert PR_CS_VS_Version
 * insert Publisher
-* include codes from system $SCT where concept is-a #118292001
+* include codes from system $sct where concept is-a #118292001
 // Specimen Collection 17636008 or Removal 118292001? 
 
 ValueSet: MII_VS_Patho_Container_Type_SNOMED_CT
@@ -16,16 +16,16 @@ Title: "MII VS Patho Container Type [SNOMED CT]"
 Description: "ValueSet for container type based on IHE PaLM's ContainerEntityClassType ValueSet"
 * insert PR_CS_VS_Version
 * insert Publisher
-* $SCT#434746001 "Specimen vial"
-* $SCT#434464009 "Tissue cassette"
-* $SCT#434708008 "Tissue cassette for microarray"
-* $SCT#433466003 "Microscope slide"
-* $SCT#433453003 "Specimen container component"
-* $SCT#434533009 "Electron microscopy grid"
-* $SCT#434822004 "Specimen well"
-* $SCT#433472003 "Microscope slide coverslip"
-* $SCT#434473001 "Specimen container lid"
-* $SCT#706053007 "General specimen container"
+* $sct#434746001 "Specimen vial"
+* $sct#434464009 "Tissue cassette"
+* $sct#434708008 "Tissue cassette for microarray"
+* $sct#433466003 "Microscope slide"
+* $sct#433453003 "Specimen container component"
+* $sct#434533009 "Electron microscopy grid"
+* $sct#434822004 "Specimen well"
+* $sct#433472003 "Microscope slide coverslip"
+* $sct#434473001 "Specimen container lid"
+* $sct#706053007 "General specimen container"
 
 ValueSet: MII_VS_Patho_Processing_Procedure_SNOMED_CT
 Id: mii-vs-patho-processing-procedure-snomed-ct
@@ -33,7 +33,7 @@ Title: "MII VS Patho Processing Procedure [SNOMED CT]"
 Description: "Specimen processing procedure"
 * insert PR_CS_VS_Version
 * insert Publisher
-* include codes from system $SCT where concept is-a #108252007
+* include codes from system $sct where concept is-a #108252007
 
 //----------------------------------
 // Media
@@ -44,11 +44,11 @@ Title: "MII VS Patho Media Modality [SNOMED CT]"
 Description: "ValueSet with some of the main Media.modalities needed in the pathological scope"
 * insert PR_CS_VS_Version
 * insert Publisher
-* $SCT#706821004 "Scanner"
-* $SCT#706582001 "Microscope camera"
-* $SCT#14364002 "Camera"
-* $SCT#701627004 "Multi-purpose digital medical camera"
-* $SCT#409903006 "External camera"
+* $sct#706821004 "Scanner"
+* $sct#706582001 "Microscope camera"
+* $sct#14364002 "Camera"
+* $sct#701627004 "Multi-purpose digital medical camera"
+* $sct#409903006 "External camera"
 
 //----------------------------------
 // Composition
@@ -68,7 +68,7 @@ Description: "ValueSet for the types a pathology Composition can have"
 * $LOINC#47527-7 "Cytology Cvx/Vag Doc Thin Prep"
 * $LOINC#33717-0 "Cytology Cvx/Vag study"
 * $LOINC#33716-2 "Non-gynecological cytology study"*/
-* include codes from system $SCT where concept is-a #371528001
+* include codes from system $sct where concept is-a #371528001
 
 ValueSet: MII_VS_Patho_Report_Category_HL7
 Id: mii-vs-patho-report-category-hl7
@@ -107,7 +107,7 @@ Title: "MII VS Patho Service Request Code"
 Description: "ValueSet for a preferred set of ServiceRequest codes"
 * insert PR_CS_VS_Version
 * insert Publisher
-* include codes from system $SCT where concept descendent-of #108252007 "Laboratory procedure (procedure)"
+* include codes from system $sct where concept descendent-of #108252007 "Laboratory procedure (procedure)"
 * include codes from system http://loinc.org where
     STATUS = "ACTIVE" and
     ORDER_OBS = "Both" and
@@ -138,13 +138,13 @@ Title: "MII VS Patho Problem List [SNOMED CT]"
 Description: "ValueSet containing the recommended vocabulary for describing problems, according to the IHE Patient Care Coordination Technical Framework (Vol. 2)"
 * insert PR_CS_VS_Version
 * insert Publisher
-* include codes from system $SCT where concept is-a #64572001 "Disease (disorder)" // Condition
-* include codes from system $SCT where concept is-a #418799008 "Finding reported by subject or history provider (finding)" // Symptom
-* include codes from system $SCT where concept is-a #404684003 "Clinical finding (finding)" //Finding
-* include codes from system $SCT where concept is-a #409586006 "Complaint (finding)" //Complaint
-* include codes from system $SCT where concept is-a #248536006 "Finding of functional performance and activity (finding)" //Functional limitation
-* include codes from system $SCT where concept is-a #55607006 "Problem (finding)" //Problem
-* include codes from system $SCT where concept is-a #282291009 "Diagnosis interpretation (observable entity)" //Diagnosis
+* include codes from system $sct where concept is-a #64572001 "Disease (disorder)" // Condition
+* include codes from system $sct where concept is-a #418799008 "Finding reported by subject or history provider (finding)" // Symptom
+* include codes from system $sct where concept is-a #404684003 "Clinical finding (finding)" //Finding
+* include codes from system $sct where concept is-a #409586006 "Complaint (finding)" //Complaint
+* include codes from system $sct where concept is-a #248536006 "Finding of functional performance and activity (finding)" //Functional limitation
+* include codes from system $sct where concept is-a #55607006 "Problem (finding)" //Problem
+* include codes from system $sct where concept is-a #282291009 "Diagnosis interpretation (observable entity)" //Diagnosis
 
 //---------------------------------------
 // Pathology Finding

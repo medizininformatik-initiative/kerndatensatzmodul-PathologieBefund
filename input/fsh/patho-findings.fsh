@@ -125,7 +125,7 @@ Description: "Biopsy site of Specimen A (1st punch)"
 * code.coding = $LOINC#94738-2 "Biopsy site [Anatomy]"
 * code.extension.url = $fhir-narrative-link
 * code.extension.valueUrl = "#macro-a-biopsy-site-key"
-* valueCodeableConcept = $SCT#716917000 "Right lateral middle peripheral zone of prostate"
+* valueCodeableConcept = $sct-no-ver#716917000 "Right lateral middle peripheral zone of prostate"
 * valueCodeableConcept.extension.url = $fhir-narrative-link
 * valueCodeableConcept.extension.valueUrl = "#macro-a-biopsy-site-value"
 * derivedFrom[+] = Reference(mii-exa-patho-attached-image)
@@ -161,7 +161,7 @@ Description: "Biopsy site of Specimen B (2nd punch)"
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22634-0
 * code.coding = $LOINC#94738-2 "Biopsy site [Anatomy]"
-* valueCodeableConcept = $SCT#716934008 "Right apical peripheral zone of prostate"
+* valueCodeableConcept = $sct-no-ver#716934008 "Right apical peripheral zone of prostate"
 * derivedFrom[+] = Reference(mii-exa-patho-attached-image)
 
 Instance: mii-exa-patho-tissue-length-b
@@ -210,7 +210,7 @@ Description: "Makroskopie: Entnahmeort der Stanze A (rechte laterale mittlere pe
 * code.coding = $LOINC#94738-2 "Biopsy site [Anatomy]"
 //* code.extension.url = "http://hl7.org/fhir/StructureDefinition/narrativeLink"
 //* code.extension.valueUrl = "#macro-a-biopsy-site-key"
-* valueCodeableConcept = $SCT#716917000 "Right lateral middle peripheral zone of prostate"
+* valueCodeableConcept = $sct-no-ver#716917000 "Right lateral middle peripheral zone of prostate"
 //* valueCodeableConcept.extension.url = "http://hl7.org/fhir/StructureDefinition/narrativeLink"
 //* valueCodeableConcept.extension.valueUrl = "#macro-a-biopsy-site-value"
 * specimen = Reference(Specimen/mii-exa-patho-prostate-tru-cut-biopsy-sample)
@@ -229,8 +229,8 @@ Description: "[Microscopic Finding] Histologic type of Specimen A"
 * status = #final 
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22635-7
-* code = $SCT#371441004 "Histologic type"
-* valueCodeableConcept = $SCT#45410002 "Acinar adenocarcinoma"
+* code = $sct-no-ver#371441004 "Histologic type"
+* valueCodeableConcept = $sct-no-ver#45410002 "Acinar adenocarcinoma"
 * specimen = Reference(mii-exa-patho-he-stained-slide-prostate)
 
 Instance: mii-exa-patho-gleason-pattern-a
@@ -242,7 +242,7 @@ Description: "[Microscopic Finding] Gleason pattern.primary in prostate tumor fo
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22635-7
 * code = $LOINC#44641-9 "Gleason pattern.primary in prostate tumor"
-* valueCodeableConcept = $SCT#369772003 "Gleason Pattern 3"
+* valueCodeableConcept = $sct-no-ver#369772003 "Gleason Pattern 3"
 * specimen = Reference(mii-exa-patho-he-stained-slide-prostate)
 */
 Instance: mii-exa-patho-p63-a
@@ -271,7 +271,7 @@ Description: "Mikroskopie: primäres Gleason-Muster 3 in Stanze A"
 * code = $LOINC#44641-9 //"Gleason pattern.primary in Prostate tumor"
 //* code.extension.url = "http://hl7.org/fhir/StructureDefinition/narrativeLink"
 //* code.extension.valueUrl = "#micro-a-gleason-pattern-key"
-* valueCodeableConcept = $SCT#369772003 //"Gleason Pattern 3"
+* valueCodeableConcept = $sct-no-ver#369772003 //"Gleason Pattern 3"
 * specimen = Reference(Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE)
 
 // hier fehlt secondary Gleason Pattern - kann sein dass es bei drei redundant ist
@@ -285,10 +285,10 @@ Description: "Mikroskopie: histologischer Typ azinäres Adenokarzinom in Stanze 
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22635-7
 * status = #final
-* code = $SCT#371441004 //"Histologic type" // z.B. LOINC Code "presence of Acinar adenocarcinoma"
+* code = $sct-no-ver#371441004 //"Histologic type" // z.B. LOINC Code "presence of Acinar adenocarcinoma"
 //* code.extension.url = "http://hl7.org/fhir/StructureDefinition/narrativeLink"
 //* code.extension.valueUrl = "#micro-a-histologic-type-key"
-* valueCodeableConcept = $SCT#45410002 //"Acinar adenocarcinoma" // hier icd-0-3 morphology?
+* valueCodeableConcept = $sct-no-ver#45410002 //"Acinar adenocarcinoma" // hier icd-0-3 morphology?
 * specimen = Reference(Specimen/mii-exa-patho-prostate-biopsy-schnitt-HE)
 
 // Negativbesipiel von unauffälliger Stanze!
@@ -316,7 +316,7 @@ Description: "Example for diagnostic conclusion"
 * category[laboratory-category].coding = $cs-obs-category#laboratory
 * category[section-type].coding = $LOINC#22637-3 
 * code = $LOINC#35266-6 "Gleason score in Specimen Qualitative"
-* valueCodeableConcept = $SCT#57403001 "Gleason grade score 7"
+* valueCodeableConcept = $sct-no-ver#57403001 "Gleason grade score 7"
 
 Instance: mii-exa-patho-diagnostic-conclusion-3
 InstanceOf: mii-pr-patho-finding
@@ -356,7 +356,7 @@ Description: "Diagnostische Schlussfolgerung: Gleason-Score 6 (3+3)"
 * code = $LOINC#35266-6 //"Gleason score in Specimen Qualitative"
 //* code.extension.url = "http://hl7.org/fhir/StructureDefinition/narrativeLink"
 //* code.extension.valueUrl = "#diagnostic-conclusion-gleason-score-key"
-* valueCodeableConcept = $SCT#84556003 // "Gleason grade score 6 out of 10 (finding)"
+* valueCodeableConcept = $sct-no-ver#84556003 // "Gleason grade score 6 out of 10 (finding)"
 
 Instance: mii-exa-patho-diagnostic-conclusion-3
 InstanceOf: mii-pr-patho-finding

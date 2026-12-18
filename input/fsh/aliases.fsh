@@ -1,7 +1,13 @@
 Alias: $LOINC = http://loinc.org
 Alias: $LOINC-VS = http://loinc.org/vs
 // Alias: $LOINC-VS = https://fhir.loinc.org/ValueSet
-Alias: $SCT = http://snomed.info/sct
+// SNOMED CT: $sct pins the edition bound to this MII CalVer line and is used in
+// ValueSet definitions, so that expansions are reproducible. $sct-no-ver is the
+// plain system URI for profile patterns and instance codings. v2027.* uses the
+// German Edition 2026-11-15, see the Terminology Version Policy:
+// https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
+Alias: $sct-no-ver = http://snomed.info/sct
 Alias: $DICOM = http://dicom.nema.org/resources/ontology/DCM
 Alias: $UCUM = http://unitsofmeasure.org
 // HL7 Terminology

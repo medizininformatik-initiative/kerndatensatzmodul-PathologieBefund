@@ -54,7 +54,7 @@ This abstract profile collects all common profiling requirements of the patholog
   * coding ^slicing.rules = #open
   * coding contains sct 0..1 MS
   * coding[sct] from $bio-bodystructure (required)
-    * ^patternCoding.system = $SCT
+    * ^patternCoding.system = $sct-no-ver
     * system 1.. MS
 // R5 fuehrt Observation.bodyStructure als Reference(BodyStructure) neben bodySite (CodeableConcept).
 // Die Cross-Version-Extension liegt auf Observation selbst (nicht auf bodySite) und wird an
