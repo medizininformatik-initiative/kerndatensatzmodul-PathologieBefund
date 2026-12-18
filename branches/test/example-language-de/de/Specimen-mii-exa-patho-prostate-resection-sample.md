@@ -25,7 +25,7 @@ Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) ve
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | - | **Collector** | **Collected[x]** | **Method** | **BodySite** |
-| * | [Sabine Schnitt](Practitioner-mii-exa-patho-practitioner-2346545.md) | 2025-02-05 10:00:00+0100 | Radical prostatectomy | Prostate |
+| * | [Sabine Schnitt](Practitioner-mii-exa-patho-practitioner-2346545.md) | 2025-02-05 10:00:00+0100 | Radikale Prostatektomie | Prostate |
 
 ### Containers
 
@@ -95,8 +95,9 @@ Radikalprostatektomie-Praeparat, Tumorregion rechte apikale periphere Zone (post
     "method" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "26294005",
-        "display" : "Radical prostatectomy"
+        "display" : "Radikale Prostatektomie"
       }]
     },
     "bodySite" : {

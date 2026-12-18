@@ -39,7 +39,7 @@ Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) ve
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | - | **Collector** | **Collected[x]** | **Method** | **BodySite** |
-| * | [Sabine Schnitt](Practitioner-mii-exa-patho-practitioner-2346545.md) | 2025-02-05 10:00:00+0100 | Wide local excision of breast lesion | Structure of lower outer quadrant of breast |
+| * | [Sabine Schnitt](Practitioner-mii-exa-patho-practitioner-2346545.md) | 2025-02-05 10:00:00+0100 | Breite lokale Exzision einer Brustläsion | Structure of lower outer quadrant of breast |
 
 ### Containers
 
@@ -163,8 +163,9 @@ BET-Exzisionspraeparat Mamma links, unterer aeusserer Quadrant, 5 Uhr, 50 mm von
     "method" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "237371007",
-        "display" : "Wide local excision of breast lesion"
+        "display" : "Breite lokale Exzision einer Brustläsion"
       }]
     },
     "bodySite" : {

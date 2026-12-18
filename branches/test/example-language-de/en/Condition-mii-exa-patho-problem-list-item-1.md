@@ -12,7 +12,7 @@ Profile: [MII PR Patho Problem List Item](StructureDefinition-mii-pr-patho-probl
 
 **category**: Problem List Item
 
-**code**: Malignant neoplastic disease
+**code**: Bösartige Neubildung
 
 **subject**: [Max Mustermann Male, DoB: 1959-08-24](Patient-mii-exa-patho-patient-12345.md)
 
@@ -36,8 +36,9 @@ Profile: [MII PR Patho Problem List Item](StructureDefinition-mii-pr-patho-probl
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "363346000",
-      "display" : "Malignant neoplastic disease"
+      "display" : "Bösartige Neubildung"
     }]
   },
   "subject" : {
