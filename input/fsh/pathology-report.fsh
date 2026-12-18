@@ -620,7 +620,7 @@ Description: "Pathologie-Befundbericht einer Prostatastanzbiopsie: azinäres Ade
 * conclusion = "Gut differenziertes azinäres Adenokarzinom der Prostata, ISUP-Gradgruppe 1"
 * conclusionCode[sct] = $SCT#1525761000004109
 * conclusionCode[icd10-gm] = $icd10gm|2021#C61 "Bösartige Neubildung der Prostata"
-* conclusionCode[icd-o-3] = $icd-o-3#8140/3 "Adenokarzinom o.n.A."
+* conclusionCode[icd-o-3] = $icd-o-3|2019#8140/3 "Adenokarzinom o.n.A."
 * effectiveDateTime = "2021-06-01"
 * media.link = Reference(Media/mii-exa-patho-attached-image)
 * media.comment = "HE-Schnitt einer Prostatastanze, infiltriert durch Karzinomverbände, fotodokumentiert"
