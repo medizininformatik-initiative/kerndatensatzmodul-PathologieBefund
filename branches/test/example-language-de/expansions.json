@@ -1,8 +1,8 @@
 {
   "resourceType" : "Bundle",
-  "id" : "ae16adcd-7d64-41c3-8557-35416ac6c7fd",
+  "id" : "075ff23e-b296-44bf-9bb7-ee2e814db078",
   "meta" : {
-    "lastUpdated" : "2026-12-18T09:20:23.839+00:00"
+    "lastUpdated" : "2026-12-18T09:29:08.290+00:00"
   },
   "type" : "collection",
   "entry" : [{
@@ -44,9 +44,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:09e88f5a-539e-4b83-bc0b-897631dd102c",
-        "timestamp" : "2026-12-18T09:24:04+00:00",
+        "identifier" : "urn:uuid:cd75c4f7-c9c6-4080-b9aa-6e8acaf4b4c1",
+        "timestamp" : "2026-12-18T09:33:26+00:00",
         "total" : 257269,
         "offset" : 0,
         "parameter" : [{
@@ -68,6 +69,22 @@
         {
           "name" : "used-valueset",
           "valueUri" : "http://hl7.org/fhir/ValueSet/observation-codes|4.0.1"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -5267,9 +5284,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:09e88f5a-539e-4b83-bc0b-897631dd102c",
-        "timestamp" : "2026-12-18T09:24:04+00:00",
+        "identifier" : "urn:uuid:cd75c4f7-c9c6-4080-b9aa-6e8acaf4b4c1",
+        "timestamp" : "2026-12-18T09:33:26+00:00",
         "total" : 257269,
         "offset" : 0,
         "parameter" : [{
@@ -5291,6 +5309,22 @@
         {
           "name" : "used-valueset",
           "valueUri" : "http://hl7.org/fhir/ValueSet/observation-codes|4.0.1"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -10490,9 +10524,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:675c0c1c-d6b9-4414-a90b-72c46fb8af37",
-        "timestamp" : "2026-12-18T09:24:05+00:00",
+        "identifier" : "urn:uuid:6475f3b3-e381-4bf8-836f-3187f6afd798",
+        "timestamp" : "2026-12-18T09:33:27+00:00",
         "total" : 257269,
         "offset" : 0,
         "parameter" : [{
@@ -10514,6 +10549,22 @@
         {
           "name" : "used-valueset",
           "valueUri" : "http://hl7.org/fhir/ValueSet/observation-codes|4.0.1"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -15713,9 +15764,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:da8a04b7-64c9-41af-9b18-544ad14309a7",
-        "timestamp" : "2026-12-18T09:24:06+00:00",
+        "identifier" : "urn:uuid:8ceaf924-742d-42fb-913e-cfabdf5f2670",
+        "timestamp" : "2026-12-18T09:33:27+00:00",
         "total" : 11296,
         "offset" : 0,
         "parameter" : [{
@@ -15729,6 +15781,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -20784,9 +20848,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:da8a04b7-64c9-41af-9b18-544ad14309a7",
-        "timestamp" : "2026-12-18T09:24:06+00:00",
+        "identifier" : "urn:uuid:8ceaf924-742d-42fb-913e-cfabdf5f2670",
+        "timestamp" : "2026-12-18T09:33:27+00:00",
         "total" : 11296,
         "offset" : 0,
         "parameter" : [{
@@ -20800,6 +20865,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25855,9 +25932,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:024680ed-5e62-4f90-8c59-7e584f4c8cd0",
-        "timestamp" : "2026-12-18T09:24:06+00:00",
+        "identifier" : "urn:uuid:64ab1d20-b899-47e0-bdaa-314ab199b2ac",
+        "timestamp" : "2026-12-18T09:33:28+00:00",
         "total" : 11296,
         "offset" : 0,
         "parameter" : [{
@@ -25871,6 +25949,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "en"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -30891,6 +30981,29 @@
     "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-composition-type-kdl",
     "resource" : {
       "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.patho"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"]
+      },
       "text" : {
         "status" : "generated",
         "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl\">codesystem CodeSystem Klinische Dokumentenklassen-Liste (Version 2025) v2025 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://dvmd.de/fhir/CodeSystem/kdl|2025\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://dvmd.de/fhir/CodeSystem/kdl-PT080102\"> </a><code>http://dvmd.de/fhir/CodeSystem/kdl</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl#kdl-cs-2025-PT080102\">PT080102</a></td><td>Histology report</td><td>Die Dokumentation beinhaltet Ergebnisse einer Untersuchung zur Bestimmung von Veränderungen anhand von Gewebeproben.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;, &quot;version&quot;: &quot;2025&quot;, &quot;code&quot;: &quot;PT080102&quot;, &quot;display&quot;: &quot;Histology report&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;/&gt;&lt;version value=&quot;2025&quot;/&gt;&lt;code value=&quot;PT080102&quot;/&gt;&lt;display value=&quot;Histology report&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://dvmd.de/fhir/CodeSystem/kdl-PT130102\"> </a><code>http://dvmd.de/fhir/CodeSystem/kdl</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl#kdl-cs-2025-PT130102\">PT130102</a></td><td>Molecular pathology report</td><td>Die Dokumentation beinhaltet Ergebnisse einer Untersuchung der Erbinformationen auf Veränderungen. Inkl.: Zytogenetikbefund</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;, &quot;version&quot;: &quot;2025&quot;, &quot;code&quot;: &quot;PT130102&quot;, &quot;display&quot;: &quot;Molecular pathology report&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;/&gt;&lt;version value=&quot;2025&quot;/&gt;&lt;code value=&quot;PT130102&quot;/&gt;&lt;display value=&quot;Molecular pathology report&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://dvmd.de/fhir/CodeSystem/kdl-PT260102\"> </a><code>http://dvmd.de/fhir/CodeSystem/kdl</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl#kdl-cs-2025-PT260102\">PT260102</a></td><td>Cytology report</td><td>Die Dokumentation beinhaltet Ergebnisse einer Untersuchung zur Bestimmung von Veränderungen anhand von Zellproben.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;, &quot;version&quot;: &quot;2025&quot;, &quot;code&quot;: &quot;PT260102&quot;, &quot;display&quot;: &quot;Cytology report&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;/&gt;&lt;version value=&quot;2025&quot;/&gt;&lt;code value=&quot;PT260102&quot;/&gt;&lt;display value=&quot;Cytology report&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
@@ -30926,7 +31039,8 @@
         }]
       },
       "status" : "active",
-      "date" : "2026-12-18T09:20:23+00:00",
+      "experimental" : false,
+      "date" : "2026-12-16",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -30934,9 +31048,12 @@
           "display" : "Germany"
         }]
       }],
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
       "expansion" : {
-        "identifier" : "urn:uuid:06b748f7-8ab0-46d3-be95-c51fc01a8cf2",
-        "timestamp" : "2026-12-18T09:24:07+00:00",
+        "identifier" : "urn:uuid:943412ce-eb2b-41d0-b867-27ff81fdbf48",
+        "timestamp" : "2026-12-18T09:33:28+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -30954,6 +31071,10 @@
         {
           "name" : "excludeNested",
           "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
         },
         {
           "name" : "used-codesystem",
@@ -30981,6 +31102,29 @@
     "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-composition-type-kdl",
     "resource" : {
       "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.patho"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"]
+      },
       "text" : {
         "status" : "generated",
         "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl\">codesystem CodeSystem Klinische Dokumentenklassen-Liste (Version 2025) v2025 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://dvmd.de/fhir/CodeSystem/kdl|2025\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://dvmd.de/fhir/CodeSystem/kdl-PT080102\"> </a><code>http://dvmd.de/fhir/CodeSystem/kdl</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl#kdl-cs-2025-PT080102\">PT080102</a></td><td>Histology report</td><td>Die Dokumentation beinhaltet Ergebnisse einer Untersuchung zur Bestimmung von Veränderungen anhand von Gewebeproben.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;, &quot;version&quot;: &quot;2025&quot;, &quot;code&quot;: &quot;PT080102&quot;, &quot;display&quot;: &quot;Histology report&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;/&gt;&lt;version value=&quot;2025&quot;/&gt;&lt;code value=&quot;PT080102&quot;/&gt;&lt;display value=&quot;Histology report&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://dvmd.de/fhir/CodeSystem/kdl-PT130102\"> </a><code>http://dvmd.de/fhir/CodeSystem/kdl</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl#kdl-cs-2025-PT130102\">PT130102</a></td><td>Molecular pathology report</td><td>Die Dokumentation beinhaltet Ergebnisse einer Untersuchung der Erbinformationen auf Veränderungen. Inkl.: Zytogenetikbefund</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;, &quot;version&quot;: &quot;2025&quot;, &quot;code&quot;: &quot;PT130102&quot;, &quot;display&quot;: &quot;Molecular pathology report&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;/&gt;&lt;version value=&quot;2025&quot;/&gt;&lt;code value=&quot;PT130102&quot;/&gt;&lt;display value=&quot;Molecular pathology report&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://dvmd.de/fhir/CodeSystem/kdl-PT260102\"> </a><code>http://dvmd.de/fhir/CodeSystem/kdl</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl#kdl-cs-2025-PT260102\">PT260102</a></td><td>Cytology report</td><td>Die Dokumentation beinhaltet Ergebnisse einer Untersuchung zur Bestimmung von Veränderungen anhand von Zellproben.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;, &quot;version&quot;: &quot;2025&quot;, &quot;code&quot;: &quot;PT260102&quot;, &quot;display&quot;: &quot;Cytology report&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;/&gt;&lt;version value=&quot;2025&quot;/&gt;&lt;code value=&quot;PT260102&quot;/&gt;&lt;display value=&quot;Cytology report&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
@@ -31016,7 +31160,8 @@
         }]
       },
       "status" : "active",
-      "date" : "2026-12-18T09:20:23+00:00",
+      "experimental" : false,
+      "date" : "2026-12-16",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -31024,9 +31169,12 @@
           "display" : "Germany"
         }]
       }],
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
       "expansion" : {
-        "identifier" : "urn:uuid:06b748f7-8ab0-46d3-be95-c51fc01a8cf2",
-        "timestamp" : "2026-12-18T09:24:07+00:00",
+        "identifier" : "urn:uuid:943412ce-eb2b-41d0-b867-27ff81fdbf48",
+        "timestamp" : "2026-12-18T09:33:28+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -31044,6 +31192,10 @@
         {
           "name" : "excludeNested",
           "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
         },
         {
           "name" : "used-codesystem",
@@ -31071,6 +31223,29 @@
     "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-composition-type-kdl",
     "resource" : {
       "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.patho"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"]
+      },
       "text" : {
         "status" : "generated",
         "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl\">codesystem CodeSystem Klinische Dokumentenklassen-Liste (Version 2025) v2025 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://dvmd.de/fhir/CodeSystem/kdl|2025\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://dvmd.de/fhir/CodeSystem/kdl-PT080102\"> </a><code>http://dvmd.de/fhir/CodeSystem/kdl</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl#kdl-cs-2025-PT080102\">PT080102</a></td><td>Histologiebefund</td><td>Die Dokumentation beinhaltet Ergebnisse einer Untersuchung zur Bestimmung von Veränderungen anhand von Gewebeproben.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;, &quot;version&quot;: &quot;2025&quot;, &quot;code&quot;: &quot;PT080102&quot;, &quot;display&quot;: &quot;Histologiebefund&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;/&gt;&lt;version value=&quot;2025&quot;/&gt;&lt;code value=&quot;PT080102&quot;/&gt;&lt;display value=&quot;Histologiebefund&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://dvmd.de/fhir/CodeSystem/kdl-PT130102\"> </a><code>http://dvmd.de/fhir/CodeSystem/kdl</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl#kdl-cs-2025-PT130102\">PT130102</a></td><td>Molekularpathologiebefund</td><td>Die Dokumentation beinhaltet Ergebnisse einer Untersuchung der Erbinformationen auf Veränderungen. Inkl.: Zytogenetikbefund</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;, &quot;version&quot;: &quot;2025&quot;, &quot;code&quot;: &quot;PT130102&quot;, &quot;display&quot;: &quot;Molekularpathologiebefund&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;/&gt;&lt;version value=&quot;2025&quot;/&gt;&lt;code value=&quot;PT130102&quot;/&gt;&lt;display value=&quot;Molekularpathologiebefund&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://dvmd.de/fhir/CodeSystem/kdl-PT260102\"> </a><code>http://dvmd.de/fhir/CodeSystem/kdl</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=http://dvmd.de/fhir/CodeSystem/kdl#kdl-cs-2025-PT260102\">PT260102</a></td><td>Zytologiebefund</td><td>Die Dokumentation beinhaltet Ergebnisse einer Untersuchung zur Bestimmung von Veränderungen anhand von Zellproben.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;, &quot;version&quot;: &quot;2025&quot;, &quot;code&quot;: &quot;PT260102&quot;, &quot;display&quot;: &quot;Zytologiebefund&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://dvmd.de/fhir/CodeSystem/kdl&quot;/&gt;&lt;version value=&quot;2025&quot;/&gt;&lt;code value=&quot;PT260102&quot;/&gt;&lt;display value=&quot;Zytologiebefund&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
@@ -31106,7 +31281,8 @@
         }]
       },
       "status" : "active",
-      "date" : "2026-12-18T09:20:23+00:00",
+      "experimental" : false,
+      "date" : "2026-12-16",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -31114,9 +31290,12 @@
           "display" : "Germany"
         }]
       }],
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
       "expansion" : {
-        "identifier" : "urn:uuid:9b37679c-2318-42f1-8da4-5ff96480b028",
-        "timestamp" : "2026-12-18T09:24:07+00:00",
+        "identifier" : "urn:uuid:2714c591-486f-4ed7-ab90-7e91c2b08f53",
+        "timestamp" : "2026-12-18T09:33:29+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -31134,6 +31313,10 @@
         {
           "name" : "excludeNested",
           "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
         },
         {
           "name" : "used-codesystem",
@@ -31196,9 +31379,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4705e628-0950-4ee9-b303-10065d4dc168",
-        "timestamp" : "2026-12-18T09:24:07+00:00",
+        "identifier" : "urn:uuid:2552874f-bf44-4239-91db-745cf29b6017",
+        "timestamp" : "2026-12-18T09:33:29+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -31212,6 +31396,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -31292,9 +31488,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4705e628-0950-4ee9-b303-10065d4dc168",
-        "timestamp" : "2026-12-18T09:24:07+00:00",
+        "identifier" : "urn:uuid:2552874f-bf44-4239-91db-745cf29b6017",
+        "timestamp" : "2026-12-18T09:33:29+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -31308,6 +31505,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -31388,9 +31597,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:d2c446e6-8bb3-48b8-a5c3-5fa8ff805a6c",
-        "timestamp" : "2026-12-18T09:24:08+00:00",
+        "identifier" : "urn:uuid:274df25f-ee4c-46ca-9191-772802e84a0e",
+        "timestamp" : "2026-12-18T09:33:30+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -31404,6 +31614,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "en"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -31484,9 +31706,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:ab55197e-3762-4198-a192-81d489c54a9b",
-        "timestamp" : "2026-12-18T09:24:08+00:00",
+        "identifier" : "urn:uuid:f580f5ec-475b-44d7-8679-abb032636342",
+        "timestamp" : "2026-12-18T09:33:30+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -31500,6 +31723,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -31605,9 +31840,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:ab55197e-3762-4198-a192-81d489c54a9b",
-        "timestamp" : "2026-12-18T09:24:08+00:00",
+        "identifier" : "urn:uuid:f580f5ec-475b-44d7-8679-abb032636342",
+        "timestamp" : "2026-12-18T09:33:30+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -31621,6 +31857,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -31726,9 +31974,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:9f2d0d9b-bfec-4482-a226-8488b2b907e1",
-        "timestamp" : "2026-12-18T09:24:09+00:00",
+        "identifier" : "urn:uuid:b9b8dbe3-6c76-498f-8e85-e32420ec78fc",
+        "timestamp" : "2026-12-18T09:33:31+00:00",
         "total" : 10,
         "offset" : 0,
         "parameter" : [{
@@ -31742,6 +31991,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "en"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -31847,9 +32108,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:08d8bec1-1112-4cc9-b5de-83f76e9d5ed7",
-        "timestamp" : "2026-12-18T09:24:10+00:00",
+        "identifier" : "urn:uuid:66be92d6-e36c-460a-818b-a45a27f0c6af",
+        "timestamp" : "2026-12-18T09:33:31+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -31863,6 +32125,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -31943,9 +32217,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:08d8bec1-1112-4cc9-b5de-83f76e9d5ed7",
-        "timestamp" : "2026-12-18T09:24:10+00:00",
+        "identifier" : "urn:uuid:66be92d6-e36c-460a-818b-a45a27f0c6af",
+        "timestamp" : "2026-12-18T09:33:31+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -31959,6 +32234,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -32039,9 +32326,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:ec9d0b04-0da0-4fcb-8acb-56972b77489f",
-        "timestamp" : "2026-12-18T09:24:10+00:00",
+        "identifier" : "urn:uuid:f5008bbb-5089-47a5-a2f9-f3d169e3758f",
+        "timestamp" : "2026-12-18T09:33:32+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -32055,6 +32343,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "en"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -32135,9 +32435,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:dd0530e8-50f8-497c-b4bc-84f30fdb8dd0",
-        "timestamp" : "2026-12-18T09:24:11+00:00",
+        "identifier" : "urn:uuid:56bc08ab-0356-4dda-abe8-efa7fb322159",
+        "timestamp" : "2026-12-18T09:33:32+00:00",
         "total" : 129419,
         "offset" : 0,
         "parameter" : [{
@@ -32151,6 +32452,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -37206,9 +37519,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:dd0530e8-50f8-497c-b4bc-84f30fdb8dd0",
-        "timestamp" : "2026-12-18T09:24:11+00:00",
+        "identifier" : "urn:uuid:56bc08ab-0356-4dda-abe8-efa7fb322159",
+        "timestamp" : "2026-12-18T09:33:32+00:00",
         "total" : 129419,
         "offset" : 0,
         "parameter" : [{
@@ -37222,6 +37536,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -42277,9 +42603,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:eaca3d2b-08eb-46de-bca8-1ebf8470ee22",
-        "timestamp" : "2026-12-18T09:24:12+00:00",
+        "identifier" : "urn:uuid:81698efb-396b-4b7b-b1f2-a3737fb2145a",
+        "timestamp" : "2026-12-18T09:33:33+00:00",
         "total" : 129419,
         "offset" : 0,
         "parameter" : [{
@@ -42293,6 +42620,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "en"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -47348,9 +47687,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:772f28b9-36a7-4469-a1f9-4c8a83f4b5b8",
-        "timestamp" : "2026-12-18T09:24:12+00:00",
+        "identifier" : "urn:uuid:58393466-39db-4e2f-9a43-3c8fb6a1990a",
+        "timestamp" : "2026-12-18T09:33:34+00:00",
         "total" : 5096,
         "offset" : 0,
         "parameter" : [{
@@ -47364,6 +47704,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -52419,9 +52771,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:772f28b9-36a7-4469-a1f9-4c8a83f4b5b8",
-        "timestamp" : "2026-12-18T09:24:12+00:00",
+        "identifier" : "urn:uuid:58393466-39db-4e2f-9a43-3c8fb6a1990a",
+        "timestamp" : "2026-12-18T09:33:34+00:00",
         "total" : 5096,
         "offset" : 0,
         "parameter" : [{
@@ -52435,6 +52788,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -57490,9 +57855,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:03139029-a8ee-4e1f-bd5f-840cc154f97b",
-        "timestamp" : "2026-12-18T09:24:13+00:00",
+        "identifier" : "urn:uuid:357a2b53-80f2-4152-a9e3-100780ff9e0b",
+        "timestamp" : "2026-12-18T09:33:35+00:00",
         "total" : 5096,
         "offset" : 0,
         "parameter" : [{
@@ -57506,6 +57872,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "en"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -62526,6 +62904,29 @@
     "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-category-hl7",
     "resource" : {
       "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.patho"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"]
+      },
       "text" : {
         "status" : "generated",
         "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html\">codesystem diagnosticServiceSectionId v3.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v2-0074-CP\"> </a><code>http://terminology.hl7.org/CodeSystem/v2-0074</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html#v2-0074-CP\">CP</a></td><td>Zellpathologie</td><td>Cytopathology</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;CP&quot;, &quot;display&quot;: &quot;Zellpathologie&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;CP&quot;/&gt;&lt;display value=&quot;Zellpathologie&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v2-0074-SP\"> </a><code>http://terminology.hl7.org/CodeSystem/v2-0074</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html#v2-0074-SP\">SP</a></td><td>Operative Pathologie</td><td>Surgical Pathology</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;SP&quot;, &quot;display&quot;: &quot;Operative Pathologie&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;SP&quot;/&gt;&lt;display value=&quot;Operative Pathologie&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
@@ -62562,7 +62963,7 @@
       },
       "status" : "active",
       "experimental" : false,
-      "date" : "2026-12-18T09:20:23+00:00",
+      "date" : "2026-12-16",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -62570,9 +62971,12 @@
           "display" : "Germany"
         }]
       }],
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
       "expansion" : {
-        "identifier" : "urn:uuid:fb1036be-29de-444d-a881-1daa3330f034",
-        "timestamp" : "2026-12-18T09:24:14+00:00",
+        "identifier" : "urn:uuid:9c8a5cd5-4125-433f-aec7-4061cce6627d",
+        "timestamp" : "2026-12-18T09:33:35+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -62590,6 +62994,10 @@
         {
           "name" : "excludeNested",
           "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "used-codesystem",
@@ -62612,6 +63020,29 @@
     "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-category-hl7",
     "resource" : {
       "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.patho"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"]
+      },
       "text" : {
         "status" : "generated",
         "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html\">codesystem diagnosticServiceSectionId v3.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v2-0074-CP\"> </a><code>http://terminology.hl7.org/CodeSystem/v2-0074</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html#v2-0074-CP\">CP</a></td><td>Zellpathologie</td><td>Cytopathology</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;CP&quot;, &quot;display&quot;: &quot;Zellpathologie&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;CP&quot;/&gt;&lt;display value=&quot;Zellpathologie&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v2-0074-SP\"> </a><code>http://terminology.hl7.org/CodeSystem/v2-0074</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html#v2-0074-SP\">SP</a></td><td>Operative Pathologie</td><td>Surgical Pathology</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;SP&quot;, &quot;display&quot;: &quot;Operative Pathologie&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;SP&quot;/&gt;&lt;display value=&quot;Operative Pathologie&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
@@ -62648,7 +63079,7 @@
       },
       "status" : "active",
       "experimental" : false,
-      "date" : "2026-12-18T09:20:23+00:00",
+      "date" : "2026-12-16",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -62656,9 +63087,12 @@
           "display" : "Germany"
         }]
       }],
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
       "expansion" : {
-        "identifier" : "urn:uuid:fb1036be-29de-444d-a881-1daa3330f034",
-        "timestamp" : "2026-12-18T09:24:14+00:00",
+        "identifier" : "urn:uuid:9c8a5cd5-4125-433f-aec7-4061cce6627d",
+        "timestamp" : "2026-12-18T09:33:35+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -62676,6 +63110,10 @@
         {
           "name" : "excludeNested",
           "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "used-codesystem",
@@ -62698,6 +63136,29 @@
     "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-category-hl7",
     "resource" : {
       "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.patho"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"]
+      },
       "text" : {
         "status" : "generated",
         "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html\">codesystem diagnosticServiceSectionId v3.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v2-0074-CP\"> </a><code>http://terminology.hl7.org/CodeSystem/v2-0074</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html#v2-0074-CP\">CP</a></td><td>Cytopathology</td><td>Cytopathology</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;CP&quot;, &quot;display&quot;: &quot;Cytopathology&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;CP&quot;/&gt;&lt;display value=&quot;Cytopathology&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v2-0074-SP\"> </a><code>http://terminology.hl7.org/CodeSystem/v2-0074</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html#v2-0074-SP\">SP</a></td><td>Surgical Pathology</td><td>Surgical Pathology</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;SP&quot;, &quot;display&quot;: &quot;Surgical Pathology&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v2-0074&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;SP&quot;/&gt;&lt;display value=&quot;Surgical Pathology&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
@@ -62734,7 +63195,7 @@
       },
       "status" : "active",
       "experimental" : false,
-      "date" : "2026-12-18T09:20:23+00:00",
+      "date" : "2026-12-16",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -62742,9 +63203,12 @@
           "display" : "Germany"
         }]
       }],
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
       "expansion" : {
-        "identifier" : "urn:uuid:dc38c4d4-014a-47f6-8967-d099e42cdd7f",
-        "timestamp" : "2026-12-18T09:24:14+00:00",
+        "identifier" : "urn:uuid:ff67c070-1bec-4f08-a196-481aada61016",
+        "timestamp" : "2026-12-18T09:33:35+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -62762,6 +63226,10 @@
         {
           "name" : "excludeNested",
           "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "used-codesystem",
@@ -62819,9 +63287,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:dfd710a2-7935-4190-aafb-16f0e8cc53e5",
-        "timestamp" : "2026-12-18T09:24:14+00:00",
+        "identifier" : "urn:uuid:f339c82d-9d92-4071-bbc6-1ce4159efe9f",
+        "timestamp" : "2026-12-18T09:33:35+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -62835,6 +63304,22 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -62930,9 +63415,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:dfd710a2-7935-4190-aafb-16f0e8cc53e5",
-        "timestamp" : "2026-12-18T09:24:14+00:00",
+        "identifier" : "urn:uuid:f339c82d-9d92-4071-bbc6-1ce4159efe9f",
+        "timestamp" : "2026-12-18T09:33:35+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -62946,6 +63432,22 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -63041,9 +63543,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:032dcb81-5e8d-4881-bf18-f0e25cd907cc",
-        "timestamp" : "2026-12-18T09:24:15+00:00",
+        "identifier" : "urn:uuid:9ccafab1-2d5e-458b-bfef-07524e2d477d",
+        "timestamp" : "2026-12-18T09:33:36+00:00",
         "total" : 8,
         "offset" : 0,
         "parameter" : [{
@@ -63057,6 +63560,22 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "en"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -63152,9 +63671,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f1c620cd-8e44-48d9-a119-1da854d44008",
-        "timestamp" : "2026-12-18T09:24:15+00:00",
+        "identifier" : "urn:uuid:18aacd51-8b6c-4481-8a7e-1c11805ff29c",
+        "timestamp" : "2026-12-18T09:33:36+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -63168,6 +63688,22 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -63248,9 +63784,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f1c620cd-8e44-48d9-a119-1da854d44008",
-        "timestamp" : "2026-12-18T09:24:15+00:00",
+        "identifier" : "urn:uuid:18aacd51-8b6c-4481-8a7e-1c11805ff29c",
+        "timestamp" : "2026-12-18T09:33:36+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -63264,6 +63801,22 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -63344,9 +63897,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:e79c7b6c-b291-48e1-90a9-d3ebfe99bf9b",
-        "timestamp" : "2026-12-18T09:24:15+00:00",
+        "identifier" : "urn:uuid:b115b9d7-b5f5-49b8-aed4-4d2448275026",
+        "timestamp" : "2026-12-18T09:33:37+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -63360,6 +63914,22 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "en"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -63440,9 +64010,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:c194ea75-e034-46b8-aae0-5c7a18bb9dd5",
-        "timestamp" : "2026-12-18T09:24:16+00:00",
+        "identifier" : "urn:uuid:3d675a5b-3b9d-4499-9c22-82753bfdd5de",
+        "timestamp" : "2026-12-18T09:33:37+00:00",
         "total" : 6826,
         "offset" : 0,
         "parameter" : [{
@@ -63464,6 +64035,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -68519,9 +69102,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:c194ea75-e034-46b8-aae0-5c7a18bb9dd5",
-        "timestamp" : "2026-12-18T09:24:16+00:00",
+        "identifier" : "urn:uuid:3d675a5b-3b9d-4499-9c22-82753bfdd5de",
+        "timestamp" : "2026-12-18T09:33:37+00:00",
         "total" : 6826,
         "offset" : 0,
         "parameter" : [{
@@ -68543,6 +69127,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "de"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",
@@ -73598,9 +74194,10 @@
         }]
       },
       "status" : "active",
+      "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:16b9b9fd-025d-446e-8a39-1e0f6a66edcc",
-        "timestamp" : "2026-12-18T09:24:17+00:00",
+        "identifier" : "urn:uuid:e15447f6-5139-441b-bdbc-9385db762b2e",
+        "timestamp" : "2026-12-18T09:33:38+00:00",
         "total" : 6826,
         "offset" : 0,
         "parameter" : [{
@@ -73622,6 +74219,18 @@
         {
           "name" : "displayLanguage",
           "valueCode" : "en"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://dvmd.de/fhir/CodeSystem/kdl|2025"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"
         },
         {
           "name" : "excludeNested",

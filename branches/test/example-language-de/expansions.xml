@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Bundle xmlns="http://hl7.org/fhir">
-  <id value="ae16adcd-7d64-41c3-8557-35416ac6c7fd"/>
+  <id value="075ff23e-b296-44bf-9bb7-ee2e814db078"/>
   <meta>
-    <lastUpdated value="2026-12-18T09:20:23.839+00:00"/>
+    <lastUpdated value="2026-12-18T09:29:08.290+00:00"/>
   </meta>
   <type value="collection"/>
   <entry>
@@ -21078,9 +21078,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:09e88f5a-539e-4b83-bc0b-897631dd102c"/>
-          <timestamp value="2026-12-18T09:24:04+00:00"/>
+          <identifier value="urn:uuid:cd75c4f7-c9c6-4080-b9aa-6e8acaf4b4c1"/>
+          <timestamp value="2026-12-18T09:33:26+00:00"/>
           <total value="257269"/>
           <offset value="0"/>
           <parameter>
@@ -21102,6 +21103,22 @@
           <parameter>
             <name value="used-valueset"/>
             <valueUri value="http://hl7.org/fhir/ValueSet/observation-codes|4.0.1"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -47299,9 +47316,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:09e88f5a-539e-4b83-bc0b-897631dd102c"/>
-          <timestamp value="2026-12-18T09:24:04+00:00"/>
+          <identifier value="urn:uuid:cd75c4f7-c9c6-4080-b9aa-6e8acaf4b4c1"/>
+          <timestamp value="2026-12-18T09:33:26+00:00"/>
           <total value="257269"/>
           <offset value="0"/>
           <parameter>
@@ -47323,6 +47341,22 @@
           <parameter>
             <name value="used-valueset"/>
             <valueUri value="http://hl7.org/fhir/ValueSet/observation-codes|4.0.1"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -73520,9 +73554,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:675c0c1c-d6b9-4414-a90b-72c46fb8af37"/>
-          <timestamp value="2026-12-18T09:24:05+00:00"/>
+          <identifier value="urn:uuid:6475f3b3-e381-4bf8-836f-3187f6afd798"/>
+          <timestamp value="2026-12-18T09:33:27+00:00"/>
           <total value="257269"/>
           <offset value="0"/>
           <parameter>
@@ -73544,6 +73579,22 @@
           <parameter>
             <name value="used-valueset"/>
             <valueUri value="http://hl7.org/fhir/ValueSet/observation-codes|4.0.1"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -98727,9 +98778,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:da8a04b7-64c9-41af-9b18-544ad14309a7"/>
-          <timestamp value="2026-12-18T09:24:06+00:00"/>
+          <identifier value="urn:uuid:8ceaf924-742d-42fb-913e-cfabdf5f2670"/>
+          <timestamp value="2026-12-18T09:33:27+00:00"/>
           <total value="11296"/>
           <offset value="0"/>
           <parameter>
@@ -98743,6 +98795,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -123818,9 +123882,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:da8a04b7-64c9-41af-9b18-544ad14309a7"/>
-          <timestamp value="2026-12-18T09:24:06+00:00"/>
+          <identifier value="urn:uuid:8ceaf924-742d-42fb-913e-cfabdf5f2670"/>
+          <timestamp value="2026-12-18T09:33:27+00:00"/>
           <total value="11296"/>
           <offset value="0"/>
           <parameter>
@@ -123834,6 +123899,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -148909,9 +148986,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:024680ed-5e62-4f90-8c59-7e584f4c8cd0"/>
-          <timestamp value="2026-12-18T09:24:06+00:00"/>
+          <identifier value="urn:uuid:64ab1d20-b899-47e0-bdaa-314ab199b2ac"/>
+          <timestamp value="2026-12-18T09:33:28+00:00"/>
           <total value="11296"/>
           <offset value="0"/>
           <parameter>
@@ -148925,6 +149003,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -153946,6 +154036,24 @@
     <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-composition-type-kdl"/>
     <resource>
       <ValueSet>
+        <meta>
+          <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+            <valueCode value="CC-BY-4.0"/>
+          </extension>
+          <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+            <extension url="packageId">
+              <valueId value="de.medizininformatikinitiative.kerndatensatz.patho"/>
+            </extension>
+            <extension url="version">
+              <valueString value="2027.0.0"/>
+            </extension>
+            <extension url="uri">
+              <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"/>
+            </extension>
+          </extension>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"/>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"/>
+        </meta>
         <text>
           <status value="generated"/>
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
@@ -154067,7 +154175,8 @@
           </extension>
         </title>
         <status value="active"/>
-        <date value="2026-12-18T09:20:23+00:00"/>
+        <experimental value="false"/>
+        <date value="2026-12-16"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -154075,9 +154184,12 @@
             <display value="Germany"/>
           </coding>
         </jurisdiction>
+        <effectivePeriod>
+          <start value="2027"/>
+        </effectivePeriod>
         <expansion>
-          <identifier value="urn:uuid:06b748f7-8ab0-46d3-be95-c51fc01a8cf2"/>
-          <timestamp value="2026-12-18T09:24:07+00:00"/>
+          <identifier value="urn:uuid:943412ce-eb2b-41d0-b867-27ff81fdbf48"/>
+          <timestamp value="2026-12-18T09:33:28+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -154095,6 +154207,10 @@
           <parameter>
             <name value="excludeNested"/>
             <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
@@ -154123,6 +154239,24 @@
     <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-composition-type-kdl"/>
     <resource>
       <ValueSet>
+        <meta>
+          <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+            <valueCode value="CC-BY-4.0"/>
+          </extension>
+          <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+            <extension url="packageId">
+              <valueId value="de.medizininformatikinitiative.kerndatensatz.patho"/>
+            </extension>
+            <extension url="version">
+              <valueString value="2027.0.0"/>
+            </extension>
+            <extension url="uri">
+              <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"/>
+            </extension>
+          </extension>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"/>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"/>
+        </meta>
         <text>
           <status value="generated"/>
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
@@ -154244,7 +154378,8 @@
           </extension>
         </title>
         <status value="active"/>
-        <date value="2026-12-18T09:20:23+00:00"/>
+        <experimental value="false"/>
+        <date value="2026-12-16"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -154252,9 +154387,12 @@
             <display value="Germany"/>
           </coding>
         </jurisdiction>
+        <effectivePeriod>
+          <start value="2027"/>
+        </effectivePeriod>
         <expansion>
-          <identifier value="urn:uuid:06b748f7-8ab0-46d3-be95-c51fc01a8cf2"/>
-          <timestamp value="2026-12-18T09:24:07+00:00"/>
+          <identifier value="urn:uuid:943412ce-eb2b-41d0-b867-27ff81fdbf48"/>
+          <timestamp value="2026-12-18T09:33:28+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -154272,6 +154410,10 @@
           <parameter>
             <name value="excludeNested"/>
             <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
@@ -154300,6 +154442,24 @@
     <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-composition-type-kdl"/>
     <resource>
       <ValueSet>
+        <meta>
+          <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+            <valueCode value="CC-BY-4.0"/>
+          </extension>
+          <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+            <extension url="packageId">
+              <valueId value="de.medizininformatikinitiative.kerndatensatz.patho"/>
+            </extension>
+            <extension url="version">
+              <valueString value="2027.0.0"/>
+            </extension>
+            <extension url="uri">
+              <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"/>
+            </extension>
+          </extension>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"/>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"/>
+        </meta>
         <text>
           <status value="generated"/>
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
@@ -154421,7 +154581,8 @@
           </extension>
         </title>
         <status value="active"/>
-        <date value="2026-12-18T09:20:23+00:00"/>
+        <experimental value="false"/>
+        <date value="2026-12-16"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -154429,9 +154590,12 @@
             <display value="Germany"/>
           </coding>
         </jurisdiction>
+        <effectivePeriod>
+          <start value="2027"/>
+        </effectivePeriod>
         <expansion>
-          <identifier value="urn:uuid:9b37679c-2318-42f1-8da4-5ff96480b028"/>
-          <timestamp value="2026-12-18T09:24:07+00:00"/>
+          <identifier value="urn:uuid:2714c591-486f-4ed7-ab90-7e91c2b08f53"/>
+          <timestamp value="2026-12-18T09:33:29+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -154449,6 +154613,10 @@
           <parameter>
             <name value="excludeNested"/>
             <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
@@ -154631,9 +154799,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:4705e628-0950-4ee9-b303-10065d4dc168"/>
-          <timestamp value="2026-12-18T09:24:07+00:00"/>
+          <identifier value="urn:uuid:2552874f-bf44-4239-91db-745cf29b6017"/>
+          <timestamp value="2026-12-18T09:33:29+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -154647,6 +154816,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -154847,9 +155028,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:4705e628-0950-4ee9-b303-10065d4dc168"/>
-          <timestamp value="2026-12-18T09:24:07+00:00"/>
+          <identifier value="urn:uuid:2552874f-bf44-4239-91db-745cf29b6017"/>
+          <timestamp value="2026-12-18T09:33:29+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -154863,6 +155045,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -155063,9 +155257,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:d2c446e6-8bb3-48b8-a5c3-5fa8ff805a6c"/>
-          <timestamp value="2026-12-18T09:24:08+00:00"/>
+          <identifier value="urn:uuid:274df25f-ee4c-46ca-9191-772802e84a0e"/>
+          <timestamp value="2026-12-18T09:33:30+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -155079,6 +155274,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -155379,9 +155586,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:ab55197e-3762-4198-a192-81d489c54a9b"/>
-          <timestamp value="2026-12-18T09:24:08+00:00"/>
+          <identifier value="urn:uuid:f580f5ec-475b-44d7-8679-abb032636342"/>
+          <timestamp value="2026-12-18T09:33:30+00:00"/>
           <total value="10"/>
           <offset value="0"/>
           <parameter>
@@ -155395,6 +155603,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -155720,9 +155940,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:ab55197e-3762-4198-a192-81d489c54a9b"/>
-          <timestamp value="2026-12-18T09:24:08+00:00"/>
+          <identifier value="urn:uuid:f580f5ec-475b-44d7-8679-abb032636342"/>
+          <timestamp value="2026-12-18T09:33:30+00:00"/>
           <total value="10"/>
           <offset value="0"/>
           <parameter>
@@ -155736,6 +155957,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -156061,9 +156294,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:9f2d0d9b-bfec-4482-a226-8488b2b907e1"/>
-          <timestamp value="2026-12-18T09:24:09+00:00"/>
+          <identifier value="urn:uuid:b9b8dbe3-6c76-498f-8e85-e32420ec78fc"/>
+          <timestamp value="2026-12-18T09:33:31+00:00"/>
           <total value="10"/>
           <offset value="0"/>
           <parameter>
@@ -156077,6 +156311,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -156302,9 +156548,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:08d8bec1-1112-4cc9-b5de-83f76e9d5ed7"/>
-          <timestamp value="2026-12-18T09:24:10+00:00"/>
+          <identifier value="urn:uuid:66be92d6-e36c-460a-818b-a45a27f0c6af"/>
+          <timestamp value="2026-12-18T09:33:31+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -156318,6 +156565,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -156518,9 +156777,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:08d8bec1-1112-4cc9-b5de-83f76e9d5ed7"/>
-          <timestamp value="2026-12-18T09:24:10+00:00"/>
+          <identifier value="urn:uuid:66be92d6-e36c-460a-818b-a45a27f0c6af"/>
+          <timestamp value="2026-12-18T09:33:31+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -156534,6 +156794,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -156734,9 +157006,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:ec9d0b04-0da0-4fcb-8acb-56972b77489f"/>
-          <timestamp value="2026-12-18T09:24:10+00:00"/>
+          <identifier value="urn:uuid:f5008bbb-5089-47a5-a2f9-f3d169e3758f"/>
+          <timestamp value="2026-12-18T09:33:32+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -156750,6 +157023,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -176850,9 +177135,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:dd0530e8-50f8-497c-b4bc-84f30fdb8dd0"/>
-          <timestamp value="2026-12-18T09:24:11+00:00"/>
+          <identifier value="urn:uuid:56bc08ab-0356-4dda-abe8-efa7fb322159"/>
+          <timestamp value="2026-12-18T09:33:32+00:00"/>
           <total value="129419"/>
           <offset value="0"/>
           <parameter>
@@ -176866,6 +177152,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -201941,9 +202239,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:dd0530e8-50f8-497c-b4bc-84f30fdb8dd0"/>
-          <timestamp value="2026-12-18T09:24:11+00:00"/>
+          <identifier value="urn:uuid:56bc08ab-0356-4dda-abe8-efa7fb322159"/>
+          <timestamp value="2026-12-18T09:33:32+00:00"/>
           <total value="129419"/>
           <offset value="0"/>
           <parameter>
@@ -201957,6 +202256,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -227032,9 +227343,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:eaca3d2b-08eb-46de-bca8-1ebf8470ee22"/>
-          <timestamp value="2026-12-18T09:24:12+00:00"/>
+          <identifier value="urn:uuid:81698efb-396b-4b7b-b1f2-a3737fb2145a"/>
+          <timestamp value="2026-12-18T09:33:33+00:00"/>
           <total value="129419"/>
           <offset value="0"/>
           <parameter>
@@ -227048,6 +227360,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -252123,9 +252447,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:772f28b9-36a7-4469-a1f9-4c8a83f4b5b8"/>
-          <timestamp value="2026-12-18T09:24:12+00:00"/>
+          <identifier value="urn:uuid:58393466-39db-4e2f-9a43-3c8fb6a1990a"/>
+          <timestamp value="2026-12-18T09:33:34+00:00"/>
           <total value="5096"/>
           <offset value="0"/>
           <parameter>
@@ -252139,6 +252464,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -277214,9 +277551,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:772f28b9-36a7-4469-a1f9-4c8a83f4b5b8"/>
-          <timestamp value="2026-12-18T09:24:12+00:00"/>
+          <identifier value="urn:uuid:58393466-39db-4e2f-9a43-3c8fb6a1990a"/>
+          <timestamp value="2026-12-18T09:33:34+00:00"/>
           <total value="5096"/>
           <offset value="0"/>
           <parameter>
@@ -277230,6 +277568,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -302305,9 +302655,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:03139029-a8ee-4e1f-bd5f-840cc154f97b"/>
-          <timestamp value="2026-12-18T09:24:13+00:00"/>
+          <identifier value="urn:uuid:357a2b53-80f2-4152-a9e3-100780ff9e0b"/>
+          <timestamp value="2026-12-18T09:33:35+00:00"/>
           <total value="5096"/>
           <offset value="0"/>
           <parameter>
@@ -302321,6 +302672,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -307342,6 +307705,24 @@
     <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-category-hl7"/>
     <resource>
       <ValueSet>
+        <meta>
+          <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+            <valueCode value="CC-BY-4.0"/>
+          </extension>
+          <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+            <extension url="packageId">
+              <valueId value="de.medizininformatikinitiative.kerndatensatz.patho"/>
+            </extension>
+            <extension url="version">
+              <valueString value="2027.0.0"/>
+            </extension>
+            <extension url="uri">
+              <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"/>
+            </extension>
+          </extension>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"/>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"/>
+        </meta>
         <text>
           <status value="generated"/>
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
@@ -307443,7 +307824,7 @@
         </title>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-18T09:20:23+00:00"/>
+        <date value="2026-12-16"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -307451,9 +307832,12 @@
             <display value="Germany"/>
           </coding>
         </jurisdiction>
+        <effectivePeriod>
+          <start value="2027"/>
+        </effectivePeriod>
         <expansion>
-          <identifier value="urn:uuid:fb1036be-29de-444d-a881-1daa3330f034"/>
-          <timestamp value="2026-12-18T09:24:14+00:00"/>
+          <identifier value="urn:uuid:9c8a5cd5-4125-433f-aec7-4061cce6627d"/>
+          <timestamp value="2026-12-18T09:33:35+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -307471,6 +307855,10 @@
           <parameter>
             <name value="excludeNested"/>
             <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
@@ -307494,6 +307882,24 @@
     <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-category-hl7"/>
     <resource>
       <ValueSet>
+        <meta>
+          <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+            <valueCode value="CC-BY-4.0"/>
+          </extension>
+          <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+            <extension url="packageId">
+              <valueId value="de.medizininformatikinitiative.kerndatensatz.patho"/>
+            </extension>
+            <extension url="version">
+              <valueString value="2027.0.0"/>
+            </extension>
+            <extension url="uri">
+              <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"/>
+            </extension>
+          </extension>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"/>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"/>
+        </meta>
         <text>
           <status value="generated"/>
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
@@ -307595,7 +308001,7 @@
         </title>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-18T09:20:23+00:00"/>
+        <date value="2026-12-16"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -307603,9 +308009,12 @@
             <display value="Germany"/>
           </coding>
         </jurisdiction>
+        <effectivePeriod>
+          <start value="2027"/>
+        </effectivePeriod>
         <expansion>
-          <identifier value="urn:uuid:fb1036be-29de-444d-a881-1daa3330f034"/>
-          <timestamp value="2026-12-18T09:24:14+00:00"/>
+          <identifier value="urn:uuid:9c8a5cd5-4125-433f-aec7-4061cce6627d"/>
+          <timestamp value="2026-12-18T09:33:35+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -307623,6 +308032,10 @@
           <parameter>
             <name value="excludeNested"/>
             <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
@@ -307646,6 +308059,24 @@
     <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-category-hl7"/>
     <resource>
       <ValueSet>
+        <meta>
+          <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+            <valueCode value="CC-BY-4.0"/>
+          </extension>
+          <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+            <extension url="packageId">
+              <valueId value="de.medizininformatikinitiative.kerndatensatz.patho"/>
+            </extension>
+            <extension url="version">
+              <valueString value="2027.0.0"/>
+            </extension>
+            <extension url="uri">
+              <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-patho"/>
+            </extension>
+          </extension>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"/>
+          <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"/>
+        </meta>
         <text>
           <status value="generated"/>
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
@@ -307747,7 +308178,7 @@
         </title>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-18T09:20:23+00:00"/>
+        <date value="2026-12-16"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -307755,9 +308186,12 @@
             <display value="Germany"/>
           </coding>
         </jurisdiction>
+        <effectivePeriod>
+          <start value="2027"/>
+        </effectivePeriod>
         <expansion>
-          <identifier value="urn:uuid:dc38c4d4-014a-47f6-8967-d099e42cdd7f"/>
-          <timestamp value="2026-12-18T09:24:14+00:00"/>
+          <identifier value="urn:uuid:ff67c070-1bec-4f08-a196-481aada61016"/>
+          <timestamp value="2026-12-18T09:33:35+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -307775,6 +308209,10 @@
           <parameter>
             <name value="excludeNested"/>
             <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
@@ -308012,9 +308450,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:dfd710a2-7935-4190-aafb-16f0e8cc53e5"/>
-          <timestamp value="2026-12-18T09:24:14+00:00"/>
+          <identifier value="urn:uuid:f339c82d-9d92-4071-bbc6-1ce4159efe9f"/>
+          <timestamp value="2026-12-18T09:33:35+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -308028,6 +308467,22 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -308303,9 +308758,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:dfd710a2-7935-4190-aafb-16f0e8cc53e5"/>
-          <timestamp value="2026-12-18T09:24:14+00:00"/>
+          <identifier value="urn:uuid:f339c82d-9d92-4071-bbc6-1ce4159efe9f"/>
+          <timestamp value="2026-12-18T09:33:35+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -308319,6 +308775,22 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -308594,9 +309066,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:032dcb81-5e8d-4881-bf18-f0e25cd907cc"/>
-          <timestamp value="2026-12-18T09:24:15+00:00"/>
+          <identifier value="urn:uuid:9ccafab1-2d5e-458b-bfef-07524e2d477d"/>
+          <timestamp value="2026-12-18T09:33:36+00:00"/>
           <total value="8"/>
           <offset value="0"/>
           <parameter>
@@ -308610,6 +309083,22 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -308825,9 +309314,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:f1c620cd-8e44-48d9-a119-1da854d44008"/>
-          <timestamp value="2026-12-18T09:24:15+00:00"/>
+          <identifier value="urn:uuid:18aacd51-8b6c-4481-8a7e-1c11805ff29c"/>
+          <timestamp value="2026-12-18T09:33:36+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -308841,6 +309331,22 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -309041,9 +309547,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:f1c620cd-8e44-48d9-a119-1da854d44008"/>
-          <timestamp value="2026-12-18T09:24:15+00:00"/>
+          <identifier value="urn:uuid:18aacd51-8b6c-4481-8a7e-1c11805ff29c"/>
+          <timestamp value="2026-12-18T09:33:36+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -309057,6 +309564,22 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -309257,9 +309780,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:e79c7b6c-b291-48e1-90a9-d3ebfe99bf9b"/>
-          <timestamp value="2026-12-18T09:24:15+00:00"/>
+          <identifier value="urn:uuid:b115b9d7-b5f5-49b8-aed4-4d2448275026"/>
+          <timestamp value="2026-12-18T09:33:37+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -309273,6 +309797,22 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -329383,9 +329923,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:c194ea75-e034-46b8-aae0-5c7a18bb9dd5"/>
-          <timestamp value="2026-12-18T09:24:16+00:00"/>
+          <identifier value="urn:uuid:3d675a5b-3b9d-4499-9c22-82753bfdd5de"/>
+          <timestamp value="2026-12-18T09:33:37+00:00"/>
           <total value="6826"/>
           <offset value="0"/>
           <parameter>
@@ -329407,6 +329948,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -354492,9 +355045,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:c194ea75-e034-46b8-aae0-5c7a18bb9dd5"/>
-          <timestamp value="2026-12-18T09:24:16+00:00"/>
+          <identifier value="urn:uuid:3d675a5b-3b9d-4499-9c22-82753bfdd5de"/>
+          <timestamp value="2026-12-18T09:33:37+00:00"/>
           <total value="6826"/>
           <offset value="0"/>
           <parameter>
@@ -354516,6 +355070,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>
@@ -379601,9 +380167,10 @@
           </extension>
         </title>
         <status value="active"/>
+        <experimental value="false"/>
         <expansion>
-          <identifier value="urn:uuid:16b9b9fd-025d-446e-8a39-1e0f6a66edcc"/>
-          <timestamp value="2026-12-18T09:24:17+00:00"/>
+          <identifier value="urn:uuid:e15447f6-5139-441b-bdbc-9385db762b2e"/>
+          <timestamp value="2026-12-18T09:33:38+00:00"/>
           <total value="6826"/>
           <offset value="0"/>
           <parameter>
@@ -379625,6 +380192,18 @@
           <parameter>
             <name value="displayLanguage"/>
             <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://dvmd.de/fhir/CodeSystem/kdl|2025"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0"/>
           </parameter>
           <parameter>
             <name value="excludeNested"/>

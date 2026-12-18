@@ -83,28 +83,54 @@
       "Specimen"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-author": [
-      "StructureDefinition"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition",
+      "ValueSet"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-editor": [
-      "StructureDefinition"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition",
+      "ValueSet"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-endorser": [
-      "StructureDefinition"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition",
+      "ValueSet"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/artifact-purpose": [
+      "ImplementationGuide"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-reviewer": [
-      "StructureDefinition"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition",
+      "ValueSet"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-topic": [
-      "StructureDefinition"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition",
+      "ValueSet"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-usage": [
+      "CapabilityStatement",
+      "ImplementationGuide",
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm": [
-      "StructureDefinition"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition",
+      "ValueSet"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy": [
-      "StructureDefinition"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition",
+      "ValueSet"
     ],
     "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation": [
       "CapabilityStatement.rest.resource",
@@ -115,8 +141,14 @@
     "http://hl7.org/fhir/StructureDefinition/composition-clinicaldocument-versionNumber": [
       "Composition"
     ],
+    "http://hl7.org/fhir/StructureDefinition/cqf-expansionParameters": [
+      "ImplementationGuide"
+    ],
     "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability": [
-      "StructureDefinition"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition",
+      "ValueSet"
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
       "StructureDefinition.snapshot.element.constraint"
@@ -136,6 +168,12 @@
     "http://hl7.org/fhir/StructureDefinition/iso21090-PQ-translation": [
       "Specimen.collection.quantity"
     ],
+    "http://hl7.org/fhir/StructureDefinition/package-source": [
+      "CapabilityStatement.meta",
+      "ImplementationGuide",
+      "StructureDefinition.meta",
+      "ValueSet.meta"
+    ],
     "http://hl7.org/fhir/StructureDefinition/quantity-precision": [
       "Specimen.collection.quantity"
     ],
@@ -143,7 +181,10 @@
       "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod": [
-      "StructureDefinition"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition",
+      "ValueSet"
     ],
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-display-hint": [
       "StructureDefinition.snapshot.element"
@@ -190,14 +231,14 @@
     "http://hl7.org/fhir/StructureDefinition/workflow-relatedArtifact": [
       "DiagnosticReport"
     ],
+    "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters": [
+      "ImplementationGuide.definition"
+    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
-    ],
-    "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment": [
-      "ImplementationGuide.dependsOn"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
       "StructureDefinition.snapshot.element"
@@ -210,6 +251,11 @@
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
       "StructureDefinition.snapshot.element.type.profile"
+    ],
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license": [
+      "CapabilityStatement.meta",
+      "StructureDefinition.meta",
+      "ValueSet.meta"
     ],
     "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung": [
       "Specimen.collection"

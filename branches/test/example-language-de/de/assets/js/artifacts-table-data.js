@@ -18,6 +18,7 @@ window.artifactsTableData = {
       ,"-str-profile": "Diese definieren Einschränkungen für FHIR-Ressourcen für Systeme, die mit dem Implementierungsleitfaden konform sind."
       ,"-term-valueset": "Diese definieren Wertemengen, die von Systemen verwendet werden, die mit dem Implementierungsleitfaden konform sind."
       ,"-ex-example": "Dies sind Beispielinstanzen, die zeigen, wie Daten aussehen könnten, die von Systemen produziert und konsumiert werden, die mit diesem Implementierungsleitfaden konform sind."
+      ,"-other": "Dies sind Ressourcen, die in diesem Implementierungsleitfaden verwendet werden, die in keine der anderen Kategorien passen."
     },
     "rows": [
       { "p":1, "gid":"-dyn-capabilitystatement", "g":"Verhalten: CapabilityStatements", "n":"MII CPS Patho Capability Statement", "i":"mii-cps-patho-capability-statement", "t":"CapabilityStatement", "u":"CapabilityStatement-mii-cps-patho-capability-statement.html", "r":"CapabilityStatement/mii-cps-patho-capability-statement", "d":"<p>The CapabilityStatement describes all mandatory interactions for a system to be conformant to the Pathology Module of the Medical Informatics Initiative</p>" },
@@ -96,7 +97,8 @@ window.artifactsTableData = {
       { "p":6, "gid":"-ex-example", "g":"Beispiel: Beispielinstanzen", "n":"mii-exa-patho-prostate-tru-cut-biopsy-sample", "i":"mii-exa-patho-prostate-tru-cut-biopsy-sample", "t":"Specimen", "u":"Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.html", "r":"Specimen/mii-exa-patho-prostate-tru-cut-biopsy-sample", "d":"<p>Einsendeprobe (Part) A: Prostatastanze aus der rechten lateralen peripheren Zone, in Formalin</p>" },
       { "p":6, "gid":"-ex-example", "g":"Beispiel: Beispielinstanzen", "n":"mii-exa-patho-report", "i":"mii-exa-patho-report", "t":"DiagnosticReport", "u":"DiagnosticReport-mii-exa-patho-report.html", "r":"DiagnosticReport/mii-exa-patho-report", "d":"<p>Pathologie-Befundbericht einer Prostatastanzbiopsie: azinäres Adenokarzinom, ISUP-Gradgruppe 1</p>" },
       { "p":6, "gid":"-ex-example", "g":"Beispiel: Beispielinstanzen", "n":"mii-exa-patho-request", "i":"mii-exa-patho-request", "t":"ServiceRequest", "u":"ServiceRequest-mii-exa-patho-request.html", "r":"ServiceRequest/mii-exa-patho-request", "d":"<p>Untersuchungsauftrag an die Pathologie für eine Prostatastanzbiopsie, mit Anamnese und Problemliste</p>" },
-      { "p":6, "gid":"-ex-example", "g":"Beispiel: Beispielinstanzen", "n":"mii-exa-patho-tissue-length-a", "i":"mii-exa-patho-tissue-length-a", "t":"Observation", "u":"Observation-mii-exa-patho-tissue-length-a.html", "r":"Observation/mii-exa-patho-tissue-length-a", "d":"<p>Makroskopie: Länge des Stanzzylinders A (1,2 cm)</p>" }
+      { "p":6, "gid":"-ex-example", "g":"Beispiel: Beispielinstanzen", "n":"mii-exa-patho-tissue-length-a", "i":"mii-exa-patho-tissue-length-a", "t":"Observation", "u":"Observation-mii-exa-patho-tissue-length-a.html", "r":"Observation/mii-exa-patho-tissue-length-a", "d":"<p>Makroskopie: Länge des Stanzzylinders A (1,2 cm)</p>" },
+      { "p":7, "gid":"-other", "g":"Sonstige", "n":"mii-param-patho-manifest", "i":"mii-param-patho-manifest", "t":"Parameters", "u":"Parameters-mii-param-patho-manifest.html", "r":"Parameters/mii-param-patho-manifest", "d":"" }
     ]
   },
   "en": {
@@ -118,6 +120,7 @@ window.artifactsTableData = {
       ,"-str-profile": "These define constraints on FHIR resources for systems conforming to this implementation guide."
       ,"-term-valueset": "These define sets of codes used by systems conforming to this implementation guide."
       ,"-ex-example": "These are example instances that show what data produced and consumed by systems conforming with this implementation guide might look like."
+      ,"-other": "These are resources that are used within this implementation guide that do not fit into one of the other categories."
     },
     "rows": [
       { "p":1, "gid":"-dyn-capabilitystatement", "g":"Behavior: Capability Statements", "n":"MII CPS Patho Capability Statement", "i":"mii-cps-patho-capability-statement", "t":"CapabilityStatement", "u":"CapabilityStatement-mii-cps-patho-capability-statement.html", "r":"CapabilityStatement/mii-cps-patho-capability-statement", "d":"<p>The CapabilityStatement describes all mandatory interactions for a system to be conformant to the Pathology Module of the Medical Informatics Initiative</p>" },
@@ -196,7 +199,8 @@ window.artifactsTableData = {
       { "p":6, "gid":"-ex-example", "g":"Example: Example Instances", "n":"mii-exa-patho-prostate-tru-cut-biopsy-sample", "i":"mii-exa-patho-prostate-tru-cut-biopsy-sample", "t":"Specimen", "u":"Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample.html", "r":"Specimen/mii-exa-patho-prostate-tru-cut-biopsy-sample", "d":"<p>Submitted specimen (part) A: prostate tru-cut core from the right lateral peripheral zone, in formalin</p>" },
       { "p":6, "gid":"-ex-example", "g":"Example: Example Instances", "n":"mii-exa-patho-report", "i":"mii-exa-patho-report", "t":"DiagnosticReport", "u":"DiagnosticReport-mii-exa-patho-report.html", "r":"DiagnosticReport/mii-exa-patho-report", "d":"<p>Pathology report of a prostate core biopsy: acinar adenocarcinoma, ISUP grade group 1</p>" },
       { "p":6, "gid":"-ex-example", "g":"Example: Example Instances", "n":"mii-exa-patho-request", "i":"mii-exa-patho-request", "t":"ServiceRequest", "u":"ServiceRequest-mii-exa-patho-request.html", "r":"ServiceRequest/mii-exa-patho-request", "d":"<p>Pathology service request for a prostate core biopsy, with history and problem list</p>" },
-      { "p":6, "gid":"-ex-example", "g":"Example: Example Instances", "n":"mii-exa-patho-tissue-length-a", "i":"mii-exa-patho-tissue-length-a", "t":"Observation", "u":"Observation-mii-exa-patho-tissue-length-a.html", "r":"Observation/mii-exa-patho-tissue-length-a", "d":"<p>Macroscopy: length of tissue core A (1.2 cm)</p>" }
+      { "p":6, "gid":"-ex-example", "g":"Example: Example Instances", "n":"mii-exa-patho-tissue-length-a", "i":"mii-exa-patho-tissue-length-a", "t":"Observation", "u":"Observation-mii-exa-patho-tissue-length-a.html", "r":"Observation/mii-exa-patho-tissue-length-a", "d":"<p>Macroscopy: length of tissue core A (1.2 cm)</p>" },
+      { "p":7, "gid":"-other", "g":"Other", "n":"mii-param-patho-manifest", "i":"mii-param-patho-manifest", "t":"Parameters", "u":"Parameters-mii-param-patho-manifest.html", "r":"Parameters/mii-param-patho-manifest", "d":"" }
     ]
   }
 };
