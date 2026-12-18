@@ -8,6 +8,8 @@
 
 -------
 
+Language: de
+
 Profil: [MII PR Patho Problem List Item](StructureDefinition-mii-pr-patho-problem-list-item.md) version: 2027.0.0
 
 **category**: Problem List Item
@@ -27,6 +29,7 @@ Profil: [MII PR Patho Problem List Item](StructureDefinition-mii-pr-patho-proble
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item|2027.0.0"]
   },
+  "language" : "de",
   "category" : [{
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/condition-category",

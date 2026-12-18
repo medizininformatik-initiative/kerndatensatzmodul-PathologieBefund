@@ -8,6 +8,8 @@
 
 -------
 
+Language: de
+
 Profil: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) version: 2027.0.0
 
 **identifier**: Placer Identifier/OP25_311_A, Filler Identifier/E_25_311_A
@@ -52,6 +54,7 @@ Radikalprostatektomie-Praeparat, Tumorregion rechte apikale periphere Zone (post
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"]
   },
+  "language" : "de",
   "identifier" : [{
     "type" : {
       "coding" : [{

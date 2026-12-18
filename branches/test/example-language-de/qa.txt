@@ -1,16 +1,16 @@
 MII_IG_Modul_Patho : Validation Results
 =========================================
 
-err = 0, warn = 389, info = 3896, broken links = 0
+err = 0, warn = 389, info = 3904, broken links = 0
 IG Publisher Version: 3.0.11 Out of date - current version is null
-Generated Fri Dec 18 09:55:29 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-patho)
+Generated Fri Dec 18 10:06:08 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-patho)
  Build Errors : 0 / 8 / 0
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/BodyStructure-mii-exa-patho-left-breast-body-structure : 0 / 0 / 18
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/BodyStructure-mii-exa-patho-prostate-body-structure : 0 / 0 / 13
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/CapabilityStatement-mii-cps-patho-capability-statement : 0 / 8 / 147
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Composition-mii-exa-patho-composition : 0 / 4 / 10
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-1 : 0 / 0 / 3
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-2 : 0 / 0 / 3
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-1 : 0 / 0 / 5
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-2 : 0 / 0 / 5
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/DiagnosticReport-mii-exa-patho-report : 0 / 2 / 7
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Encounter-mii-exa-patho-encounter-12345 : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Encounter-mii-exa-patho-encounter-34555 : 0 / 0 / 4
@@ -40,11 +40,11 @@ Generated Fri Dec 18 09:55:29 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Practitioner-mii-exa-patho-practitioner-34456 : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Practitioner-mii-exa-patho-practitioner-765879 : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/ServiceRequest-mii-exa-patho-request : 0 / 1 / 5
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-breast-resection-sample : 0 / 5 / 16
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-breast-resection-sample : 0 / 5 / 18
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-block : 0 / 4 / 17
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE : 0 / 4 / 17
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-biopsy-schnitt-p63 : 0 / 3 / 16
- /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-resection-sample : 0 / 5 / 10
+ /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-resection-sample : 0 / 5 / 12
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/Specimen-mii-exa-patho-prostate-tru-cut-biopsy-sample : 0 / 5 / 12
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/StructureDefinition-mii-lm-patho-logical-model : 0 / 199 / 141
  /home/runner/work/kerndatensatzmodul-PathologieBefund/kerndatensatzmodul-PathologieBefund/fsh-generated/resources/StructureDefinition-mii-pr-patho-active-problems-list : 0 / 2 / 86
@@ -302,10 +302,14 @@ WARNING: IG: "The narrative includes custom content for the default language (de
 
 
 == fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-1.json ==
+INFORMATION: Condition/mii-exa-patho-problem-list-item-1: Condition.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Condition/mii-exa-patho-problem-list-item-1: Condition.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: Coding.display: Unused 'en' translation 'Malignant neoplastic disease (disorder)' -> 'Malignant neoplastic disease (disorder)'
 
 
 == fsh-generated/resources/Condition-mii-exa-patho-problem-list-item-2.json ==
+INFORMATION: Condition/mii-exa-patho-problem-list-item-2: Condition.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Condition/mii-exa-patho-problem-list-item-2: Condition.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: Coding.display: Unused 'en' translation 'History of malignant neoplasm (situation)' -> 'History of malignant neoplasm (situation)'
 
 
@@ -610,6 +614,8 @@ INFORMATION: Coding.display: Unused 'en' translation 'Pathology consultation, co
 
 
 == fsh-generated/resources/Specimen-mii-exa-patho-breast-resection-sample.json ==
+INFORMATION: Specimen/mii-exa-patho-breast-resection-sample: Specimen.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Specimen/mii-exa-patho-breast-resection-sample: Specimen.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: Specimen/mii-exa-patho-breast-resection-sample: Specimen.extension[0].extension[0].value.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://snomed.info/sct#735083009 for language(s) 'de'. The display is 'Part of left breast' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-breast-resection-sample: Specimen.extension[1].extension[0].value.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://snomed.info/sct#3680001000004109 for language(s) 'de'. The display is 'Anterior surgical margin' which is a valid display for the default language
 INFORMATION: Specimen/mii-exa-patho-breast-resection-sample: Specimen.extension[2].extension[0].value.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://snomed.info/sct#880001000004108 for language(s) 'de'. The display is 'Distal surgical margin' which is a valid display for the default language
@@ -696,6 +702,8 @@ INFORMATION: Coding.display: Unused 'en' translation 'Microscope slide (physical
 
 
 == fsh-generated/resources/Specimen-mii-exa-patho-prostate-resection-sample.json ==
+INFORMATION: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
+INFORMATION: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.identifier[0].system: URL-Wert 'https://urologie.example-hospital.de/fhir/specimen/placer' löst nicht auf
 WARNING: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.identifier[1].system: URL-Wert 'https://pathologie.example-hospital.de/fhir/fn/befundbericht' löst nicht auf
 WARNING: Specimen/mii-exa-patho-prostate-resection-sample: Specimen.accessionIdentifier.system: URL-Wert 'https://pathologie.example-hospital.de/fhir/fn/befundbericht' löst nicht auf
