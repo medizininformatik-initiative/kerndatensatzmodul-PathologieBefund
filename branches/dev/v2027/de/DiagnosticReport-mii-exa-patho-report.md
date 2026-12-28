@@ -8,6 +8,8 @@
 
 -------
 
+Language: de
+
 Profil: [MII PR Patho Report](StructureDefinition-mii-pr-patho-report.md) version: 2027.0.0
 
 ### Pathology synoptic report 
@@ -50,6 +52,7 @@ Gut differenziertes azinäres Adenokarzinom der Prostata, ISUP-Gradgruppe 1
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report|2027.0.0"]
   },
+  "language" : "de",
   "identifier" : [{
     "type" : {
       "coding" : [{
@@ -144,6 +147,7 @@ Gut differenziertes azinäres Adenokarzinom der Prostata, ISUP-Gradgruppe 1
   {
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+      "version" : "2019",
       "code" : "8140/3",
       "display" : "Adenokarzinom o.n.A."
     }]

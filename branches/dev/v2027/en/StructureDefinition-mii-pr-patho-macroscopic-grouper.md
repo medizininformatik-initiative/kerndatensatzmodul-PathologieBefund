@@ -83,7 +83,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-patho-macr
     }]
   },
   "status" : "active",
-  "date" : "2026-12-17T11:17:45+00:00",
+  "date" : "2026-12-28T14:28:42+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{

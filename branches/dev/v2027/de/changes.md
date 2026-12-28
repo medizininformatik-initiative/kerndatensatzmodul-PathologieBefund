@@ -14,6 +14,8 @@
 * `documentation` Terminologien: Abschnitt Färbeergebnisse ergänzt (Finding mit Specimen-Referenz, IHC/ISH nach Modul Molekulares Tumorboard, Signalzählung bei ISH) (#273)
 * `changed` Abhängigkeiten Meta und Basismodul auf 2027.0.0; Specimen erbt das Profil Bioprobe - Core jetzt aus dem Basismodul, die Abhängigkeit zum Modul Biobank entfällt
 * `fix` Beispiele: SNOMED-CT-Displays auf die deutschen Bezeichnungen umgestellt (Gewebeblock-Probe, Gewebeschnitt, Immunhistologische Färbung, Neutral gepuffertes Formalin, Paraffinwachs)
+* `changed` ValueSets: SNOMED-CT-Codes sind auf die deutsche Edition 2026-11-15 festgelegt (`http://snomed.info/sct/11000274103/version/20261115`), gemäß der [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy) des Kerndatensatzes; Expansionen sind damit reproduzierbar. Profile und Instanzen verwenden weiterhin die System-URI ohne Version.
+* `fix` Beispiele: Instanzen mit deutschen Bezeichnungen tragen `language = de`; ICD-O-3-Codings nennen die Revision 2019
 
 ### 2027.0.0-ballot.rc1
 

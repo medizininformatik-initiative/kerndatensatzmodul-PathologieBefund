@@ -8,6 +8,8 @@
 
 -------
 
+Language: de
+
 Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) version: 2027.0.0
 
 **identifier**: Filler Identifier/E12345_21-A1-p63
@@ -56,6 +58,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
   "meta" : {
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"]
   },
+  "language" : "de",
   "identifier" : [{
     "type" : {
       "coding" : [{
@@ -74,6 +77,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
   "type" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "430856003",
       "display" : "Gewebeschnitt"
     }]
@@ -128,6 +132,7 @@ Profile: [MII PR Patho Specimen](StructureDefinition-mii-pr-patho-specimen.md) v
     "procedure" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "13269000",
         "display" : "Immunhistologische Färbung"
       }]

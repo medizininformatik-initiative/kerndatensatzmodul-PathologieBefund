@@ -55,7 +55,7 @@
     }]
   },
   "status" : "active",
-  "date" : "2026-12-17T11:17:45+00:00",
+  "date" : "2026-12-28T14:28:42+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "_publisher" : {
     "extension" : [{
@@ -105,6 +105,7 @@
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "706821004",
         "display" : "Scanner"
