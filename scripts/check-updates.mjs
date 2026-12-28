@@ -28,6 +28,7 @@
 import { readFileSync, readdirSync, existsSync, appendFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { readSushiDependencies } from "./sushi-dependencies.mjs";
 
 // ---------------------------------------------------------------------------
 // Pure functions (unit-tested in check-updates.test.mjs — keep them offline)
@@ -39,27 +40,54 @@ export function normalizeVersion(v) {
   return v.replace(/^v/, "").trim();
 }
 
+/** Split "2027.0.0-ballot+b1" into ["2027.0.0", "ballot"]; pre is null for a release. */
+function splitPreRelease(v) {
+  const s = normalizeVersion(v).replace(/\+.*$/, "");
+  const dash = s.indexOf("-");
+  return dash === -1 ? [s, null] : [s.slice(0, dash), s.slice(dash + 1)];
+}
+
 /**
- * Compare two dotted numeric versions segment by segment (numeric, so
- * "0.10.0" > "0.9.0" — a plain string sort gets this wrong).
- * Returns -1, 0 or 1. Non-numeric segments fall back to string compare.
+ * Compare dot-separated identifiers: numeric ones numerically (so
+ * "0.10.0" > "0.9.0" — a plain string sort gets this wrong), others as
+ * strings, a missing one as `missing`.
  */
-export function compareVersions(a, b) {
-  const as = normalizeVersion(a).split(".");
-  const bs = normalizeVersion(b).split(".");
+function compareIdentifiers(as, bs, missing) {
   const len = Math.max(as.length, bs.length);
   for (let i = 0; i < len; i++) {
-    const x = as[i] ?? "0";
-    const y = bs[i] ?? "0";
+    const x = as[i] ?? missing;
+    const y = bs[i] ?? missing;
+    if (x === y) continue;
+    if (x === null) return -1;
+    if (y === null) return 1;
     const nx = Number(x);
     const ny = Number(y);
     if (Number.isFinite(nx) && Number.isFinite(ny)) {
       if (nx !== ny) return nx < ny ? -1 : 1;
-    } else if (x !== y) {
+    } else if (Number.isFinite(nx) !== Number.isFinite(ny)) {
+      return Number.isFinite(nx) ? -1 : 1; // numeric identifiers sort first
+    } else {
       return x < y ? -1 : 1;
     }
   }
   return 0;
+}
+
+/**
+ * Compare two versions. Returns -1, 0 or 1. The release part compares per
+ * segment (a missing segment counts as 0); a pre-release sorts BEFORE its
+ * release and AFTER every older release, as in SemVer 2.0.0 §11 — so
+ * "2027.0.0-ballot" is newer than "2026.0.0" and older than "2027.0.0".
+ */
+export function compareVersions(a, b) {
+  const [aCore, aPre] = splitPreRelease(a);
+  const [bCore, bPre] = splitPreRelease(b);
+  const core = compareIdentifiers(aCore.split("."), bCore.split("."), "0");
+  if (core !== 0) return core;
+  if (aPre === bPre) return 0;
+  if (aPre === null) return 1;
+  if (bPre === null) return -1;
+  return compareIdentifiers(aPre.split("."), bPre.split("."), null);
 }
 
 /**
@@ -95,23 +123,22 @@ export function parseWorkflowEnvPin(yamlText, key) {
 
 /**
  * Parse the `dependencies:` block of a sushi-config.yaml into { id: version }.
- * Taken over from the MII KDS sample IG's scripts/check-updates.py: only pinned
- * (version starts with a digit), non-commented entries count; the block ends
- * at the first non-indented line.
+ * Only pinned entries count (the version starts with a digit); floating labels
+ * such as `current` are left out. Every form SUSHI accepts is read, the long
+ * one included (#95):
+ *
+ *   de.basisprofil.r4: 1.5.4
+ *   de.ihe-d.terminology:
+ *     version: 3.0.1
+ *     uri: http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology
+ *
+ * The block itself is read by scripts/sushi-dependencies.mjs, shared with
+ * convention-check.mjs.
  */
 export function parseSushiDependencies(yamlText) {
   const deps = {};
-  let inBlock = false;
-  for (const line of yamlText.split("\n")) {
-    if (/^dependencies:/.test(line)) {
-      inBlock = true;
-      continue;
-    }
-    if (!inBlock) continue;
-    if (/^\S/.test(line)) break; // end of the dependencies block
-    if (line.trimStart().startsWith("#")) continue;
-    const m = line.match(/^\s+([a-z0-9.\-]+):\s*([0-9][^\s#]*)/);
-    if (m) deps[m[1]] = m[2];
+  for (const { name, version } of readSushiDependencies(yamlText)) {
+    if (/^[0-9]/.test(version)) deps[name] = version;
   }
   return deps;
 }
@@ -195,13 +222,18 @@ export function resolveTemplateLatest(pkgMeta, latestRelease) {
   return { latest: null, source: "not yet published" };
 }
 
-/** Row status: ok | update available | pin not found | lookup failed. */
+/**
+ * Row status: ok | update available | ahead of latest release |
+ * pin not found | lookup failed. "ahead" is a pin on a pre-release newer than
+ * the newest release (e.g. meta 2027.0.0-ballot while 2026.0.0 is the latest
+ * release) — never a proposal to go back.
+ */
 export function statusFor(pinned, latest) {
   if (pinned == null) return "pin not found";
   if (latest == null) return "lookup failed";
-  return normalizeVersion(pinned) === normalizeVersion(latest)
-    ? "ok"
-    : "update available";
+  const c = compareVersions(pinned, latest);
+  if (c === 0) return "ok";
+  return c > 0 ? "ahead of latest release" : "update available";
 }
 
 /**

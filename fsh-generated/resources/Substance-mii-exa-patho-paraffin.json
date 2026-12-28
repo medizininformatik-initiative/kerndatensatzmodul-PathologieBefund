@@ -6,12 +6,14 @@
       "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance"
     ]
   },
+  "language": "de",
   "code": {
     "coding": [
       {
         "code": "311731000",
         "system": "http://snomed.info/sct",
-        "display": "Paraffin wax"
+        "version": "http://snomed.info/sct/11000274103/version/20261115",
+        "display": "Paraffinwachs"
       }
     ]
   }

@@ -147,6 +147,33 @@ test("a floating dependency pin fails M7 on every branch", () => {
   assert.ok(ids(findings, "fail").includes("M7 no floating pins"));
 });
 
+// #95: a long-form entry (version + uri) is one dependency under its own name.
+// Before, its `version:` and `uri:` lines were read as two more dependencies,
+// so M7 named "version" instead of the floating dependency.
+const IHE_LONG = `  de.ihe-d.terminology:
+    version: 3.0.1
+    uri: http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology
+`;
+
+test("readDependencies reads SUSHI's long form as one dependency (#95)", () => {
+  assert.deepEqual(readDependencies(CONCRETE + IHE_LONG), [
+    { name: "de.basisprofil.r4", version: "1.5.4" },
+    { name: "de.ihe-d.terminology", version: "3.0.1" },
+  ]);
+  const { ok, findings } = evaluate({ sushiConfig: CONCRETE + IHE_LONG, igIni: CONCRETE_IGINI, release: true });
+  assert.equal(ok, true);
+  assert.ok(ids(findings, "pass").includes("M7 no floating pins"));
+});
+
+test("a floating long-form version fails M7 under the dependency's own name (#95)", () => {
+  const floating = CONCRETE + IHE_LONG.replace("version: 3.0.1", "version: current");
+  const { ok, findings } = evaluate({ sushiConfig: floating, igIni: CONCRETE_IGINI, release: false });
+  assert.equal(ok, false);
+  const m7 = findings.find((f) => f.id === "M7 no floating pins");
+  assert.equal(m7.status, "fail");
+  assert.equal(m7.observed, "dependency de.ihe-d.terminology: current");
+});
+
 test("a floating ig.ini template fails M7", () => {
   const igIni = "template = fhir2.base.template#current\n";
   const { ok, findings } = evaluate({ sushiConfig: CONCRETE, igIni, release: false });

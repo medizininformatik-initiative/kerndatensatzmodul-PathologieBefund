@@ -3,7 +3,7 @@
   "id": "mii-exa-patho-prostate-resection-sample",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0-ballot"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
     ]
   },
   "type": {
@@ -42,11 +42,13 @@
         {
           "code": "26294005",
           "system": "http://snomed.info/sct",
-          "display": "Radical prostatectomy"
+          "version": "http://snomed.info/sct/11000274103/version/20261115",
+          "display": "Radikale Prostatektomie"
         }
       ]
     }
   },
+  "language": "de",
   "identifier": [
     {
       "type": {

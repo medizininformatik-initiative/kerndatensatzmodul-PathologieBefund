@@ -21,6 +21,7 @@
 
 import { readFileSync, existsSync, appendFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
+import { readSushiDependencies } from "./sushi-dependencies.mjs";
 
 // The machine-readable marker an OPTIONAL (0..1) page carries until the module
 // decides to keep or remove it — see docs/optional-pages.md. Deleting the
@@ -56,21 +57,13 @@ export function readTopLevel(yaml, key) {
   return v;
 }
 
-/** Read the `dependencies:` block as an array of { name, version }. */
+/**
+ * Read the `dependencies:` block as an array of { name, version }, floating
+ * labels included (M7 has to see them). Short and long form (#95) alike; see
+ * scripts/sushi-dependencies.mjs.
+ */
 export function readDependencies(yaml) {
-  const lines = yaml.split(/\r?\n/);
-  const out = [];
-  let inBlock = false;
-  for (const line of lines) {
-    if (/^dependencies:\s*(#.*)?$/.test(line)) { inBlock = true; continue; }
-    if (!inBlock) continue;
-    if (/^\S/.test(line)) break; // dedent → block ended
-    const m = line.match(/^\s+([A-Za-z0-9._-]+):\s*(.*?)\s*(#.*)?$/);
-    if (!m) continue;
-    let ver = m[2].trim().replace(/^["']|["']$/g, "");
-    out.push({ name: m[1], version: ver });
-  }
-  return out;
+  return readSushiDependencies(yaml);
 }
 
 /** Read `template = ...` from ig.ini. */

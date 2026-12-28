@@ -3,7 +3,7 @@
   "id": "mii-exa-patho-breast-resection-sample",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0-ballot"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen|2027.0.0"
     ]
   },
   "type": {
@@ -42,11 +42,13 @@
         {
           "code": "237371007",
           "system": "http://snomed.info/sct",
-          "display": "Wide local excision of breast lesion"
+          "version": "http://snomed.info/sct/11000274103/version/20261115",
+          "display": "Breite lokale Exzision einer Brustläsion"
         }
       ]
     }
   },
+  "language": "de",
   "identifier": [
     {
       "type": {

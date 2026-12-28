@@ -3,7 +3,7 @@
   "id": "mii-exa-patho-composition",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-composition|2027.0.0-ballot"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-composition|2027.0.0"
     ]
   },
   "status": "final",
@@ -32,6 +32,12 @@
       }
     }
   ],
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/composition-clinicaldocument-versionNumber",
+      "valueString": "1"
+    }
+  ],
   "section": [
     {
       "code": {
@@ -53,12 +59,6 @@
           "reference": "DiagnosticReport/mii-exa-patho-report"
         }
       ]
-    }
-  ],
-  "extension": [
-    {
-      "url": "http://hl7.org/fhir/StructureDefinition/composition-clinicaldocument-versionNumber",
-      "valueString": "1"
     }
   ],
   "identifier": {

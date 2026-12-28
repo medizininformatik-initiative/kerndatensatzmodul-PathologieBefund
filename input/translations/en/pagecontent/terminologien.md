@@ -6,20 +6,19 @@ The numerous possibilities of describing observations with code-value pairs are 
 
 1. The `Observation.code` represents the type of the observation and the `Observation.value` the non-numeric observation value.
 
-- `Observation.code`: extent of extraprostatic tumor spread
-- `Observation.valueCodebleConcept`: focal
-
+   - `Observation.code`: extent of extraprostatic tumor spread
+   - `Observation.valueCodeableConcept`: focal
 
 2. The `Observation.code` is expressed in a way that does not code the action of the observation but represents a statement about a finding. In this way the `Observation.value` is a qualifier that codes the presence or absence of the finding.
 
-- `Observation.code`: perineural sheath invasion
-- `Observation.valueCodebleConcept`: yes/no indicator or `Observation.valueBoolean`
+   - `Observation.code`: perineural sheath invasion
+   - `Observation.valueCodeableConcept`: yes/no indicator or `Observation.valueBoolean`
 
 3. The `Observation.code` is represented by a statement about a finding as in 2., the `Observation.value` is omitted.
 
-- `Observation.code`: perineural sheath invasion
-- `Observation.valueCodebleConcept`:
-- `Observation.dataAbsentReason`: not-applicable
+   - `Observation.code`: perineural sheath invasion
+   - `Observation.valueCodeableConcept`:
+   - `Observation.dataAbsentReason`: not-applicable
 
 For the first option, all [LOINC](https://www.loinc.org/) terms of the types "Lab" and "Clinical" are available. If no suitable LOINC code is available, a [SNOMED CT](http://www.snomed.org/) code is used that comes from the hierarchy axis `363787002` (Observable entity) or `386053000` (Evaluation procedure). The Observation.values are preferably SNOMED CT codes or corresponding LOINC answer codes.
 
@@ -29,7 +28,7 @@ For the third option, a SNOMED CT code from the above-mentioned hierarchy axes s
 
 If no suitable LOINC terms or SNOMED CT codes can be found, further standardized code systems (e.g. HL7 V2.x or V3, ICD-10, ICD-11, ICD-O-3, ADT/GEKID) are to be preferred over codes from local code systems.
 
-For synoptic reports on tumors, the SNOMED CT Clinical Implementation Guide for Cancer Synoptic Reporting (https://confluence.ihtsdotools.org/display/DOCCANSIG/SNOMED+CT+Clinical+Implementation+Guide+for+Cancer+Synoptic+Reporting) should be taken into account.
+For synoptic reports in oncology, the recommendations of the [SNOMED CT Implementation Guide for Cancer Synoptic Reporting](https://docs.snomed.org/implementation-guides/cancer-synoptic-reporting-implementation-guide) should be taken into account and the [SNOMED CT Implementation Demos](https://ihtsdo.github.io/sct-implementation-demonstrator/#/cancer-reporting) should be used.
 
 The **units of measurement for measured values** must be given in [UCUM](http://unitsofmeasure.org/ucum.html) units so that the results can be converted into one another. [Validators](https://ucum.nlm.nih.gov/ucum-lhc/demo.html) can be used to ensure that the units used are permissible.
 
@@ -41,9 +40,9 @@ For the coding of **specimens** and **procedures**, [SNOMED CT](http://www.snome
 
 For **staining procedures** the following approach is recommended:
 
-- **Histological and cytological stainings** can be coded in SNOMED CT either as a precoordinated procedure (all children of [127790008 Staining method](https://browser.ihtsdotools.org/?perspective=full&conceptId1=127790008)) or as a combination of the staining process and the dyes used (children of [397165007 Stain](https://browser.ihtsdotools.org/?perspective=full&conceptId1=397165007) or [45389009 Tissue stain](https://browser.ihtsdotools.org/?perspective=full&conceptId1=45389009)). The staining process is represented by [Specimen.processing.procedure](http://hl7.org/fhir/specimen-definitions.html#Specimen.processing.procedure), the associated staining substances by [Specimen.processing.additive](http://hl7.org/fhir/specimen-definitions.html#Specimen.processing.additive) as a reference to one or more Substance resources.
+- **Histological and cytological stainings** can be coded in SNOMED CT either as a precoordinated procedure (all children of [127790008 Staining method](https://browser.ihtsdotools.org/?perspective=full&conceptId1=127790008)) or as a combination of the staining process and the dyes used (children of [397165007 Stain](https://browser.ihtsdotools.org/?perspective=full&conceptId1=397165007) or [45389009 Tissue stain](https://browser.ihtsdotools.org/?perspective=full&conceptId1=45389009)). The staining process is represented by [Specimen.processing.procedure](http://hl7.org/fhir/R4/specimen-definitions.html#Specimen.processing.procedure), the associated staining substances by [Specimen.processing.additive](http://hl7.org/fhir/R4/specimen-definitions.html#Specimen.processing.additive) as a reference to one or more Substance resources.
 - For **immunohistochemical stainings**, the precoordinated concept [117617002 Immunohistochemistry procedure](https://browser.ihtsdotools.org/?perspective=full&conceptId1=117617002) is available. For immunofluorescence, [406867009 Immunofluorescent stain method](https://browser.ihtsdotools.org/?perspective=full&conceptId1=406867009) applies; for cytological preparations, [13269000 Immunocytochemical stain](https://browser.ihtsdotools.org/?perspective=full&conceptId1=13269000). The antibody or target antigen used, as well as the chromogen, are given as an additive (Substance).
-- For **in-situ hybridizations (ISH), PCR, methylation and NGS analyses**, terminological harmonization should be achieved through the corresponding profiles of the extension module [Molecular Tumor Board](https://simplifier.net/mii-erweiterungsmodul-molekulares-tumorboard).
+- For **in-situ hybridizations (ISH), PCR, methylation and NGS analyses**, terminological harmonization should be achieved through the corresponding profiles of the extension module [Molecular Tumor Board](https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/).
 
 **Where no SNOMED CT concept exists:** SNOMED CT carries no code for many antibodies — p63, for example, is not contained in the International Edition. In these cases a local code in `Substance.code` is permissible; it should live in a namespace of the institution and be referenced via `Specimen.processing.additive`. For a structured statement of the antibody type, [1236876007 Type of antibody used in immunohistochemistry technique](https://browser.ihtsdotools.org/?perspective=full&conceptId1=1236876007) is additionally available.
 
@@ -56,6 +55,15 @@ In addition, a postcoordinated staining process can be coded:
 With postcoordinated codes it should be noted, however, that they are hardly evaluable without a suitable terminology server. For this reason our recommendation would be to first transfer the relationships between staining processes and their respective staining substances to the FHIR information model and to represent them by means of .processing.procedure and .processing.additive.
 
 The processing procedures used in this module are collected in the ValueSet [MII VS Patho Processing Procedure [SNOMED CT]](ValueSet-mii-vs-patho-processing-procedure-snomed-ct.html). A dedicated ValueSet for staining substances is in preparation.
+
+### Staining results
+
+For **observations on stained preparations** the following approach is recommended:
+
+- **Histological and cytological staining results** are not coded as a separate Observation. Every observation on a stained preparation is a staining result and is represented as an [MII PR Patho Finding](StructureDefinition-mii-pr-patho-finding.html). `Observation.specimen` references the stained section whose staining is coded in `Specimen.processing` (procedure, additive if applicable), e.g. [mii-exa-patho-prostate-biopsy-schnitt-HE](Specimen-mii-exa-patho-prostate-biopsy-schnitt-HE.html).
+- **Immunohistochemical staining results** follow the IHC profile of the module [Molecular Tumor Board](https://medizininformatik-initiative.github.io/kerndatensatzmodul-molekulares-tumorboard/). `Observation.code` always contains [1234806008 Observation using immunohistochemistry](https://browser.ihtsdotools.org/?perspective=full&conceptId1=1234806008). If a specific LOINC or SNOMED CT code exists for the examination, it is given in addition (specific IHC, e.g. [40557-1 Progesterone receptor Ag [Presence] in Tissue by Immune stain](https://loinc.org/40557-1/)). In particular if no specific LOINC or SNOMED CT code exists, the examined protein (or the underlying gene) is given HGNC-coded in `Observation.component:gene-studied`.
+- **Results of in situ hybridisations** follow the ISH profile of the same module. `Observation.code` always contains [51864006 Nucleic acid hybridization](https://browser.ihtsdotools.org/?perspective=full&conceptId1=51864006), supplemented by a specific code where available (e.g. [49683-6 ERBB2 gene copy number/Chromosome 17 copy number in Tissue by FISH](https://loinc.org/49683-6/)). The method is mandatory in `Observation.method`: FISH [1303773004](https://browser.ihtsdotools.org/?perspective=full&conceptId1=1303773004), CISH [787997001](https://browser.ihtsdotools.org/?perspective=full&conceptId1=787997001) or SISH [787998006](https://browser.ihtsdotools.org/?perspective=full&conceptId1=787998006).
+- **Signal counts** apply to in situ hybridisations in general: signals of the target probe per nucleus, signals of the reference probe per nucleus and the number of cells evaluated ([62361-1 Cells counted](https://loinc.org/62361-1/)) are given as `Observation.component`, the ratio as `valueRatio`. LOINC lists the signal codes per probe, e.g. [74860-8](https://loinc.org/74860-8/)/[74861-6](https://loinc.org/74861-6/) (ERBB2/chromosome 17), [93805-0](https://loinc.org/93805-0/)/[93804-3](https://loinc.org/93804-3/) (MDM2/chromosome 12) or [93798-7](https://loinc.org/93798-7/)/[93799-5](https://loinc.org/93799-5/) (MYCN/chromosome 2). In the module Molecular Tumor Board this approach is so far specified in the HER2 ISH profile (LOINC panel [74885-5](https://loinc.org/74885-5/) with 74860-8, 74861-6, 62361-1 and [48018-6](https://loinc.org/48018-6/)).
 
 -------------------------
 

@@ -1,13 +1,14 @@
 {
-   "package-id" : "de.medizininformatikinitiative.kerndatensatz.patho",
-   "version" : "2027.0.0-ballot",
-   "path" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/2027.0.0-ballot",
-   "mode" : "milestone",
-   "status" : "release",
-   "sequence" : "2027",
-   "desc" : "Release 2027.0.0-ballot des MII-Kerndatensatzmoduls Pathologiebefundbericht.",
-   "title" : "MII IG Modul Patho",
-   "ci-build" : "https://medizininformatik-initiative.github.io/kerndatensatzmodul-PathologieBefund",
-   "category" : "Research",
-   "introduction" : "Implementation Guide für das MII-Kerndatensatzmodul Pathologiebefundbericht"
+   "package-id": "de.medizininformatikinitiative.kerndatensatz.patho",
+   "version": "2027.0.0",
+   "path": "https://medizininformatik-initiative.github.io/kerndatensatzmodul-PathologieBefund/2027.0.0",
+   "mode": "milestone",
+   "status": "release",
+   "sequence": "2027",
+   "desc": "Release 2027.0.0 des MII-Kerndatensatzmoduls Pathologiebefundbericht.",
+   "first": true,
+   "title": "MII IG Modul Patho",
+   "ci-build": "https://medizininformatik-initiative.github.io/kerndatensatzmodul-PathologieBefund/branches/dev/v2027/",
+   "category": "Research",
+   "introduction": "Implementation Guide für das MII-Kerndatensatzmodul Pathologiebefundbericht"
 }
