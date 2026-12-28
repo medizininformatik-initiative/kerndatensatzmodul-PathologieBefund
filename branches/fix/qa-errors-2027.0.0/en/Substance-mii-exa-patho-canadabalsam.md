@@ -1,0 +1,35 @@
+# EXA MII Patho Canada Balsam - MII IG Modul Patho v2027.0.0
+
+## Example Substance: EXA MII Patho Canada Balsam
+
+-------
+
+**English**
+
+-------
+
+Profile: [MII PR Biobank Substance Additiv](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-substance-additiv.html)
+
+**code**: Canada balsam
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Substance",
+  "id" : "mii-exa-patho-canadabalsam",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance"]
+  },
+  "code" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "412582000",
+      "display" : "Canada balsam"
+    }]
+  }
+}
+
+```

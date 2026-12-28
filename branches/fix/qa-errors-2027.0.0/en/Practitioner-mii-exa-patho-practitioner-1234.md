@@ -1,0 +1,29 @@
+# mii-exa-patho-practitioner-1234 - MII IG Modul Patho v2027.0.0
+
+## Example Practitioner: mii-exa-patho-practitioner-1234
+
+-------
+
+**English**
+
+-------
+
+Lena Labor
+
+-------
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Practitioner",
+  "id" : "mii-exa-patho-practitioner-1234",
+  "name" : [{
+    "family" : "Labor",
+    "given" : ["Lena"]
+  }]
+}
+
+```
