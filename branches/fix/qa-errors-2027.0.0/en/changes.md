@@ -16,6 +16,8 @@ This page includes translations from the original source language in which the g
 * `documentation` Terminologies: section Staining results added (Finding with specimen reference, IHC/ISH following the module Molecular Tumor Board, signal counts for ISH) (#273)
 * `changed` Dependencies Meta and Base module raised to 2027.0.0; Specimen now inherits the profile Bioprobe - Core from the Base module, the dependency on the Biobank module is dropped
 * `fix` Examples: SNOMED CT displays changed to the German designations (Gewebeblock-Probe, Gewebeschnitt, Immunhistologische Färbung, Neutral gepuffertes Formalin, Paraffinwachs)
+* `changed` ValueSets: SNOMED CT codes are pinned to the German Edition 2026-11-15 (`http://snomed.info/sct/11000274103/version/20261115`), following the [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy) of the core data set; expansions are reproducible. Profiles and instances keep the system URI without a version.
+* `fix` Examples: instances with German designations carry `language = de`; ICD-O-3 codings state revision 2019
 
 ### 2027.0.0-ballot.rc1
 

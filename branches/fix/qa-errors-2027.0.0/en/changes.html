@@ -349,6 +349,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">documentation</code> Terminologies: section Staining results added (Finding with specimen reference, IHC/ISH following the module Molecular Tumor Board, signal counts for ISH) (#273)</li>
   <li><code class="language-plaintext highlighter-rouge">changed</code> Dependencies Meta and Base module raised to 2027.0.0; Specimen now inherits the profile Bioprobe - Core from the Base module, the dependency on the Biobank module is dropped</li>
   <li><code class="language-plaintext highlighter-rouge">fix</code> Examples: SNOMED CT displays changed to the German designations (Gewebeblock-Probe, Gewebeschnitt, Immunhistologische Färbung, Neutral gepuffertes Formalin, Paraffinwachs)</li>
+  <li><code class="language-plaintext highlighter-rouge">changed</code> ValueSets: SNOMED CT codes are pinned to the German Edition 2026-11-15 (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>), following the <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy">Terminology Version Policy</a> of the core data set; expansions are reproducible. Profiles and instances keep the system URI without a version.</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> Examples: instances with German designations carry <code class="language-plaintext highlighter-rouge">language = de</code>; ICD-O-3 codings state revision 2019</li>
 </ul>
 
 <h3 id="202700-ballotrc1">2027.0.0-ballot.rc1</h3>
@@ -436,7 +438,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.patho#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 13:16:00 +0000">
+  <span title="2026-12-28 13:36:00 +0000">
     2026-12-28
   </span>
 
