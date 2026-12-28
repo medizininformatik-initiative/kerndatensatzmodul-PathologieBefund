@@ -1,0 +1,52 @@
+# MII EXA Patho Problem List Item 2 - MII IG Modul Patho v2027.0.0
+
+## Beispiel Condition: MII EXA Patho Problem List Item 2
+
+-------
+
+**German**
+
+-------
+
+Language: de
+
+Profil: [MII PR Patho Problem List Item](StructureDefinition-mii-pr-patho-problem-list-item.md) version: 2027.0.0
+
+**category**: Problem List Item
+
+**code**: Vorgeschichte: Bösartige Neubildung
+
+**subject**: [Max Mustermann Male, DoB: 1959-08-24](Patient-mii-exa-patho-patient-12345.md)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Condition",
+  "id" : "mii-exa-patho-problem-list-item-2",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item|2027.0.0"]
+  },
+  "language" : "de",
+  "category" : [{
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/condition-category",
+      "code" : "problem-list-item"
+    }]
+  }],
+  "code" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
+      "code" : "266987004",
+      "display" : "Vorgeschichte: Bösartige Neubildung"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/mii-exa-patho-patient-12345"
+  }
+}
+
+```
